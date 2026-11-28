@@ -247,7 +247,43 @@
   },
   {
     "count": 1,
+    "name": "Security",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Endoplush",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
     "name": "Deedee",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lolbit",
+    "category": [
+      "Animatronics",
+      "Circus Baby's Entertainment & Rentals Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Foxy.EXE",
     "category": [
       "Animatronics",
       "Four Layers Down Animatronics"
@@ -336,15 +372,6 @@
     "progression": true
   },
   {
-    "count": "1",
-    "name": "Lolbit",
-    "category": [
-      "Animatronics",
-      "Circus Baby's Entertainment & Rentals Animatronics"
-    ],
-    "progression": true
-  },
-  {
     "count": 1,
     "name": "Electrobab",
     "category": [
@@ -400,6 +427,24 @@
   },
   {
     "count": 1,
+    "name": "Trash Gang",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Mr. Hugs",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
     "name": "Happy Frog",
     "category": [
       "Animatronics",
@@ -444,24 +489,6 @@
     "progression": true
   },
   {
-    "count": 1,
-    "name": "Trash Gang",
-    "category": [
-      "Animatronics",
-      "Four Layers Down Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": 1,
-    "name": "Mr. Hugs",
-    "category": [
-      "Animatronics",
-      "Four Layers Down Animatronics"
-    ],
-    "progression": true
-  },
-  {
     "count": "1",
     "name": "Music Man",
     "category": [
@@ -491,6 +518,24 @@
   {
     "count": 1,
     "name": "Grimm Foxy",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "LolzHax",
+    "category": [
+      "Animatronics",
+      "Circus Baby's Entertainment & Rentals Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Freddy Frostbear",
     "category": [
       "Animatronics",
       "Four Layers Down Animatronics"
@@ -536,6 +581,15 @@
   {
     "count": 1,
     "name": "Sun & Moon",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "DJ Music Man",
     "category": [
       "Animatronics",
       "Four Layers Down Animatronics"
@@ -606,47 +660,11 @@
     "progression": true
   },
   {
-    "count": 1,
-    "name": "Security",
-    "category": [
-      "Animatronics",
-      "Four Layers Down Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": "1",
-    "name": "LolzHax",
-    "category": [
-      "Animatronics",
-      "Circus Baby's Entertainment & Rentals Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": 1,
-    "name": "Freddy Frostbear",
-    "category": [
-      "Animatronics",
-      "Four Layers Down Animatronics"
-    ],
-    "progression": true
-  },
-  {
     "count": "1",
     "name": "Twisted Wolf",
     "category": [
       "Animatronics",
       "William's Woods Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": 1,
-    "name": "Spring-Bonnie?",
-    "category": [
-      "Animatronics",
-      "Four Layers Down Animatronics"
     ],
     "progression": true
   },
@@ -661,10 +679,73 @@
   },
   {
     "count": 1,
+    "name": "Ralph",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Spring-Bonnie?",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
     "name": "The Reagent",
     "category": [
       "Animatronics",
       "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Sparky",
+    "category": [
+      "Animatronics",
+      "Extra Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Doofas",
+    "category": [
+      "Animatronics",
+      "Four Layers Down Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Coffee",
+    "category": [
+      "Animatronics",
+      "Extra Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Animdude",
+    "category": [
+      "Animatronics",
+      "Extra Animatronics"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Chipper",
+    "category": [
+      "Animatronics",
+      "Extra Animatronics"
     ],
     "progression": true
   },
@@ -710,51 +791,6 @@
     "category": [
       "Animatronics",
       "Four Layers Down Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": 1,
-    "name": "Doofas",
-    "category": [
-      "Animatronics",
-      "Four Layers Down Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": "1",
-    "name": "Coffee",
-    "category": [
-      "Animatronics",
-      "Extra Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": "1",
-    "name": "Animdude",
-    "category": [
-      "Animatronics",
-      "Extra Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": "1",
-    "name": "Chipper",
-    "category": [
-      "Animatronics",
-      "Extra Animatronics"
-    ],
-    "progression": true
-  },
-  {
-    "count": "1",
-    "name": "Sparky",
-    "category": [
-      "Animatronics",
-      "Extra Animatronics"
     ],
     "progression": true
   },
@@ -1258,7 +1294,7 @@
   },
   {
     "count": 1,
-    "name": "Lumber",
+    "name": "High-Quality Lumber",
     "category": [
       "Shop"
     ],

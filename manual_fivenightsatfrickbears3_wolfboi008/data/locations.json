@@ -788,12 +788,44 @@
     "requires": "|Nightmarionne|"
   },
   {
+    "name": "Survive a Night with Security Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Security|"
+  },
+  {
+    "name": "Survive a Night with Endoplush Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Endoplush|"
+  },
+  {
     "name": "Survive a Night with Deedee Active",
     "region": "Custom Night",
     "category": [
       "Animatronics"
     ],
     "requires": "|Deedee|"
+  },
+  {
+    "name": "Survive a Night with Lolbit Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Lolbit|"
+  },
+  {
+    "name": "Survive a Night with Foxy.EXE Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Foxy.EXE|"
   },
   {
     "name": "Survive a Night with Chica's Magic Rainbow Active",
@@ -868,14 +900,6 @@
     "requires": "|Bonnet|"
   },
   {
-    "name": "Survive a Night with Lolbit Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Lolbit|"
-  },
-  {
     "name": "Survive a Night with Electrobab Active",
     "region": "Custom Night",
     "category": [
@@ -925,6 +949,22 @@
     "requires": "|Lefty|"
   },
   {
+    "name": "Survive a Night with Trash Gang Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Trash Gang|"
+  },
+  {
+    "name": "Survive a Night with Mr. Hugs Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Mr. Hugs|"
+  },
+  {
     "name": "Survive a Night with Happy Frog Active",
     "region": "Custom Night",
     "category": [
@@ -965,22 +1005,6 @@
     "requires": "|Orville|"
   },
   {
-    "name": "Survive a Night with Trash Gang Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Trash Gang|"
-  },
-  {
-    "name": "Survive a Night with Mr. Hugs Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Mr. Hugs|"
-  },
-  {
     "name": "Survive a Night with Music Man Active",
     "region": "Custom Night",
     "category": [
@@ -1011,6 +1035,22 @@
       "Animatronics"
     ],
     "requires": "|Grimm Foxy|"
+  },
+  {
+    "name": "Survive a Night with LolzHax Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|LolzHax|"
+  },
+  {
+    "name": "Survive a Night with Freddy Frostbear Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Freddy Frostbear|"
   },
   {
     "name": "Survive a Night with Glamrock Freddy Active",
@@ -1051,6 +1091,14 @@
       "Animatronics"
     ],
     "requires": "|Sun & Moon|"
+  },
+  {
+    "name": "Survive a Night with DJ Music Man Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|DJ Music Man|"
   },
   {
     "name": "Survive a Night with M.X.E.S. Active",
@@ -1109,44 +1157,12 @@
     "requires": "|Sleepy Moon|"
   },
   {
-    "name": "Survive a Night with Security Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Security|"
-  },
-  {
-    "name": "Survive a Night with LolzHax Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|LolzHax|"
-  },
-  {
-    "name": "Survive a Night with Freddy Frostbear Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Freddy Frostbear|"
-  },
-  {
     "name": "Survive a Night with Twisted Wolf Active",
     "region": "Custom Night",
     "category": [
       "Animatronics"
     ],
     "requires": "|Twisted Wolf|"
-  },
-  {
-    "name": "Survive a Night with Spring-Bonnie? Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Spring-Bonnie?|"
   },
   {
     "name": "Survive a Night with Very Important Pig Active",
@@ -1157,12 +1173,68 @@
     "requires": "|Very Important Pig|"
   },
   {
+    "name": "Survive a Night with Ralph Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Ralph|"
+  },
+  {
+    "name": "Survive a Night with Spring-Bonnie? Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Spring-Bonnie?|"
+  },
+  {
     "name": "Survive a Night with The Reagent Active",
     "region": "Custom Night",
     "category": [
       "Animatronics"
     ],
     "requires": "|The Reagent|"
+  },
+  {
+    "name": "Survive a Night with Sparky Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Sparky|"
+  },
+  {
+    "name": "Survive a Night with Doofas Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Doofas|"
+  },
+  {
+    "name": "Survive a Night with Coffee Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Coffee|"
+  },
+  {
+    "name": "Survive a Night with Animdude Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Animdude|"
+  },
+  {
+    "name": "Survive a Night with Chipper Active",
+    "region": "Custom Night",
+    "category": [
+      "Animatronics"
+    ],
+    "requires": "|Chipper| AND |High-Quality Lumber|"
   },
   {
     "name": "Survive a Night with Candy Active",
@@ -1203,46 +1275,6 @@
       "Animatronics"
     ],
     "requires": "|Archie|"
-  },
-  {
-    "name": "Survive a Night with Doofas Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Doofas|"
-  },
-  {
-    "name": "Survive a Night with Coffee Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Coffee|"
-  },
-  {
-    "name": "Survive a Night with Animdude Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Animdude|"
-  },
-  {
-    "name": "Survive a Night with Chipper Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Chipper| AND |Lumber|"
-  },
-  {
-    "name": "Survive a Night with Sparky Active",
-    "region": "Custom Night",
-    "category": [
-      "Animatronics"
-    ],
-    "requires": "|Sparky|"
   },
   {
     "name": "Survive a Night with Bon Active",
@@ -1485,12 +1517,44 @@
     "requires": "|Nightmarionne|"
   },
   {
+    "name": "View Security Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Security|"
+  },
+  {
+    "name": "View Endoplush Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Endoplush|"
+  },
+  {
     "name": "View Deedee Gallery Entry",
     "region": "Character Gallery",
     "category": [
       "Character Gallery"
     ],
     "requires": "|Deedee|"
+  },
+  {
+    "name": "View Lolbit Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Lolbit|"
+  },
+  {
+    "name": "View Foxy.EXE Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Foxy.EXE|"
   },
   {
     "name": "View Chica's Magic Rainbow Gallery Entry",
@@ -1565,14 +1629,6 @@
     "requires": "|Bonnet|"
   },
   {
-    "name": "View Lolbit Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Lolbit|"
-  },
-  {
     "name": "View Electrobab Gallery Entry",
     "region": "Character Gallery",
     "category": [
@@ -1621,6 +1677,22 @@
     "requires": "|Lefty|"
   },
   {
+    "name": "View Trash Gang Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Trash Gang|"
+  },
+  {
+    "name": "View Mr. Hugs Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Mr. Hugs|"
+  },
+  {
     "name": "View Happy Frog Gallery Entry",
     "region": "Character Gallery",
     "category": [
@@ -1661,22 +1733,6 @@
     "requires": "|Orville|"
   },
   {
-    "name": "View Trash Gang Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Trash Gang|"
-  },
-  {
-    "name": "View Mr. Hugs Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Mr. Hugs|"
-  },
-  {
     "name": "View Music Man Gallery Entry",
     "region": "Character Gallery",
     "category": [
@@ -1707,6 +1763,22 @@
       "Character Gallery"
     ],
     "requires": "|Grimm Foxy|"
+  },
+  {
+    "name": "View LolzHax Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|LolzHax|"
+  },
+  {
+    "name": "View Freddy Frostbear Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Freddy Frostbear|"
   },
   {
     "name": "View Glamrock Freddy Gallery Entry",
@@ -1747,6 +1819,14 @@
       "Character Gallery"
     ],
     "requires": "|Sun & Moon|"
+  },
+  {
+    "name": "View DJ Music Man Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|DJ Music Man|"
   },
   {
     "name": "View M.X.E.S. Gallery Entry",
@@ -1805,44 +1885,12 @@
     "requires": "|Sleepy Moon|"
   },
   {
-    "name": "View Security Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Security|"
-  },
-  {
-    "name": "View LolzHax Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|LolzHax|"
-  },
-  {
-    "name": "View Freddy Frostbear Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Freddy Frostbear|"
-  },
-  {
     "name": "View Twisted Wolf Gallery Entry",
     "region": "Character Gallery",
     "category": [
       "Character Gallery"
     ],
     "requires": "|Twisted Wolf|"
-  },
-  {
-    "name": "View Spring-Bonnie? Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Spring-Bonnie?|"
   },
   {
     "name": "View Very Important Pig Gallery Entry",
@@ -1853,12 +1901,68 @@
     "requires": "|Very Important Pig|"
   },
   {
+    "name": "View Ralph Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Ralph|"
+  },
+  {
+    "name": "View Spring-Bonnie? Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Spring-Bonnie?|"
+  },
+  {
     "name": "View The Reagent Gallery Entry",
     "region": "Character Gallery",
     "category": [
       "Character Gallery"
     ],
     "requires": "|The Reagent|"
+  },
+  {
+    "name": "View Sparky Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Sparky|"
+  },
+  {
+    "name": "View Doofas Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Doofas|"
+  },
+  {
+    "name": "View Coffee Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Coffee|"
+  },
+  {
+    "name": "View Animdude Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Animdude|"
+  },
+  {
+    "name": "View Chipper Gallery Entry",
+    "region": "Character Gallery",
+    "category": [
+      "Character Gallery"
+    ],
+    "requires": "|Chipper|"
   },
   {
     "name": "View Candy Gallery Entry",
@@ -1899,46 +2003,6 @@
       "Character Gallery"
     ],
     "requires": "|Archie|"
-  },
-  {
-    "name": "View Doofas Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Doofas|"
-  },
-  {
-    "name": "View Coffee Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Coffee|"
-  },
-  {
-    "name": "View Animdude Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Animdude|"
-  },
-  {
-    "name": "View Chipper Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Chipper|"
-  },
-  {
-    "name": "View Sparky Gallery Entry",
-    "region": "Character Gallery",
-    "category": [
-      "Character Gallery"
-    ],
-    "requires": "|Sparky|"
   },
   {
     "name": "View Bon Gallery Entry",
@@ -2165,12 +2229,28 @@
     "requires": "|Nightmarionne|"
   },
   {
+    "name": "Security Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Security|"
+  },
+  {
     "name": "Deedee Jumpscare",
     "region": "Custom Night",
     "category": [
       "Jumpscaresanity"
     ],
     "requires": "|Deedee|"
+  },
+  {
+    "name": "Foxy.EXE Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Foxy.EXE|"
   },
   {
     "name": "Circus Baby Jumpscare",
@@ -2253,6 +2333,14 @@
     "requires": "|Lefty|"
   },
   {
+    "name": "Mr. Hugs Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Mr. Hugs|"
+  },
+  {
     "name": "Happy Frog Jumpscare",
     "region": "Custom Night",
     "category": [
@@ -2283,14 +2371,6 @@
       "Jumpscaresanity"
     ],
     "requires": "|Orville|"
-  },
-  {
-    "name": "Mr. Hugs Jumpscare",
-    "region": "Custom Night",
-    "category": [
-      "Jumpscaresanity"
-    ],
-    "requires": "|Mr. Hugs|"
   },
   {
     "name": "Dreadbear Jumpscare",
@@ -2349,6 +2429,14 @@
     "requires": "|Sun & Moon|"
   },
   {
+    "name": "DJ Music Man Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|DJ Music Man|"
+  },
+  {
     "name": "M.X.E.S. Jumpscare",
     "region": "Custom Night",
     "category": [
@@ -2389,28 +2477,12 @@
     "requires": "|Captain Cobalt|"
   },
   {
-    "name": "Security Jumpscare",
-    "region": "Custom Night",
-    "category": [
-      "Jumpscaresanity"
-    ],
-    "requires": "|Security|"
-  },
-  {
     "name": "Twisted Wolf Jumpscare",
     "region": "Custom Night",
     "category": [
       "Jumpscaresanity"
     ],
     "requires": "|Twisted Wolf|"
-  },
-  {
-    "name": "Spring-Bonnie? Jumpscare",
-    "region": "Custom Night",
-    "category": [
-      "Jumpscaresanity"
-    ],
-    "requires": "|Spring-Bonnie?|"
   },
   {
     "name": "Very Important Pig Jumpscare",
@@ -2421,12 +2493,52 @@
     "requires": "|Very Important Pig|"
   },
   {
+    "name": "Ralph Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Ralph|"
+  },
+  {
+    "name": "Spring-Bonnie? Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Spring-Bonnie?|"
+  },
+  {
     "name": "The Reagent Jumpscare",
     "region": "Custom Night",
     "category": [
       "Jumpscaresanity"
     ],
     "requires": "|The Reagent|"
+  },
+  {
+    "name": "Sparky Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Sparky|"
+  },
+  {
+    "name": "Animdude Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Animdude|"
+  },
+  {
+    "name": "Chipper Jumpscare",
+    "region": "Custom Night",
+    "category": [
+      "Jumpscaresanity"
+    ],
+    "requires": "|Chipper|"
   },
   {
     "name": "Candy Jumpscare",
@@ -2467,30 +2579,6 @@
       "Jumpscaresanity"
     ],
     "requires": "|Archie|"
-  },
-  {
-    "name": "Animdude Jumpscare",
-    "region": "Custom Night",
-    "category": [
-      "Jumpscaresanity"
-    ],
-    "requires": "|Animdude|"
-  },
-  {
-    "name": "Chipper Jumpscare",
-    "region": "Custom Night",
-    "category": [
-      "Jumpscaresanity"
-    ],
-    "requires": "|Chipper|"
-  },
-  {
-    "name": "Sparky Jumpscare",
-    "region": "Custom Night",
-    "category": [
-      "Jumpscaresanity"
-    ],
-    "requires": "|Sparky|"
   },
   {
     "name": "Bon Jumpscare",

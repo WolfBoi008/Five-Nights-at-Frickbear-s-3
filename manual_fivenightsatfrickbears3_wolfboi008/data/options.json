@@ -121,7 +121,7 @@
             "type": "Toggle",
             "description": [
                 "Toggle Checks for being jumpscared by each animatronic that can jumpscare you.",
-                "(70 Checks)"
+                "(73 Checks)"
             ],
             "default": false
         },
