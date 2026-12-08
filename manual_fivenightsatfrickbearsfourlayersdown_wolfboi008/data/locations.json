@@ -1,0 +1,4001 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "name": "Jeremy - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Jeremy - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mike - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vanessa - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fritz - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Vannabelle - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Michael - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "The Boss - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Billy - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Clark Fixy - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fredsweeper Frank - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Henry - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "William - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Edwin - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Fiona - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Hudson - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Elizabeth - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Cassie - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Mary - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Strings - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Sally - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Old Man Consequences - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Round 10",
+      "region": "The Tower",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Round 10 Access|",
+      "victory": true
+    },
+    {
+      "name": "Phony Boss",
+      "region": "The Tower",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Round 10 Access| AND |Dead Ringer|",
+      "victory": true
+    },
+    {
+      "name": "Survive a Night with Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Freddy|"
+    },
+    {
+      "name": "Survive a Night with Bonnie Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Bonnie|"
+    },
+    {
+      "name": "Survive a Night with Chica Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Chica|"
+    },
+    {
+      "name": "Survive a Night with Foxy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Foxy|"
+    },
+    {
+      "name": "Survive a Night with Golden Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Golden Freddy|"
+    },
+    {
+      "name": "Survive a Night with Endoskeleton Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Endoskeleton|"
+    },
+    {
+      "name": "Survive a Night with Withered Freddy Active",
+      "comment": "WHY ARE YOU SO FUCKING QUIET OH MY GOD LEAVE ME THE FUCK ALONE PLEASE",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Withered Freddy|"
+    },
+    {
+      "name": "Survive a Night with Withered Bonnie Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Withered Bonnie|"
+    },
+    {
+      "name": "Survive a Night with Withered Chica Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Withered Chica|"
+    },
+    {
+      "name": "Survive a Night with Withered Foxy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Withered Foxy|"
+    },
+    {
+      "name": "Survive a Night with Toy Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Toy Freddy|"
+    },
+    {
+      "name": "Survive a Night with Toy Bonnie Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Toy Bonnie|"
+    },
+    {
+      "name": "Survive a Night with Toy Chica Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Toy Chica|"
+    },
+    {
+      "name": "Survive a Night with Mangle Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Mangle|"
+    },
+    {
+      "name": "Survive a Night with Marionette Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Marionette|"
+    },
+    {
+      "name": "Survive a Night with BB Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|BB|"
+    },
+    {
+      "name": "Survive a Night with JJ Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|JJ|"
+    },
+    {
+      "name": "Survive a Night with Shadow Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Shadow Freddy|"
+    },
+    {
+      "name": "Survive a Night with RWQFSFASXC Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|RWQFSFASXC|"
+    },
+    {
+      "name": "Survive a Night with The Phantoms Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|The Phantoms|"
+    },
+    {
+      "name": "Survive a Night with Springtrap Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Springtrap|"
+    },
+    {
+      "name": "Survive a Night with Plushtrap Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Plushtrap|"
+    },
+    {
+      "name": "Survive a Night with Nightmare Fredbear Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Nightmare Fredbear|"
+    },
+    {
+      "name": "Survive a Night with Jack-O-Bonnie Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Jack-O-Bonnie|"
+    },
+    {
+      "name": "Survive a Night with Jack-O-Chica Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Jack-O-Chica|"
+    },
+    {
+      "name": "Survive a Night with Nightmare Mangle Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Nightmare Mangle|"
+    },
+    {
+      "name": "Survive a Night with Nightmare BB Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Nightmare BB|"
+    },
+    {
+      "name": "Survive a Night with Nightmarionne Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Nightmarionne|"
+    },
+    {
+      "name": "Survive a Night with Security Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Security|"
+    },
+    {
+      "name": "Survive a Night with Endoplush Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Endoplush|"
+    },
+    {
+      "name": "Survive a Night with Deedee Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Deedee|"
+    },
+    {
+      "name": "Survive a Night with Lolbit Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Lolbit|"
+    },
+    {
+      "name": "Survive a Night with Foxy.EXE Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Foxy.EXE|"
+    },
+    {
+      "name": "Survive a Night with Chica's Magic Rainbow Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Chica's Magic Rainbow|"
+    },
+    {
+      "name": "Survive a Night with Circus Baby Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Circus Baby|"
+    },
+    {
+      "name": "Survive a Night with Funtime Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Funtime Freddy|"
+    },
+    {
+      "name": "Survive a Night with Funtime Foxy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Funtime Foxy|"
+    },
+    {
+      "name": "Survive a Night with Ballora Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Ballora|"
+    },
+    {
+      "name": "Survive a Night with Ennard Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Ennard|"
+    },
+    {
+      "name": "Survive a Night with Vlad & Clara Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Vlad & Clara|"
+    },
+    {
+      "name": "Survive a Night with Yenndo Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Yenndo|"
+    },
+    {
+      "name": "Survive a Night with Bonnet Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Bonnet|"
+    },
+    {
+      "name": "Survive a Night with Electrobab Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Electrobab|"
+    },
+    {
+      "name": "Survive a Night with Helpy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Helpy|"
+    },
+    {
+      "name": "Survive a Night with Molten Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Molten Freddy|"
+    },
+    {
+      "name": "Survive a Night with Scraptrap Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Scraptrap|"
+    },
+    {
+      "name": "Survive a Night with Scrap Baby Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Scrap Baby|"
+    },
+    {
+      "name": "Survive a Night with Lefty Active",
+      "comment": "FUCK YOU I FUCKING HATE YOU LEAVE ME THE FUCK ALONE WITH YOUR VENTING BULLSHIT",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Lefty|"
+    },
+    {
+      "name": "Survive a Night with Trash Gang Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Trash Gang|"
+    },
+    {
+      "name": "Survive a Night with Mr. Hugs Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Mr. Hugs|"
+    },
+    {
+      "name": "Survive a Night with Happy Frog Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Happy Frog|"
+    },
+    {
+      "name": "Survive a Night with Mr. Hippo Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Mr. Hippo|"
+    },
+    {
+      "name": "Survive a Night with Pigpatch Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Pigpatch|"
+    },
+    {
+      "name": "Survive a Night with Nedd Bear Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Nedd Bear|"
+    },
+    {
+      "name": "Survive a Night with Orville Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Orville|"
+    },
+    {
+      "name": "Survive a Night with Music Man Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Music Man|"
+    },
+    {
+      "name": "Survive a Night with Malhare Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Malhare|"
+    },
+    {
+      "name": "Survive a Night with Dreadbear Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Dreadbear|"
+    },
+    {
+      "name": "Survive a Night with Grimm Foxy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Grimm Foxy|"
+    },
+    {
+      "name": "Survive a Night with LolzHax Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|LolzHax|"
+    },
+    {
+      "name": "Survive a Night with Freddy Frostbear Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Freddy Frostbear|"
+    },
+    {
+      "name": "Survive a Night with Glamrock Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Glamrock Freddy|"
+    },
+    {
+      "name": "Survive a Night with Roxanne Wolf Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Roxanne Wolf|"
+    },
+    {
+      "name": "Survive a Night with Montgomery Gator Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Montgomery Gator|"
+    },
+    {
+      "name": "Survive a Night with Glamrock Chica Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Glamrock Chica|"
+    },
+    {
+      "name": "Survive a Night with Sun & Moon Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Sun & Moon|"
+    },
+    {
+      "name": "Survive a Night with DJ Music Man Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|DJ Music Man|"
+    },
+    {
+      "name": "Survive a Night with M.X.E.S. Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|M.X.E.S.|"
+    },
+    {
+      "name": "Survive a Night with The Mimic Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|The Mimic|"
+    },
+    {
+      "name": "Survive a Night with Jackie Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Jackie|"
+    },
+    {
+      "name": "Survive a Night with Big Top Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Big Top|"
+    },
+    {
+      "name": "Survive a Night with Captain Cobalt Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Captain Cobalt|"
+    },
+    {
+      "name": "Survive a Night with White Tiger Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|White Tiger|"
+    },
+    {
+      "name": "Survive a Night with Sleepy Moon Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Sleepy Moon|"
+    },
+    {
+      "name": "Survive a Night with Twisted Wolf Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Twisted Wolf|"
+    },
+    {
+      "name": "Survive a Night with Very Important Pig Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Very Important Pig|"
+    },
+    {
+      "name": "Survive a Night with Ralph Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Ralph|"
+    },
+    {
+      "name": "Survive a Night with Spring-Bonnie? Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Spring-Bonnie?|"
+    },
+    {
+      "name": "Survive a Night with The Reagent Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|The Reagent|"
+    },
+    {
+      "name": "Survive a Night with Sparky Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Sparky|"
+    },
+    {
+      "name": "Survive a Night with Doofas Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Doofas|"
+    },
+    {
+      "name": "Survive a Night with Coffee Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Coffee|"
+    },
+    {
+      "name": "Survive a Night with Animdude Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Animdude|"
+    },
+    {
+      "name": "Survive a Night with Chipper Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Chipper| AND |High-Quality Lumber|"
+    },
+    {
+      "name": "Survive a Night with Candy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Candy|"
+    },
+    {
+      "name": "Survive a Night with Blank Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Blank|"
+    },
+    {
+      "name": "Survive a Night with Ignited Freddy Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Ignited Freddy|"
+    },
+    {
+      "name": "Survive a Night with Popgoes Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Popgoes|"
+    },
+    {
+      "name": "Survive a Night with Archie Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Archie|"
+    },
+    {
+      "name": "Survive a Night with Bon Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Bon|"
+    },
+    {
+      "name": "Survive a Night with Rodney Active",
+      "region": "Custom Night",
+      "category": [
+        "Animatronics"
+      ],
+      "requires": "|Rodney|"
+    },
+    {
+      "name": "View Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Freddy|"
+    },
+    {
+      "name": "View Bonnie Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Bonnie|"
+    },
+    {
+      "name": "View Chica Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Chica|"
+    },
+    {
+      "name": "View Foxy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Foxy|"
+    },
+    {
+      "name": "View Golden Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Golden Freddy|"
+    },
+    {
+      "name": "View Endoskeleton Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Endoskeleton|"
+    },
+    {
+      "name": "View Withered Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Withered Freddy|"
+    },
+    {
+      "name": "View Withered Bonnie Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Withered Bonnie|"
+    },
+    {
+      "name": "View Withered Chica Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Withered Chica|"
+    },
+    {
+      "name": "View Withered Foxy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Withered Foxy|"
+    },
+    {
+      "name": "View Toy Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Toy Freddy|"
+    },
+    {
+      "name": "View Toy Bonnie Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Toy Bonnie|"
+    },
+    {
+      "name": "View Toy Chica Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Toy Chica|"
+    },
+    {
+      "name": "View Mangle Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Mangle|"
+    },
+    {
+      "name": "View Marionette Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Marionette|"
+    },
+    {
+      "name": "View BB Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|BB|"
+    },
+    {
+      "name": "View JJ Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|JJ|"
+    },
+    {
+      "name": "View Shadow Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Shadow Freddy|"
+    },
+    {
+      "name": "View RWQFSFASXC Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|RWQFSFASXC|"
+    },
+    {
+      "name": "View The Phantoms Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|The Phantoms|"
+    },
+    {
+      "name": "View Springtrap Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Springtrap|"
+    },
+    {
+      "name": "View Plushtrap Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Plushtrap|"
+    },
+    {
+      "name": "View Nightmare Fredbear Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Nightmare Fredbear|"
+    },
+    {
+      "name": "View Jack-O-Bonnie Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Jack-O-Bonnie|"
+    },
+    {
+      "name": "View Jack-O-Chica Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Jack-O-Chica|"
+    },
+    {
+      "name": "View Nightmare Mangle Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Nightmare Mangle|"
+    },
+    {
+      "name": "View Nightmare BB Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Nightmare BB|"
+    },
+    {
+      "name": "View Nightmarionne Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Nightmarionne|"
+    },
+    {
+      "name": "View Security Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Security|"
+    },
+    {
+      "name": "View Endoplush Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Endoplush|"
+    },
+    {
+      "name": "View Deedee Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Deedee|"
+    },
+    {
+      "name": "View Lolbit Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Lolbit|"
+    },
+    {
+      "name": "View Foxy.EXE Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Foxy.EXE|"
+    },
+    {
+      "name": "View Chica's Magic Rainbow Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Chica's Magic Rainbow|"
+    },
+    {
+      "name": "View Circus Baby Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Circus Baby|"
+    },
+    {
+      "name": "View Funtime Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Funtime Freddy|"
+    },
+    {
+      "name": "View Funtime Foxy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Funtime Foxy|"
+    },
+    {
+      "name": "View Ballora Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Ballora|"
+    },
+    {
+      "name": "View Ennard Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Ennard|"
+    },
+    {
+      "name": "View Vlad & Clara Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Vlad & Clara|"
+    },
+    {
+      "name": "View Yenndo Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Yenndo|"
+    },
+    {
+      "name": "View Bonnet Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Bonnet|"
+    },
+    {
+      "name": "View Electrobab Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Electrobab|"
+    },
+    {
+      "name": "View Helpy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Helpy|"
+    },
+    {
+      "name": "View Molten Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Molten Freddy|"
+    },
+    {
+      "name": "View Scraptrap Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Scraptrap|"
+    },
+    {
+      "name": "View Scrap Baby Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Scrap Baby|"
+    },
+    {
+      "name": "View Lefty Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Lefty|"
+    },
+    {
+      "name": "View Trash Gang Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Trash Gang|"
+    },
+    {
+      "name": "View Mr. Hugs Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Mr. Hugs|"
+    },
+    {
+      "name": "View Happy Frog Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Happy Frog|"
+    },
+    {
+      "name": "View Mr. Hippo Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Mr. Hippo|"
+    },
+    {
+      "name": "View Pigpatch Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Pigpatch|"
+    },
+    {
+      "name": "View Nedd Bear Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Nedd Bear|"
+    },
+    {
+      "name": "View Orville Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Orville|"
+    },
+    {
+      "name": "View Music Man Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Music Man|"
+    },
+    {
+      "name": "View Malhare Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Malhare|"
+    },
+    {
+      "name": "View Dreadbear Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Dreadbear|"
+    },
+    {
+      "name": "View Grimm Foxy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Grimm Foxy|"
+    },
+    {
+      "name": "View LolzHax Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|LolzHax|"
+    },
+    {
+      "name": "View Freddy Frostbear Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Freddy Frostbear|"
+    },
+    {
+      "name": "View Glamrock Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Glamrock Freddy|"
+    },
+    {
+      "name": "View Roxanne Wolf Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Roxanne Wolf|"
+    },
+    {
+      "name": "View Montgomery Gator Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Montgomery Gator|"
+    },
+    {
+      "name": "View Glamrock Chica Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Glamrock Chica|"
+    },
+    {
+      "name": "View Sun & Moon Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Sun & Moon|"
+    },
+    {
+      "name": "View DJ Music Man Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|DJ Music Man|"
+    },
+    {
+      "name": "View M.X.E.S. Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|M.X.E.S.|"
+    },
+    {
+      "name": "View The Mimic Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|The Mimic|"
+    },
+    {
+      "name": "View Jackie Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Jackie|"
+    },
+    {
+      "name": "View Big Top Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Big Top|"
+    },
+    {
+      "name": "View Captain Cobalt Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Captain Cobalt|"
+    },
+    {
+      "name": "View White Tiger Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|White Tiger|"
+    },
+    {
+      "name": "View Sleepy Moon Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Sleepy Moon|"
+    },
+    {
+      "name": "View Twisted Wolf Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Twisted Wolf|"
+    },
+    {
+      "name": "View Very Important Pig Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Very Important Pig|"
+    },
+    {
+      "name": "View Ralph Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Ralph|"
+    },
+    {
+      "name": "View Spring-Bonnie? Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Spring-Bonnie?|"
+    },
+    {
+      "name": "View The Reagent Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|The Reagent|"
+    },
+    {
+      "name": "View Sparky Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Sparky|"
+    },
+    {
+      "name": "View Doofas Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Doofas|"
+    },
+    {
+      "name": "View Coffee Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Coffee|"
+    },
+    {
+      "name": "View Animdude Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Animdude|"
+    },
+    {
+      "name": "View Chipper Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Chipper|"
+    },
+    {
+      "name": "View Candy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Candy|"
+    },
+    {
+      "name": "View Blank Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Blank|"
+    },
+    {
+      "name": "View Ignited Freddy Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Ignited Freddy|"
+    },
+    {
+      "name": "View Popgoes Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Popgoes|"
+    },
+    {
+      "name": "View Archie Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Archie|"
+    },
+    {
+      "name": "View Bon Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Bon|"
+    },
+    {
+      "name": "View Rodney Gallery Entry",
+      "region": "Character Gallery",
+      "category": [
+        "Character Gallery"
+      ],
+      "requires": "|Rodney|"
+    },
+    {
+      "name": "Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Freddy|"
+    },
+    {
+      "name": "Bonnie Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Bonnie|"
+    },
+    {
+      "name": "Chica Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Chica|"
+    },
+    {
+      "name": "Foxy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Foxy|"
+    },
+    {
+      "name": "Golden Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Golden Freddy|"
+    },
+    {
+      "name": "Endoskeleton Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Endoskeleton|"
+    },
+    {
+      "name": "Withered Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Withered Freddy|"
+    },
+    {
+      "name": "Withered Bonnie Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Withered Bonnie|"
+    },
+    {
+      "name": "Withered Chica Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Withered Chica|"
+    },
+    {
+      "name": "Withered Foxy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Withered Foxy|"
+    },
+    {
+      "name": "Toy Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Toy Freddy|"
+    },
+    {
+      "name": "Toy Bonnie Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Toy Bonnie|"
+    },
+    {
+      "name": "Toy Chica Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Toy Chica|"
+    },
+    {
+      "name": "Mangle Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Mangle|"
+    },
+    {
+      "name": "Marionette Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Marionette|"
+    },
+    {
+      "name": "BB Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|BB|"
+    },
+    {
+      "name": "RWQFSFASXC Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|RWQFSFASXC|"
+    },
+    {
+      "name": "The Phantoms Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|The Phantoms|"
+    },
+    {
+      "name": "Springtrap Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Springtrap|"
+    },
+    {
+      "name": "Plushtrap Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Plushtrap|"
+    },
+    {
+      "name": "Nightmare Fredbear Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Nightmare Fredbear|"
+    },
+    {
+      "name": "Jack-O-Bonnie Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Jack-O-Bonnie|"
+    },
+    {
+      "name": "Jack-O-Chica Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Jack-O-Chica|"
+    },
+    {
+      "name": "Nightmare Mangle Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Nightmare Mangle|"
+    },
+    {
+      "name": "Nightmare BB Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Nightmare BB|"
+    },
+    {
+      "name": "Nightmarionne Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Nightmarionne|"
+    },
+    {
+      "name": "Security Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Security|"
+    },
+    {
+      "name": "Deedee Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Deedee|"
+    },
+    {
+      "name": "Foxy.EXE Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Foxy.EXE|"
+    },
+    {
+      "name": "Circus Baby Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Circus Baby|"
+    },
+    {
+      "name": "Funtime Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Funtime Freddy|"
+    },
+    {
+      "name": "Funtime Foxy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Funtime Foxy|"
+    },
+    {
+      "name": "Ballora Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Ballora|"
+    },
+    {
+      "name": "Ennard Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Ennard|"
+    },
+    {
+      "name": "Yenndo Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Yenndo|"
+    },
+    {
+      "name": "Molten Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Molten Freddy|"
+    },
+    {
+      "name": "Scraptrap Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Scraptrap|"
+    },
+    {
+      "name": "Scrap Baby Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Scrap Baby|"
+    },
+    {
+      "name": "Lefty Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Lefty|"
+    },
+    {
+      "name": "Mr. Hugs Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Mr. Hugs|"
+    },
+    {
+      "name": "Happy Frog Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Happy Frog|"
+    },
+    {
+      "name": "Pigpatch Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Pigpatch|"
+    },
+    {
+      "name": "Nedd Bear Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Nedd Bear|"
+    },
+    {
+      "name": "Orville Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Orville|"
+    },
+    {
+      "name": "Dreadbear Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Dreadbear|"
+    },
+    {
+      "name": "Grimm Foxy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Grimm Foxy|"
+    },
+    {
+      "name": "Glamrock Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Glamrock Freddy|"
+    },
+    {
+      "name": "Roxanne Wolf Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Roxanne Wolf|"
+    },
+    {
+      "name": "Montgomery Gator Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Montgomery Gator|"
+    },
+    {
+      "name": "Glamrock Chica Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Glamrock Chica|"
+    },
+    {
+      "name": "Sun & Moon Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Sun & Moon|"
+    },
+    {
+      "name": "DJ Music Man Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|DJ Music Man|"
+    },
+    {
+      "name": "M.X.E.S. Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|M.X.E.S.|"
+    },
+    {
+      "name": "The Mimic Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|The Mimic|"
+    },
+    {
+      "name": "Jackie Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Jackie|"
+    },
+    {
+      "name": "Big Top Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Big Top|"
+    },
+    {
+      "name": "Captain Cobalt Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Captain Cobalt|"
+    },
+    {
+      "name": "Twisted Wolf Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Twisted Wolf|"
+    },
+    {
+      "name": "Very Important Pig Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Very Important Pig|"
+    },
+    {
+      "name": "Ralph Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Ralph|"
+    },
+    {
+      "name": "Spring-Bonnie? Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Spring-Bonnie?|"
+    },
+    {
+      "name": "The Reagent Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|The Reagent|"
+    },
+    {
+      "name": "Sparky Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Sparky|"
+    },
+    {
+      "name": "Animdude Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Animdude|"
+    },
+    {
+      "name": "Chipper Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Chipper|"
+    },
+    {
+      "name": "Candy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Candy|"
+    },
+    {
+      "name": "Blank Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Blank|"
+    },
+    {
+      "name": "Ignited Freddy Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Ignited Freddy|"
+    },
+    {
+      "name": "Popgoes Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Popgoes|"
+    },
+    {
+      "name": "Archie Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Archie|"
+    },
+    {
+      "name": "Bon Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Bon|"
+    },
+    {
+      "name": "Funtime Chica Jumpscare",
+      "region": "Custom Night",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|King's Prize|"
+    },
+    {
+      "name": "Felix Jumpscare",
+      "region": "The Tower",
+      "category": [
+        "Jumpscaresanity"
+      ],
+      "requires": "|Progressive Felix's Loan:1|"
+    },
+    {
+      "name": "Era of '87",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Golden Freddy| AND |Endoskeleton| AND |Withered Freddy| AND |Withered Bonnie| AND |Withered Chica| AND |Withered Foxy| AND |Toy Freddy| AND |Toy Bonnie| AND |Toy Chica| AND |Mangle| AND |Marionette| AND |BB| AND |JJ| AND |Shadow Freddy| AND |RWQFSFASXC|"
+    },
+    {
+      "name": "Rabbit Season",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Bonnie| AND |Withered Bonnie| AND |Toy Bonnie| AND |RWQFSFASXC| AND |Springtrap| AND |Plushtrap| AND |Malhare|"
+    },
+    {
+      "name": "Rabbit Season 2",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Bonnie| AND |Withered Bonnie| AND |Toy Bonnie| AND |RWQFSFASXC| AND |Springtrap| AND |Plushtrap| AND |Jack-O-Bonnie| AND |Malhare| AND |M.X.E.S.| AND |Spring-Bonnie?| AND |Bon|"
+    },
+    {
+      "name": "Window Watchers",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Endoskeleton| AND |Withered Freddy| AND |Withered Foxy| AND |Marionette| AND |Plushtrap| AND |Dreadbear| AND |Candy|"
+    },
+    {
+      "name": "Window Watchers 2",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Endoskeleton| AND |Withered Freddy| AND |Withered Foxy| AND |Plushtrap| AND |Jack-O-Chica| AND |Deedee| AND |Mr. Hugs| AND |Dreadbear| AND |Grimm Foxy| AND |Roxanne Wolf| AND |Montgomery Gator| AND |Glamrock Chica| AND |Ignited Freddy|"
+    },
+    {
+      "name": "Ladies' Night",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Chica| AND |Withered Chica| AND |Toy Chica| AND |Mangle| AND |Marionette| AND |JJ| AND |The Phantoms| AND |Circus Baby| AND |Funtime Foxy| AND |Ballora| AND |Lolbit| AND |Molten Freddy| AND |Scrap Baby| AND |Lefty|"
+    },
+    {
+      "name": "Ladies' Night 2",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Chica| AND |Withered Chica| AND |Toy Chica| AND |JJ| AND |Jack-O-Chica| AND |Deedee| AND |Chica's Magic Rainbow| AND |Circus Baby| AND |Ballora| AND |Bonnet| AND |Scrap Baby| AND |Happy Frog| AND |Roxanne Wolf| AND |Glamrock Chica| AND |Jackie|"
+    },
+    {
+      "name": "Back Attack",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Yenndo| AND |Scraptrap| AND |Happy Frog| AND |Grimm Foxy| AND |Glamrock Chica| AND |Sun & Moon| AND |The Mimic| AND |Spring-Bonnie?| AND |Blank| AND |Ignited Freddy| AND |Archie| AND |Bon|"
+    },
+    {
+      "name": "Old Friends",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Freddy| AND |Bonnie| AND |Chica| AND |Foxy| AND |Golden Freddy| AND |Endoskeleton| AND |Withered Bonnie| AND |Withered Chica| AND |Mangle| AND |Marionette| AND |BB| AND |RWQFSFASXC| AND |Nightmare Fredbear| AND |Nightmarionne|"
+    },
+    {
+      "name": "New Friends",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|JJ| AND |Shadow Freddy| AND |Plushtrap| AND |Circus Baby| AND |Funtime Freddy| AND |Funtime Foxy| AND |Ballora| AND |Helpy| AND |Music Man| AND |Dreadbear| AND |Candy| AND |Popgoes| AND |Coffee| AND |Animdude| AND |Chipper| AND |Sparky|"
+    },
+    {
+      "name": "Even a Bear!",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Freddy| AND |Golden Freddy| AND |Withered Freddy| AND |Toy Freddy| AND |Shadow Freddy| AND |The Phantoms| AND |Nightmare Fredbear| AND |Funtime Freddy| AND |Helpy| AND |Molten Freddy| AND |Lefty| AND |Dreadbear|"
+    },
+    {
+      "name": "The Second Coming",
+      "region": "Custom Night",
+      "category": [
+        "Standard Presets"
+      ],
+      "requires": "|Withered Freddy| AND |Withered Foxy| AND |Toy Freddy| AND |Toy Bonnie| AND |Toy Chica| AND |The Phantoms| AND |Springtrap| AND |Nightmare BB| AND |Lolbit| AND |Molten Freddy| AND |Scrap Baby| AND |Lefty| AND |Mr. Hippo| AND |Malhare| AND |LolzHax| AND |Twisted Wolf| AND |Rodney|"
+    },
+    {
+      "name": "Withered Without You",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Withered Freddy| AND |Withered Bonnie| AND |Withered Chica| AND |Withered Foxy| AND |Marionette| AND |Ignited Freddy|"
+    },
+    {
+      "name": "Blind Mode",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Freddy| AND |Bonnie| AND |Chica| AND |Foxy| AND |Withered Chica| AND |Toy Bonnie| AND |BB| AND |Shadow Freddy| AND |Nightmarionne| AND |Molten Freddy| AND |Scrap Baby| AND |Mr. Hippo| AND |Music Man| AND |Sparky|"
+    },
+    {
+      "name": "You Bring a Light?",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Endoskeleton| AND |Withered Foxy| AND |Shadow Freddy| AND |RWQFSFASXC| AND |Jack-O-Bonnie| AND |Nightmarionne| AND |Grimm Foxy| AND |Montgomery Gator| AND |Captain Cobalt| AND |Ignited Freddy|"
+    },
+    {
+      "name": "Deafening",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Freddy| AND |Toy Chica| AND |BB| AND |JJ| AND |RWQFSFASXC| AND |Springtrap| AND |Scrap Baby| AND |Music Man| AND |Dreadbear|"
+    },
+    {
+      "name": "What's On TV?",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Freddy| AND |Bonnie| AND |Chica| AND |Foxy| AND |Funtime Freddy| AND |Vlad & Clara| AND |The Reagent|"
+    },
+    {
+      "name": "Watchful Eye",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Freddy| AND |Bonnie| AND |Chica| AND |Foxy| AND |Toy Freddy| AND |Marionette| AND |Springtrap| AND |Nightmare BB| AND |Circus Baby| AND |Funtime Freddy| AND |Funtime Foxy| AND |Ballora| AND |Lolbit| AND |Scrap Baby| AND |Lefty| AND |Malhare| AND |Popgoes| AND |Sparky|"
+    },
+    {
+      "name": "Gaming Hard?",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Toy Freddy|"
+    },
+    {
+      "name": "Embodiment of Scarlet Rainbow",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Chica's Magic Rainbow| AND |Doofas|"
+    },
+    {
+      "name": "Paddleball Panic",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Foxy| AND |Shadow Freddy| AND |Helpy| AND |Coffee|"
+    },
+    {
+      "name": "Paddleball Panic X",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Foxy| AND |Shadow Freddy| AND |Chica's Magic Rainbow| AND |Doofas| AND |Coffee|"
+    },
+    {
+      "name": "The General's Challenge",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Animdude|"
+    },
+    {
+      "name": "Chipper's Revenge",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Lolbit| AND |Chipper|"
+    },
+    {
+      "name": "Blank's Art School",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Blank|"
+    },
+    {
+      "name": "Token Trouble",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Deedee| AND |Circus Baby| AND |Lolbit| AND |Glamrock Chica| AND |Sleepy Moon| AND |Chipper|"
+    },
+    {
+      "name": "Camera Whack-a-Mole",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Marionette| AND |Springtrap| AND |Ballora| AND |Scrap Baby| AND |Malhare| AND |M.X.E.S.| AND |Popgoes| AND |Sparky|"
+    },
+    {
+      "name": "Are You Smarter Than a Frog?",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Happy Frog|"
+    },
+    {
+      "name": "Archie Armageddon",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Archie|"
+    },
+    {
+      "name": "Archie Armageddon 2",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Archie|"
+    },
+    {
+      "name": "Minute 2 Win It",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Toy Freddy| AND |Shadow Freddy| AND |Circus Baby| AND |Ballora| AND |Coffee| AND |Animdude| AND |Chipper|"
+    },
+    {
+      "name": "The LolzHax Shuffle",
+      "region": "Custom Night",
+      "category": [
+        "Special Presets"
+      ],
+      "requires": "|Marionette| AND |LolzHax|"
+    }
+  ]
+}

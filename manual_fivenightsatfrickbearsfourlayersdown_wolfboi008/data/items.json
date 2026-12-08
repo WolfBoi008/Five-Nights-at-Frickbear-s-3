@@ -1,0 +1,1685 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": 1,
+      "name": "Jeremy",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mike",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Vanessa",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Fritz",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Vannabelle",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Michael",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Boss",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Billy",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Clark Fixy",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Fredsweeper Frank",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Henry",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "William",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Edwin",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Fiona",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Hudson",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Elizabeth",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Cassie",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mary",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Strings",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sally",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Old Man Consequences",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Jeremy",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Mike",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Vanessa",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Fritz",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Vannabelle",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Michael",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - The Boss",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Billy",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Clark Fixy",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Fredsweeper Frank",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Henry",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - William",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Edwin",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Fiona",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Hudson",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Elizabeth",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Cassie",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Mary",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Strings",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Sally",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Old Man Consequences",
+      "category": [
+        "Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Bonnie",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Chica",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Foxy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Golden Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Endoskeleton",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Withered Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Withered Bonnie",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Withered Chica",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Withered Foxy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Toy Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Toy Bonnie",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Toy Chica",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Mangle",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Marionette",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "BB",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "JJ",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Shadow Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "RWQFSFASXC",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Phantoms",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Springtrap",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Plushtrap",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Nightmare Fredbear",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Jack-O-Bonnie",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Jack-O-Chica",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Nightmare Mangle",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Nightmare BB",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Nightmarionne",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Security",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Endoplush",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Deedee",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Lolbit",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Foxy.EXE",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Chica's Magic Rainbow",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Circus Baby",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Funtime Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Funtime Foxy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Ballora",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Ennard",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Vlad & Clara",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Yenndo",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Bonnet",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Electrobab",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Helpy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Molten Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Scraptrap",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Scrap Baby",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Lefty",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Trash Gang",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mr. Hugs",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Happy Frog",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Mr. Hippo",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Pigpatch",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Nedd Bear",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Orville",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Music Man",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Malhare",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Dreadbear",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Grimm Foxy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "LolzHax",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Freddy Frostbear",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Glamrock Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Roxanne Wolf",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Montgomery Gator",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Glamrock Chica",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sun & Moon",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "DJ Music Man",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "M.X.E.S.",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Mimic",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Jackie",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Big Top",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Captain Cobalt",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "White Tiger",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sleepy Moon",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Twisted Wolf",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Very Important Pig",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Ralph",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Spring-Bonnie?",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Reagent",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Sparky",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Doofas",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Coffee",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Animdude",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Chipper",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Candy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Blank",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Ignited Freddy",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Popgoes",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Archie",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Bon",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Rodney",
+      "category": [
+        "Animatronics"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Rockstar Freddy",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Rockstar Bonnie",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Rockstar Chica",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Rockstar Foxy",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "El Chip",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Nurse Dollie",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Tipsy Bird",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Browboy",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "The Bobbiedots",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Morse the Mole",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Carnie",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "FazEnt Representative",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Eleanor",
+      "category": [
+        "Four Layers Down Shops"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Dead Ringer",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Overcharge",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Power Hour",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Mini Multiplier",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Employee Discount",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Backdoor Trading",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Cam Radar",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Superfan",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Head Start",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Late Start",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Overstock",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Early Investment",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Tasty Investment",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Felix's Loan",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Fredsweeper Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Air Adventure Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Chomping With Chica Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Puppet Patrol Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Hare Pairs Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Pirate Plunder Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Circus Sorter Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Golden Fredsweeper Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Mangle Tangle Mania Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Cupcake Clicker Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Scott's Slots Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Tipsy Tapper Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Midnight Motorist Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "DoofPix Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Trash Stacker Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Endo Chase Cartridge",
+      "category": [
+        "Minigames"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Fuzzy Dice",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Upgrade Commander",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Power AC",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Bear Change",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive All Ears",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Retina Burner",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Spawnkiller",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Talbert's Files",
+      "category": [
+        "Upgrades"
+      ],
+      "progression": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Crud-2-Cash",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "New Bulbs",
+      "category": [
+        "Upgrades"
+      ],
+      "filler": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Elongator",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Midas Touch",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Supply Closet",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Block1",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive FredTV",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Improved Insulation",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Flashcart",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 3,
+      "name": "Progressive Lockdown Protocol",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Surround Sound",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "R.A.S.C.",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Progressive Mini-Reaper",
+      "category": [
+        "Upgrades"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Mimic Ball",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "King's Prize",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Rewind Clock",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Battery Pack",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Snowcone",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Golden Cupcake",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "AR Mask",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Laser Doors",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Beartrap",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Death Coin",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 2,
+      "name": "Distortion Clock",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Pickles",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "High-Quality Lumber",
+      "category": [
+        "Mendo's Shop"
+      ],
+      "progression": true
+    }
+  ]
+}

@@ -104,7 +104,7 @@
                 "Disabled: Disables all Custom Night Challenge Checks.",
                 "Standard Only: Enables only the 12 Standard Challenges as Checks.",
                 "Special Only: Enables only the 20 Special Challenges as Checks.",
-                "Disabled: Enables both sets of Challenges.",
+                "Both: Enables both sets of Challenges.",
                 "If you want to narrow down which ones you want to do even further, I would recommend making use of priority and/or exclude locations."
             ],
             "values": {
