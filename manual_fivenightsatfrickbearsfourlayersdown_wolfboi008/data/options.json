@@ -7,7 +7,7 @@
                 "Using 'goal' as the name of an option let you override some of the generated goal parameters"
             ],
             "display_name": "The End Objective",
-            "description": "How to End your Randomized playthrough.",
+            "description": "Choose your victory condition.\nRound 10: Beat Round 10 as any Nightguard.\nPhony Boss. Beat Round 10 as any Nightguard while having purchased the Dead Ringer Upgrade, which spawns Phony Boss on Round 10.",
             "aliases": {"easiest": 0},
             "hidden": false
         },

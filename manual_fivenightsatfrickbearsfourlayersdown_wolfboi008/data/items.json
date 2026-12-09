@@ -1171,6 +1171,102 @@
     },
     {
       "count": 1,
+      "name": "Ultra Clock",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Battery",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Snowcone",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Cupcake",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Beartrap",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Doorway",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Dice",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Giftbox",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Picker",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Deathcoin",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Mimic Ball",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Ultra Bomb",
+      "category": [
+        "Ultra Items"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
       "name": "Dead Ringer",
       "category": [
         "Upgrades"
@@ -1464,14 +1560,6 @@
         "Upgrades"
       ],
       "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Talbert's Files",
-      "category": [
-        "Upgrades"
-      ],
-      "progression": true
     },
     {
       "count": 2,
