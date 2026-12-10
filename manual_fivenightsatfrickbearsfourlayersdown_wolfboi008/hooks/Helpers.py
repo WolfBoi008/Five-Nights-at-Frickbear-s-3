@@ -5,6 +5,48 @@ from BaseClasses import MultiWorld
 # Use this if you want to override the default behavior of is_option_enabled
 # Return True to enable the category, False to disable it, or None to use the default behavior
 def before_is_category_enabled(multiworld: MultiWorld, player: int, category_name: str) -> Optional[bool]:
+    if category_name == "Jeremy":
+        return ("Jeremy" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Mike":
+        return ("Mike" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Vanessa":
+        return ("Vanessa" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Fritz":
+        return ("Fritz" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Vannabelle":
+        return ("Vannabelle" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Michael":
+        return ("Michael" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "The Boss":
+        return ("The Boss" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Billy":
+        return ("Billy" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Clark Fixy":
+        return ("Clark Fixy" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Fredsweeper Frank":
+        return ("Fredsweeper Frank" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Henry":
+        return ("Henry" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "William":
+        return ("William" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Edwin":
+        return ("Edwin" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Fiona":
+        return ("Fiona" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Hudson":
+        return ("Hudson" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Elizabeth":
+        return ("Elizabeth" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Cassie":
+        return ("Cassie" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Mary":
+        return ("Mary" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Strings":
+        return ("Strings" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Sally":
+        return ("Sally" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Old Man Consequences":
+        return ("Old Man Consequences" in multiworld.worlds[player].options.nightguard_select.value)
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

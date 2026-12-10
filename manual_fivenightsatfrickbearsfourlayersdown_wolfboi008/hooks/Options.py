@@ -1,5 +1,5 @@
 # Object classes from AP that represent different types of options that you can create
-from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility
+from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility, OptionSet
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value
 from typing import Type, Any
@@ -32,8 +32,17 @@ class TotalCharactersToWinWith(Range):
     range_end = 50
     default = 50
 
+class NightguardSelect(OptionSet):
+    """
+    Choose which Nightguards you would like to add to your run.
+    Simply delete the ones you don't want and they'll be removed from the Multiworld accordingly.
+    """
+    valid_keys = frozenset(["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences"])
+    default = frozenset(["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences"])
+
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
+    options["nightguard_select"] = NightguardSelect
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options
@@ -45,6 +54,8 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
     #  Here's an example on how to add your aliases to the generated goal
     # options.type_hints['goal'].aliases.update({"example": 0, "second_alias": 1})
     # options.type_hints['goal'].options.update({"example": 0, "second_alias": 1})  #for an alias to be valid it must also be in options
+    options.type_hints["global_rounds"].visibility = Visibility.none
+    options.type_hints["nightguard_specific_rounds"].visibility = Visibility.none
     options.type_hints["standard_presets"].visibility = Visibility.none
     options.type_hints["special_presets"].visibility = Visibility.none
     pass

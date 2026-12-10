@@ -171,9 +171,20 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round",
+      "category": [
+        "Rounds",
+        "Global Rounds"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Jeremy",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Jeremy"
       ],
       "progression": true
     },
@@ -181,7 +192,9 @@
       "count": 9,
       "name": "Progressive Round - Mike",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Mike"
       ],
       "progression": true
     },
@@ -189,7 +202,9 @@
       "count": 9,
       "name": "Progressive Round - Vanessa",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Vanessa"
       ],
       "progression": true
     },
@@ -197,7 +212,9 @@
       "count": 9,
       "name": "Progressive Round - Fritz",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Fritz"
       ],
       "progression": true
     },
@@ -205,7 +222,9 @@
       "count": 9,
       "name": "Progressive Round - Vannabelle",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Vannabelle"
       ],
       "progression": true
     },
@@ -213,7 +232,9 @@
       "count": 9,
       "name": "Progressive Round - Michael",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Michael"
       ],
       "progression": true
     },
@@ -221,7 +242,9 @@
       "count": 9,
       "name": "Progressive Round - The Boss",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "The Boss"
       ],
       "progression": true
     },
@@ -229,7 +252,9 @@
       "count": 9,
       "name": "Progressive Round - Billy",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Billy"
       ],
       "progression": true
     },
@@ -237,7 +262,9 @@
       "count": 9,
       "name": "Progressive Round - Clark Fixy",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Clark Fixy"
       ],
       "progression": true
     },
@@ -245,7 +272,9 @@
       "count": 9,
       "name": "Progressive Round - Fredsweeper Frank",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Fredsweeper Frank"
       ],
       "progression": true
     },
@@ -253,7 +282,9 @@
       "count": 9,
       "name": "Progressive Round - Henry",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Henry"
       ],
       "progression": true
     },
@@ -261,7 +292,9 @@
       "count": 9,
       "name": "Progressive Round - William",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "William"
       ],
       "progression": true
     },
@@ -269,7 +302,9 @@
       "count": 9,
       "name": "Progressive Round - Edwin",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Edwin"
       ],
       "progression": true
     },
@@ -277,7 +312,9 @@
       "count": 9,
       "name": "Progressive Round - Fiona",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Fiona"
       ],
       "progression": true
     },
@@ -285,7 +322,9 @@
       "count": 9,
       "name": "Progressive Round - Hudson",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Hudson"
       ],
       "progression": true
     },
@@ -293,7 +332,9 @@
       "count": 9,
       "name": "Progressive Round - Elizabeth",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Elizabeth"
       ],
       "progression": true
     },
@@ -301,7 +342,9 @@
       "count": 9,
       "name": "Progressive Round - Cassie",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Cassie"
       ],
       "progression": true
     },
@@ -309,7 +352,9 @@
       "count": 9,
       "name": "Progressive Round - Mary",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Mary"
       ],
       "progression": true
     },
@@ -317,7 +362,9 @@
       "count": 9,
       "name": "Progressive Round - Strings",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Strings"
       ],
       "progression": true
     },
@@ -325,7 +372,9 @@
       "count": 9,
       "name": "Progressive Round - Sally",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Sally"
       ],
       "progression": true
     },
@@ -333,7 +382,9 @@
       "count": 9,
       "name": "Progressive Round - Old Man Consequences",
       "category": [
-        "Rounds"
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Old Man Consequences"
       ],
       "progression": true
     },

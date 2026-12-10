@@ -77,6 +77,52 @@
             "default": true
         },
 
+        "starting_nightguard": {
+            "type": "Choice",
+            "description": [
+                "Select the Nightguard that you will start the Multiworld with.",
+                "WARNING: Make sure you don't accidentally select one that is not in the nightguard_select Option, or generation is very likely to fail!"
+            ],
+            "values": {
+                "jeremy": 0,
+                "mike": 1,
+                "vanessa": 2,
+                "fritz": 3,
+                "vannabelle": 4,
+                "michael": 5,
+                "the boss": 6,
+                "billy": 7,
+                "clark fixy": 8,
+                "fredsweeper frank": 9,
+                "henry": 10,
+                "william": 11,
+                "edwin": 12,
+                "fiona": 13,
+                "hudson": 14,
+                "elizabeth": 15,
+                "cassie": 16,
+                "mary": 17,
+                "strings": 18,
+                "sally": 19,
+                "old man consequences": 20
+            },
+            "default": 1,
+            "allow_custom_value": false
+        },
+
+        "round_type": {
+            "type": "Choice",
+            "description": [
+                "Would you rather have a general Progressive Round Item that affects all Nightguards or each Nightguard have their own set of Progressive Rounds?"
+            ],
+            "values": {
+                "global": 0,
+                "nightguard_specific": 1
+            },
+            "default": 1,
+            "allow_custom_value": false
+        },
+
         "custom_night_challenges": {
             "type": "Choice",
             "description": [
