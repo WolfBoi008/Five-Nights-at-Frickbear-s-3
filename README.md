@@ -2,6 +2,7 @@
 
 # Please finish the game before you play this Manual. There will be major spoilers.
 
+# Frickbear's 3
 ## Notes
 - This randomizer expects you to finish the game before you play it.
   - This is both because it means you have access to basically everyone in the Custom Night and also so you can experience the game for yourself before you go in blindly during a randomizer.
@@ -29,5 +30,32 @@
 - Custom Night: Toggle Checks related to the Custom Night.
   - Can only be disabled if you don’t have a Custom Night Goal, though Custom Night-related Goals haven't been implemented yet.
 - Jumpscaresanity: Toggle Checks for being jumpscared by each animatronic that can jumpscare you.
-- Achievements: Toggle Checks for completing Achievements.
+- Achievements: Toggle Checks for completing Achievements. (NOT YET IMPLEMENTED)
 - Upgrade Cadet Stories: Toggle Checks for listening to each of Upgrade Cadet's stories.
+# Four Layers Down
+## Notes
+- This randomizer expects you to finish the game before you play it.
+  - This is both because it means you have access to basically everyone in the Custom Night and also so you can experience the game for yourself before you go in blindly during a randomizer.
+## Goals
+- Beat Round 10 as any Nightguard
+- Beat Phony Boss as any Nightguard
+## Items
+- Nightguards (Progression)
+- Progressive Rounds (Progression)
+- Mendo Shop Items (Progression/Useful)
+- Upgrades (Progression/Useful)
+- Animatronics (Progression)
+- Minigames (Useful)
+- Ultra Consumables (Useful)
+- Tokens (Filler)
+## Checks
+- Beating Rounds
+- Viewing Animatronics' Character Gallery Entries
+- Completing a Night with X Animatronic Active
+## Options
+- Starting Nightguard: Choose which Nightguard to start your run with.
+- Nightguard Select: Choose which Nightguard(s) you want to be part of your run.
+- Round Type: Choose whether your Progressive Rounds should be global across all Nightguards or be split per Nightguard.
+- Custom Night: Toggle Checks related to the Custom Night.
+  - Can only be disabled if you don’t have a Custom Night Goal, though Custom Night-related Goals haven't been implemented yet.
+- Jumpscaresanity: Toggle Checks for being jumpscared by each animatronic that can jumpscare you.
