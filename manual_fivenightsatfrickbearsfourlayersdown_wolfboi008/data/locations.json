@@ -1892,6 +1892,96 @@
       "requires": "|Old Man Consequences| AND (|Progressive Round:9| OR |Progressive Round - Old Man Consequences:9|)"
     },
     {
+      "name": "Phantom - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom|"
+    },
+    {
+      "name": "Phantom - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:1| OR |Progressive Round - Phantom:1|)"
+    },
+    {
+      "name": "Phantom - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:2| OR |Progressive Round - Phantom:2|)"
+    },
+    {
+      "name": "Phantom - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:3| OR |Progressive Round - Phantom:3|)"
+    },
+    {
+      "name": "Phantom - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:4| OR |Progressive Round - Phantom:4|)"
+    },
+    {
+      "name": "Phantom - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:5| OR |Progressive Round - Phantom:5|)"
+    },
+    {
+      "name": "Phantom - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:6| OR |Progressive Round - Phantom:6|)"
+    },
+    {
+      "name": "Phantom - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:7| OR |Progressive Round - Phantom:7|)"
+    },
+    {
+      "name": "Phantom - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:8| OR |Progressive Round - Phantom:8|)"
+    },
+    {
+      "name": "Phantom - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Phantom",
+        "Phantom"
+      ],
+      "requires": "|Phantom| AND (|Progressive Round:9| OR |Progressive Round - Phantom:9|)"
+    },
+    {
       "name": "Round 10",
       "region": "The Tower",
       "category": [

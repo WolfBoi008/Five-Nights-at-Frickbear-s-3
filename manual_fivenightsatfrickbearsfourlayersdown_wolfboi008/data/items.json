@@ -5,7 +5,8 @@
       "count": 1,
       "name": "Jeremy",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Jeremy"
       ],
       "progression": true
     },
@@ -13,7 +14,8 @@
       "count": 1,
       "name": "Mike",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Mike"
       ],
       "progression": true
     },
@@ -21,7 +23,8 @@
       "count": 1,
       "name": "Vanessa",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Vanessa"
       ],
       "progression": true
     },
@@ -29,7 +32,8 @@
       "count": 1,
       "name": "Fritz",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Fritz"
       ],
       "progression": true
     },
@@ -37,7 +41,8 @@
       "count": 1,
       "name": "Vannabelle",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Vannabelle"
       ],
       "progression": true
     },
@@ -45,7 +50,8 @@
       "count": 1,
       "name": "Michael",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Michael"
       ],
       "progression": true
     },
@@ -53,7 +59,8 @@
       "count": 1,
       "name": "The Boss",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "The Boss"
       ],
       "progression": true
     },
@@ -61,7 +68,8 @@
       "count": 1,
       "name": "Billy",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Billy"
       ],
       "progression": true
     },
@@ -69,7 +77,8 @@
       "count": 1,
       "name": "Clark Fixy",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Clark Fixy"
       ],
       "progression": true
     },
@@ -77,7 +86,8 @@
       "count": 1,
       "name": "Fredsweeper Frank",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Fredsweeper Frank"
       ],
       "progression": true
     },
@@ -85,7 +95,8 @@
       "count": 1,
       "name": "Henry",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Henry"
       ],
       "progression": true
     },
@@ -93,7 +104,8 @@
       "count": 1,
       "name": "William",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "William"
       ],
       "progression": true
     },
@@ -101,7 +113,8 @@
       "count": 1,
       "name": "Edwin",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Edwin"
       ],
       "progression": true
     },
@@ -109,7 +122,8 @@
       "count": 1,
       "name": "Fiona",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Fiona"
       ],
       "progression": true
     },
@@ -117,7 +131,8 @@
       "count": 1,
       "name": "Hudson",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Hudson"
       ],
       "progression": true
     },
@@ -125,7 +140,8 @@
       "count": 1,
       "name": "Elizabeth",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Elizabeth"
       ],
       "progression": true
     },
@@ -133,7 +149,8 @@
       "count": 1,
       "name": "Cassie",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Cassie"
       ],
       "progression": true
     },
@@ -141,7 +158,8 @@
       "count": 1,
       "name": "Mary",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Mary"
       ],
       "progression": true
     },
@@ -149,7 +167,8 @@
       "count": 1,
       "name": "Strings",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Strings"
       ],
       "progression": true
     },
@@ -157,7 +176,8 @@
       "count": 1,
       "name": "Sally",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Sally"
       ],
       "progression": true
     },
@@ -165,7 +185,17 @@
       "count": 1,
       "name": "Old Man Consequences",
       "category": [
-        "Nightguards"
+        "Nightguards",
+        "Old Man Consequences"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Phantom",
+      "category": [
+        "Nightguards",
+        "Phantom"
       ],
       "progression": true
     },
@@ -385,6 +415,16 @@
         "Rounds",
         "Nightguard-Specific Rounds",
         "Old Man Consequences"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Phantom",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Phantom"
       ],
       "progression": true
     },

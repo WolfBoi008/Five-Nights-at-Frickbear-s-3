@@ -85,7 +85,9 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     if world.options.starting_nightguard.value == 19 and "Sally" not in world.options.nightguard_select.value:
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
     if world.options.starting_nightguard.value == 20 and "Old Man Consequences" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")    
+        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
+    if world.options.starting_nightguard.value == 21 and "Phantom" not in world.options.nightguard_select.value:
+        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
@@ -182,6 +184,8 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
         starting_items.append("Sally")
     elif world.options.starting_nightguard.value == 20:
         starting_items.append("Old Man Consequences")
+    elif world.options.starting_nightguard.value == 21:
+        starting_items.append("Phantom")
     
     for itemName in starting_items:
         item = next(i for i in item_pool if i.name == itemName)

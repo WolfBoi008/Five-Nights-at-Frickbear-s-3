@@ -37,7 +37,7 @@ class NightguardSelect(OptionSet):
     Choose which Nightguards you would like to add to your run.
     Simply delete the ones you don't want and they'll be removed from the Multiworld accordingly.
     """
-    valid_keys = frozenset(["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences"])
+    valid_keys = frozenset(["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Phantom"])
     default = frozenset(["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences"])
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them

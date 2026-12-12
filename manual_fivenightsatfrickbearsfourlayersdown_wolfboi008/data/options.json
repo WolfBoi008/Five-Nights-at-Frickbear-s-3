@@ -104,7 +104,8 @@
                 "mary": 17,
                 "strings": 18,
                 "sally": 19,
-                "old man consequences": 20
+                "old man consequences": 20,
+                "phantom": 21
             },
             "default": 1,
             "allow_custom_value": false
