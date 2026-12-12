@@ -1892,6 +1892,456 @@
       "requires": "|Old Man Consequences| AND (|Progressive Round:9| OR |Progressive Round - Old Man Consequences:9|)"
     },
     {
+      "name": "Andrew - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew|"
+    },
+    {
+      "name": "Andrew - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:1| OR |Progressive Round - Andrew:1|)"
+    },
+    {
+      "name": "Andrew - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:2| OR |Progressive Round - Andrew:2|)"
+    },
+    {
+      "name": "Andrew - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:3| OR |Progressive Round - Andrew:3|)"
+    },
+    {
+      "name": "Andrew - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:4| OR |Progressive Round - Andrew:4|)"
+    },
+    {
+      "name": "Andrew - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:5| OR |Progressive Round - Andrew:5|)"
+    },
+    {
+      "name": "Andrew - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:6| OR |Progressive Round - Andrew:6|)"
+    },
+    {
+      "name": "Andrew - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:7| OR |Progressive Round - Andrew:7|)"
+    },
+    {
+      "name": "Andrew - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:8| OR |Progressive Round - Andrew:8|)"
+    },
+    {
+      "name": "Andrew - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Andrew",
+        "Andrew"
+      ],
+      "requires": "|Andrew| AND (|Progressive Round:9| OR |Progressive Round - Andrew:9|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man|"
+    },
+    {
+      "name": "Dog Man - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:1| OR |Progressive Round - Dog Man:1|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:2| OR |Progressive Round - Dog Man:2|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:3| OR |Progressive Round - Dog Man:3|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:4| OR |Progressive Round - Dog Man:4|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:5| OR |Progressive Round - Dog Man:5|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:6| OR |Progressive Round - Dog Man:6|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:7| OR |Progressive Round - Dog Man:7|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:8| OR |Progressive Round - Dog Man:8|)"
+    },
+    {
+      "name": "Dog Man - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dog Man",
+        "Dog Man"
+      ],
+      "requires": "|Dog Man| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
+    },
+    {
+      "name": "Eevee - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee|"
+    },
+    {
+      "name": "Eevee - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:1| OR |Progressive Round - Eevee:1|)"
+    },
+    {
+      "name": "Eevee - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:2| OR |Progressive Round - Eevee:2|)"
+    },
+    {
+      "name": "Eevee - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:3| OR |Progressive Round - Eevee:3|)"
+    },
+    {
+      "name": "Eevee - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:4| OR |Progressive Round - Eevee:4|)"
+    },
+    {
+      "name": "Eevee - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:5| OR |Progressive Round - Eevee:5|)"
+    },
+    {
+      "name": "Eevee - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:6| OR |Progressive Round - Eevee:6|)"
+    },
+    {
+      "name": "Eevee - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:7| OR |Progressive Round - Eevee:7|)"
+    },
+    {
+      "name": "Eevee - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:8| OR |Progressive Round - Eevee:8|)"
+    },
+    {
+      "name": "Eevee - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Eevee",
+        "Eevee"
+      ],
+      "requires": "|Eevee| AND (|Progressive Round:9| OR |Progressive Round - Eevee:9|)"
+    },
+    {
+      "name": "Grike - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike|"
+    },
+    {
+      "name": "Grike - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:1| OR |Progressive Round - Grike:1|)"
+    },
+    {
+      "name": "Grike - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:2| OR |Progressive Round - Grike:2|)"
+    },
+    {
+      "name": "Grike - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:3| OR |Progressive Round - Grike:3|)"
+    },
+    {
+      "name": "Grike - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:4| OR |Progressive Round - Grike:4|)"
+    },
+    {
+      "name": "Grike - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:5| OR |Progressive Round - Grike:5|)"
+    },
+    {
+      "name": "Grike - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:6| OR |Progressive Round - Grike:6|)"
+    },
+    {
+      "name": "Grike - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:7| OR |Progressive Round - Grike:7|)"
+    },
+    {
+      "name": "Grike - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:8| OR |Progressive Round - Grike:8|)"
+    },
+    {
+      "name": "Grike - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Grike",
+        "Grike"
+      ],
+      "requires": "|Grike| AND (|Progressive Round:9| OR |Progressive Round - Grike:9|)"
+    },
+    {
+      "name": "Ori - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori|"
+    },
+    {
+      "name": "Ori - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:1| OR |Progressive Round - Ori:1|)"
+    },
+    {
+      "name": "Ori - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:2| OR |Progressive Round - Ori:2|)"
+    },
+    {
+      "name": "Ori - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:3| OR |Progressive Round - Ori:3|)"
+    },
+    {
+      "name": "Ori - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:4| OR |Progressive Round - Ori:4|)"
+    },
+    {
+      "name": "Ori - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:5| OR |Progressive Round - Ori:5|)"
+    },
+    {
+      "name": "Ori - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:6| OR |Progressive Round - Ori:6|)"
+    },
+    {
+      "name": "Ori - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:7| OR |Progressive Round - Ori:7|)"
+    },
+    {
+      "name": "Ori - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:8| OR |Progressive Round - Ori:8|)"
+    },
+    {
+      "name": "Ori - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Ori",
+        "Ori"
+      ],
+      "requires": "|Ori| AND (|Progressive Round:9| OR |Progressive Round - Ori:9|)"
+    },
+    {
       "name": "Phantom - Survive Round 1",
       "region": "The Tower",
       "category": [
@@ -1980,6 +2430,96 @@
         "Phantom"
       ],
       "requires": "|Phantom| AND (|Progressive Round:9| OR |Progressive Round - Phantom:9|)"
+    },
+    {
+      "name": "Sonic - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic|"
+    },
+    {
+      "name": "Sonic - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:1| OR |Progressive Round - Sonic:1|)"
+    },
+    {
+      "name": "Sonic - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:2| OR |Progressive Round - Sonic:2|)"
+    },
+    {
+      "name": "Sonic - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:3| OR |Progressive Round - Sonic:3|)"
+    },
+    {
+      "name": "Sonic - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:4| OR |Progressive Round - Sonic:4|)"
+    },
+    {
+      "name": "Sonic - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:5| OR |Progressive Round - Sonic:5|)"
+    },
+    {
+      "name": "Sonic - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:6| OR |Progressive Round - Sonic:6|)"
+    },
+    {
+      "name": "Sonic - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:7| OR |Progressive Round - Sonic:7|)"
+    },
+    {
+      "name": "Sonic - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:8| OR |Progressive Round - Sonic:8|)"
+    },
+    {
+      "name": "Sonic - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Sonic",
+        "Sonic"
+      ],
+      "requires": "|Sonic| AND (|Progressive Round:9| OR |Progressive Round - Sonic:9|)"
     },
     {
       "name": "Round 10",

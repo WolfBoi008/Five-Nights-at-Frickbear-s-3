@@ -192,10 +192,62 @@
     },
     {
       "count": 1,
-      "name": "Phantom",
+      "name": "Andrew",
       "category": [
         "Nightguards",
-        "Phantom"
+        "Andrew"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Dog Man",
+      "category": [
+        "Nightguards",
+        "Dog Man"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Eevee",
+      "category": [
+        "Nightguards",
+        "Eevee"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Grike",
+      "category": [
+        "Nightguards",
+        "Grike"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Ori",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Phantom",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sonic",
+      "category": [
+        "Nightguards",
+        "Sonic"
       ],
       "progression": true
     },
@@ -420,11 +472,71 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round - Andrew",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Andrew"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Dog Man",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Dog Man"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Eevee",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Eevee"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Grike",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Grike"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Ori",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Ori"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Phantom",
       "category": [
         "Rounds",
         "Nightguard-Specific Rounds",
         "Phantom"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Sonic",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Sonic"
       ],
       "progression": true
     },
@@ -1859,6 +1971,14 @@
         "Mendo's Shop"
       ],
       "progression": true
+    },
+    {
+      "count": 0,
+      "name": "Gambling Trap",
+      "category": [
+        "Traps"
+      ],
+      "trap": true
     }
   ]
 }

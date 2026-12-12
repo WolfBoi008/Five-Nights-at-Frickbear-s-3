@@ -47,8 +47,20 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return ("Sally" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Old Man Consequences":
         return ("Old Man Consequences" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Andrew":
+        return ("Andrew" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Dog Man":
+        return ("Dog Man" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Eevee":
+        return ("Eevee" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Grike":
+        return ("Grike" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Ori":
+        return ("Ori" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Phantom":
         return ("Phantom" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Sonic":
+        return ("Sonic" in multiworld.worlds[player].options.nightguard_select.value)
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

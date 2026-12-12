@@ -81,7 +81,7 @@
             "type": "Choice",
             "description": [
                 "Select the Nightguard that you will start the Multiworld with.",
-                "WARNING: Make sure you don't accidentally select one that is not in the nightguard_select Option, or generation is very likely to fail!"
+                "WARNING: Be careful not to select one that is not in the nightguard_select Option!"
             ],
             "values": {
                 "jeremy": 0,
@@ -104,7 +104,12 @@
                 "mary": 17,
                 "strings": 18,
                 "sally": 19,
-                "old man consequences": 20
+                "old man consequences": 20,
+                "andrew": 21,
+                "dog man": 22,
+                "eevee": 23,
+                "grike": 24,
+                "sonic": 25
             },
             "default": 1,
             "allow_custom_value": false
