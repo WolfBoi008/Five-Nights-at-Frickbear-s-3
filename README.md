@@ -56,6 +56,10 @@
 - Starting Nightguard: Choose which Nightguard to start your run with.
 - Nightguard Select: Choose which Nightguard(s) you want to be part of your run.
 - Round Type: Choose whether your Progressive Rounds should be global across all Nightguards or be split per Nightguard.
+- Shops: Should the Four Layers Down Shops be shuffled into the Multiworld?
+- Ultra Items: Should the Ultra Items be shuffled into the Multiworld?
+- Upgrades: Should the Upgrades (excluding Dead Ringer) be shuffled into the Multiworld?
+- Minigames: Should the Minigames be shuffled into the Multiworld?
 - Custom Night: Toggle Checks related to the Custom Night.
   - Can only be disabled if you don’t have a Custom Night Goal, though Custom Night-related Goals haven't been implemented yet.
 - Jumpscaresanity: Toggle Checks for being jumpscared by each animatronic that can jumpscare you.
