@@ -106,10 +106,12 @@
                 "sally": 19,
                 "old man consequences": 20,
                 "andrew": 21,
-                "dog man": 22,
-                "eevee": 23,
-                "grike": 24,
-                "sonic": 25
+                "charles calvin": 22,
+                "dog man": 23,
+                "eevee": 24,
+                "garfield": 25,
+                "grike": 26,
+                "sonic": 27
             },
             "default": 1,
             "allow_custom_value": false
@@ -125,6 +127,60 @@
                 "nightguard_specific": 1
             },
             "default": 1,
+            "allow_custom_value": false
+        },
+
+        "shops": {
+            "type": "Choice",
+            "description": [
+                "Should the Four Layers Down Shops be Items in the Multiworld? You can pick from one of the following:",
+                "Disabled: You get all Four Layers Down Shops as part of Starting Inventory.",
+                "Rockstars Only: You start with Rockstar Freddy, Rockstar Bonnie, and Rockstar Chica. The rest are found within the Multiworld.",
+                "Enabled: All Four Layers Down Shops are Items in the Multiworld."
+            ],
+            "values": {
+                "disabled": 0,
+                "rockstars_only": 1,
+                "enabled": 2
+            },
+            "default": 2,
+            "allow_custom_value": false
+        },
+
+        "ultra_items": {
+            "type": "Toggle",
+            "description": [
+                "Should the Ultra Items be part of the Multiworld?",
+                "True: All Ultra Items are found in the Multiworld.",
+                "False: You get all Ultra Items as part of Starting Inventory."
+            ],
+            "default": true
+        },
+
+        "upgrades": {
+            "type": "Toggle",
+            "description": [
+                "Should the Upgrades be Items in the Multiworld?",
+                "True: All Upgrades are Items in the Multiworld.",
+                "False: You get all Upgrades as part of Starting Inventory (excluding the Dead Ringer)."
+            ],
+            "default": true
+        },
+
+        "minigames": {
+            "type": "Choice",
+            "description": [
+                "Should the Minigames be Items in the Multiworld? You can pick from one of the following:",
+                "Disabled: You get all Minigames as part of Starting Inventory.",
+                "Starting Only: You start with Air Adventure, Chomping with Chica, and Mangle Tangle Mania. The rest are found within the Multiworld.",
+                "Enabled: All Minigames are Items in the Multiworld."
+            ],
+            "values": {
+                "disabled": 0,
+                "starting_only": 1,
+                "enabled": 2
+            },
+            "default": 2,
             "allow_custom_value": false
         },
 

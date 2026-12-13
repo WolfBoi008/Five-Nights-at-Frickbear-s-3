@@ -3,5 +3,8 @@
   "game": "FiveNightsatFrickbearsFourLayersDown",
   "creator": "WolfBoi008",
   "filler_item_name": "Tokens",
-  "death_link": true
+  "death_link": true,
+  "starting_items": [
+    {"item_categories": ["Animatronics"], "random": 1}
+  ]
 }

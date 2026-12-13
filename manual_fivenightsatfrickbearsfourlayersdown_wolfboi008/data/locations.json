@@ -548,7 +548,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss|"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|)"
     },
     {
       "name": "The Boss - Survive Round 2",
@@ -557,7 +557,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:1| OR |Progressive Round - The Boss:1|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:1| OR |Progressive Round - The Boss:1|)"
     },
     {
       "name": "The Boss - Survive Round 3",
@@ -566,7 +566,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:2| OR |Progressive Round - The Boss:2|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:2| OR |Progressive Round - The Boss:2|)"
     },
     {
       "name": "The Boss - Survive Round 4",
@@ -575,7 +575,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:3| OR |Progressive Round - The Boss:3|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:3| OR |Progressive Round - The Boss:3|)"
     },
     {
       "name": "The Boss - Survive Round 5",
@@ -584,7 +584,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:4| OR |Progressive Round - The Boss:4|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:4| OR |Progressive Round - The Boss:4|)"
     },
     {
       "name": "The Boss - Survive Round 6",
@@ -593,7 +593,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:5| OR |Progressive Round - The Boss:5|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:5| OR |Progressive Round - The Boss:5|)"
     },
     {
       "name": "The Boss - Survive Round 7",
@@ -602,7 +602,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:6| OR |Progressive Round - The Boss:6|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:6| OR |Progressive Round - The Boss:6|)"
     },
     {
       "name": "The Boss - Survive Round 8",
@@ -611,7 +611,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:7| OR |Progressive Round - The Boss:7|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:7| OR |Progressive Round - The Boss:7|)"
     },
     {
       "name": "The Boss - Survive Round 9",
@@ -620,7 +620,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:8| OR |Progressive Round - The Boss:8|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:8| OR |Progressive Round - The Boss:8|)"
     },
     {
       "name": "The Boss - Survive Round 10",
@@ -629,7 +629,7 @@
         "Rounds - The Boss",
         "The Boss"
       ],
-      "requires": "|The Boss| AND (|Progressive Round:9| OR |Progressive Round - The Boss:9|)"
+      "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:9| OR |Progressive Round - The Boss:9|)"
     },
     {
       "name": "Billy - Survive Round 1",
@@ -1718,7 +1718,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally|"
+      "requires": "|Sally| AND |@Minigames:5|"
     },
     {
       "name": "Sally - Survive Round 2",
@@ -1727,7 +1727,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:1| OR |Progressive Round - Sally:1|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:1| OR |Progressive Round - Sally:1|)"
     },
     {
       "name": "Sally - Survive Round 3",
@@ -1736,7 +1736,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:2| OR |Progressive Round - Sally:2|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:2| OR |Progressive Round - Sally:2|)"
     },
     {
       "name": "Sally - Survive Round 4",
@@ -1745,7 +1745,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:3| OR |Progressive Round - Sally:3|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:3| OR |Progressive Round - Sally:3|)"
     },
     {
       "name": "Sally - Survive Round 5",
@@ -1754,7 +1754,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:4| OR |Progressive Round - Sally:4|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:4| OR |Progressive Round - Sally:4|)"
     },
     {
       "name": "Sally - Survive Round 6",
@@ -1763,7 +1763,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:5| OR |Progressive Round - Sally:5|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:5| OR |Progressive Round - Sally:5|)"
     },
     {
       "name": "Sally - Survive Round 7",
@@ -1772,7 +1772,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:6| OR |Progressive Round - Sally:6|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:6| OR |Progressive Round - Sally:6|)"
     },
     {
       "name": "Sally - Survive Round 8",
@@ -1781,7 +1781,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:7| OR |Progressive Round - Sally:7|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:7| OR |Progressive Round - Sally:7|)"
     },
     {
       "name": "Sally - Survive Round 9",
@@ -1790,7 +1790,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:8| OR |Progressive Round - Sally:8|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:8| OR |Progressive Round - Sally:8|)"
     },
     {
       "name": "Sally - Survive Round 10",
@@ -1799,7 +1799,7 @@
         "Rounds - Sally",
         "Sally"
       ],
-      "requires": "|Sally| AND (|Progressive Round:9| OR |Progressive Round - Sally:9|)"
+      "requires": "|Sally| AND |@Minigames:5| AND (|Progressive Round:9| OR |Progressive Round - Sally:9|)"
     },
     {
       "name": "Old Man Consequences - Survive Round 1",
@@ -1982,6 +1982,96 @@
       "requires": "|Andrew| AND (|Progressive Round:9| OR |Progressive Round - Andrew:9|)"
     },
     {
+      "name": "Charles Calvin - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin|"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:1| OR |Progressive Round - Charles Calvin:1|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:2| OR |Progressive Round - Charles Calvin:2|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:3| OR |Progressive Round - Charles Calvin:3|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:4| OR |Progressive Round - Charles Calvin:4|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:5| OR |Progressive Round - Charles Calvin:5|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:6| OR |Progressive Round - Charles Calvin:6|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:7| OR |Progressive Round - Charles Calvin:7|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:8| OR |Progressive Round - Charles Calvin:8|)"
+    },
+    {
+      "name": "Charles Calvin - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Charles Calvin",
+        "Charles Calvin"
+      ],
+      "requires": "|Charles Calvin| AND (|Progressive Round:9| OR |Progressive Round - Charles Calvin:9|)"
+    },
+    {
       "name": "Dog Man - Survive Round 1",
       "region": "The Tower",
       "category": [
@@ -2162,6 +2252,96 @@
       "requires": "|Eevee| AND (|Progressive Round:9| OR |Progressive Round - Eevee:9|)"
     },
     {
+      "name": "Garfield - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield|"
+    },
+    {
+      "name": "Garfield - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:1| OR |Progressive Round - Garfield:1|)"
+    },
+    {
+      "name": "Garfield - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:2| OR |Progressive Round - Garfield:2|)"
+    },
+    {
+      "name": "Garfield - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:3| OR |Progressive Round - Garfield:3|)"
+    },
+    {
+      "name": "Garfield - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:4| OR |Progressive Round - Garfield:4|)"
+    },
+    {
+      "name": "Garfield - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:5| OR |Progressive Round - Garfield:5|)"
+    },
+    {
+      "name": "Garfield - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:6| OR |Progressive Round - Garfield:6|)"
+    },
+    {
+      "name": "Garfield - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:7| OR |Progressive Round - Garfield:7|)"
+    },
+    {
+      "name": "Garfield - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:8| OR |Progressive Round - Garfield:8|)"
+    },
+    {
+      "name": "Garfield - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Garfield",
+        "Garfield"
+      ],
+      "requires": "|Garfield| AND (|Progressive Round:9| OR |Progressive Round - Garfield:9|)"
+    },
+    {
       "name": "Grike - Survive Round 1",
       "region": "The Tower",
       "category": [
@@ -2250,6 +2430,96 @@
         "Grike"
       ],
       "requires": "|Grike| AND (|Progressive Round:9| OR |Progressive Round - Grike:9|)"
+    },
+    {
+      "name": "Muffin - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin|"
+    },
+    {
+      "name": "Muffin - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:1| OR |Progressive Round - Muffin:1|)"
+    },
+    {
+      "name": "Muffin - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:2| OR |Progressive Round - Muffin:2|)"
+    },
+    {
+      "name": "Muffin - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:3| OR |Progressive Round - Muffin:3|)"
+    },
+    {
+      "name": "Muffin - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:4| OR |Progressive Round - Muffin:4|)"
+    },
+    {
+      "name": "Muffin - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:5| OR |Progressive Round - Muffin:5|)"
+    },
+    {
+      "name": "Muffin - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:6| OR |Progressive Round - Muffin:6|)"
+    },
+    {
+      "name": "Muffin - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:7| OR |Progressive Round - Muffin:7|)"
+    },
+    {
+      "name": "Muffin - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:8| OR |Progressive Round - Muffin:8|)"
+    },
+    {
+      "name": "Muffin - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Muffin",
+        "Muffin"
+      ],
+      "requires": "|Muffin| AND (|Progressive Round:9| OR |Progressive Round - Muffin:9|)"
     },
     {
       "name": "Ori - Survive Round 1",
@@ -2536,7 +2806,7 @@
       "category": [
         "Goal"
       ],
-      "requires": "|Round 10 Access| AND |Dead Ringer|",
+      "requires": "|Round 10 Access| AND |Rockstar Freddy| AND |Dead Ringer|",
       "victory": true
     },
     {

@@ -88,13 +88,17 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
     if world.options.starting_nightguard.value == 21 and "Andrew" not in world.options.nightguard_select.value:
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 22 and "Dog Man" not in world.options.nightguard_select.value:
+    if world.options.starting_nightguard.value == 22 and "Charles Calvin" not in world.options.nightguard_select.value:
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 23 and "Eevee" not in world.options.nightguard_select.value:
+    if world.options.starting_nightguard.value == 23 and "Dog Man" not in world.options.nightguard_select.value:
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 24 and "Grike" not in world.options.nightguard_select.value:
+    if world.options.starting_nightguard.value == 24 and "Eevee" not in world.options.nightguard_select.value:
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 25 and "Sonic" not in world.options.nightguard_select.value:
+    if world.options.starting_nightguard.value == 25 and "Garfield" not in world.options.nightguard_select.value:
+        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")    
+    if world.options.starting_nightguard.value == 26 and "Grike" not in world.options.nightguard_select.value:
+        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
+    if world.options.starting_nightguard.value == 27 and "Sonic" not in world.options.nightguard_select.value:
             raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
     pass
 
@@ -195,14 +199,139 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     elif world.options.starting_nightguard.value == 21:
         starting_items.append("Andrew")
     elif world.options.starting_nightguard.value == 22:
-        starting_items.append("Dog Man")
+        starting_items.append("Charles Calvin")
     elif world.options.starting_nightguard.value == 23:
-        starting_items.append("Eevee")
+        starting_items.append("Dog Man")
     elif world.options.starting_nightguard.value == 24:
-        starting_items.append("Grike")
+        starting_items.append("Eevee")
     elif world.options.starting_nightguard.value == 25:
+        starting_items.append("Garfield")
+    elif world.options.starting_nightguard.value == 26:
+        starting_items.append("Grike")
+    elif world.options.starting_nightguard.value == 27:
         starting_items.append("Sonic")
-    
+
+    # Check what was selected in the Shops Option and, if needed, update Starting Inventory accordingly.
+    if world.options.shops.value == 0:
+        starting_items.append("Rockstar Freddy")
+        starting_items.append("Rockstar Bonnie")
+        starting_items.append("Rockstar Chica")
+        starting_items.append("Rockstar Foxy")
+        starting_items.append("El Chip")
+        starting_items.append("Nurse Dollie")
+        starting_items.append("Tipsy Bird")
+        starting_items.append("Browboy")
+        starting_items.append("The Bobbiedots")
+        starting_items.append("Morse the Mole")
+        starting_items.append("Carnie")
+        starting_items.append("FazEnt Representative")
+        starting_items.append("Eleanor")
+    elif world.options.shops.value == 1:
+        starting_items.append("Rockstar Freddy")
+        starting_items.append("Rockstar Bonnie")
+        starting_items.append("Rockstar Chica")
+
+    # Check what was selected in the Ultra Items Option and, if needed, update Starting Inventory accordingly.
+    if world.options.ultra_items.value == False:
+        starting_items.append("Ultra Clock")
+        starting_items.append("Ultra Battery")
+        starting_items.append("Ultra Snowcone")
+        starting_items.append("Ultra Cupcake")
+        starting_items.append("Ultra Beartrap")
+        starting_items.append("Ultra Doorway")
+        starting_items.append("Ultra Dice")
+        starting_items.append("Ultra Giftbox")
+        starting_items.append("Ultra Picker")
+        starting_items.append("Ultra Deathcoin")
+        starting_items.append("Ultra Mimic Ball")
+        starting_items.append("Ultra Bomb")
+
+    # Check what was selected in the Upgrades Option and, if needed, update Starting Inventory accordingly.
+    if world.options.upgrades.value == False:
+        starting_items.append("Progressive Overcharge")
+        starting_items.append("Progressive Overcharge")
+        starting_items.append("Power Hour")
+        starting_items.append("Progressive Mini Multiplier")
+        starting_items.append("Progressive Mini Multiplier")
+        starting_items.append("Progressive Mini Multiplier")
+        starting_items.append("Progressive Employee Discount")
+        starting_items.append("Progressive Employee Discount")
+        starting_items.append("Progressive Backdoor Trading")
+        starting_items.append("Progressive Backdoor Trading")
+        starting_items.append("Progressive Backdoor Trading")
+        starting_items.append("Progressive Cam Radar")
+        starting_items.append("Progressive Cam Radar")
+        starting_items.append("Progressive Superfan")
+        starting_items.append("Progressive Superfan")
+        starting_items.append("Progressive Head Start")
+        starting_items.append("Progressive Head Start")
+        starting_items.append("Late Start")
+        starting_items.append("Progressive Overstock")
+        starting_items.append("Progressive Overstock")
+        starting_items.append("Progressive Early Investment")
+        starting_items.append("Progressive Early Investment")
+        starting_items.append("Progressive Early Investment")
+        starting_items.append("Tasty Investment")
+        starting_items.append("Progressive Felix's Loan")
+        starting_items.append("Progressive Felix's Loan")
+        starting_items.append("Progressive Felix's Loan")
+        starting_items.append("Fuzzy Dice")
+        starting_items.append("Upgrade Commander")
+        starting_items.append("Progressive Power AC")
+        starting_items.append("Progressive Power AC")
+        starting_items.append("Progressive Bear Change")
+        starting_items.append("Progressive Bear Change")
+        starting_items.append("Progressive All Ears")
+        starting_items.append("Progressive All Ears")
+        starting_items.append("Progressive Retina Burner")
+        starting_items.append("Progressive Retina Burner")
+        starting_items.append("Spawnkiller")
+        starting_items.append("Progressive Crud-2-Cash")
+        starting_items.append("Progressive Crud-2-Cash")
+        starting_items.append("New Bulbs")
+        starting_items.append("Progressive Elongator")
+        starting_items.append("Progressive Elongator")
+        starting_items.append("Midas Touch")
+        starting_items.append("Progressive Supply Closet")
+        starting_items.append("Progressive Supply Closet")
+        starting_items.append("Block1")
+        starting_items.append("Progressive FredTV")
+        starting_items.append("Progressive FredTV")
+        starting_items.append("Progressive Improved Insulation")
+        starting_items.append("Progressive Improved Insulation")
+        starting_items.append("Flashcart")
+        starting_items.append("Progressive Lockdown Protocol")
+        starting_items.append("Progressive Lockdown Protocol")
+        starting_items.append("Progressive Lockdown Protocol")
+        starting_items.append("Progressive Surround Sound")
+        starting_items.append("Progressive Surround Sound")
+        starting_items.append("R.A.S.C.")
+        starting_items.append("Progressive Mini-Reaper")
+        starting_items.append("Progressive Mini-Reaper")
+
+    # Check what was selected in the Minigames Option and, if needed, update Starting Inventory accordingly.
+    if world.options.minigames.value == 0:
+        starting_items.append("Fredsweeper Cartridge")
+        starting_items.append("Air Adventure Cartridge")
+        starting_items.append("Chomping With Chica Cartridge")
+        starting_items.append("Puppet Patrol Cartridge")
+        starting_items.append("Hare Pairs Cartridge")
+        starting_items.append("Pirate Plunder Cartridge")
+        starting_items.append("Circus Sorter Cartridge")
+        starting_items.append("Golden Fredsweeper Cartridge")
+        starting_items.append("Mangle Tangle Mania Cartridge")
+        starting_items.append("Cupcake Clicker Cartridge")
+        starting_items.append("Scott's Slots Cartridge")
+        starting_items.append("Tipsy Tapper Cartridge")
+        starting_items.append("Midnight Motorist Cartridge")
+        starting_items.append("DoofPix Cartridge")
+        starting_items.append("Trash Stacker Cartridge")
+        starting_items.append("Endo Chase Cartridge")
+    elif world.options.minigames.value == 1:
+        starting_items.append("Air Adventure Cartridge")
+        starting_items.append("Chomping With Chica Cartridge")
+        starting_items.append("Mangle Tangle Mania Cartridge")
+
     for itemName in starting_items:
         item = next(i for i in item_pool if i.name == itemName)
         multiworld.push_precollected(item)

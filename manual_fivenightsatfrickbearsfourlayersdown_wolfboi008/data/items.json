@@ -201,6 +201,15 @@
     },
     {
       "count": 1,
+      "name": "Charles Calvin",
+      "category": [
+        "Nightguards",
+        "Charles Calvin"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Dog Man",
       "category": [
         "Nightguards",
@@ -219,10 +228,27 @@
     },
     {
       "count": 1,
+      "name": "Garfield",
+      "category": [
+        "Nightguards",
+        "Garfield"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Grike",
       "category": [
         "Nightguards",
         "Grike"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Muffin",
+      "category": [
+        "Nightguards"
       ],
       "progression": true
     },
@@ -482,6 +508,16 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round - Charles Calvin",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Charles Calvin"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Dog Man",
       "category": [
         "Rounds",
@@ -502,11 +538,31 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round - Garfield",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Garfield"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Grike",
       "category": [
         "Rounds",
         "Nightguard-Specific Rounds",
         "Grike"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Muffin",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Muffin"
       ],
       "progression": true
     },
@@ -1274,7 +1330,7 @@
       "category": [
         "Four Layers Down Shops"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1586,7 +1642,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1594,7 +1650,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1602,7 +1658,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1610,7 +1666,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1618,7 +1674,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1626,7 +1682,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1634,7 +1690,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1642,7 +1698,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1650,7 +1706,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1658,7 +1714,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1666,7 +1722,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1674,7 +1730,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1682,7 +1738,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1690,7 +1746,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1698,7 +1754,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1706,7 +1762,7 @@
       "category": [
         "Minigames"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1971,6 +2027,14 @@
         "Mendo's Shop"
       ],
       "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Foxy.EXE Cartridge",
+      "category": [
+        "Filler Items"
+      ],
+      "filler": true
     },
     {
       "count": 0,
