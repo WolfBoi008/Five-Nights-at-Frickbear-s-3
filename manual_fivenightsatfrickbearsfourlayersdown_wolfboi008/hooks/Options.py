@@ -1,5 +1,5 @@
 # Object classes from AP that represent different types of options that you can create
-from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility, OptionSet
+from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility, OptionSet, OptionList
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value
 from typing import Type, Any
@@ -32,13 +32,13 @@ class TotalCharactersToWinWith(Range):
     range_end = 50
     default = 50
 
-class NightguardSelect(OptionSet):
+class NightguardSelect(OptionList):
     """
     Choose which Nightguards you would like to add to your run.
     Simply delete the ones you don't want and they'll be removed from the Multiworld accordingly.
     """
-    valid_keys = frozenset(["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Garfield", "Grike", "Muffin", "Ori", "Phantom", "Sonic"])
-    default = frozenset(["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Garfield", "Grike", "Sonic"])
+    valid_keys = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Garfield", "Grike", "Muffin", "Ori", "Phantom", "Sonic"])
+    default = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Garfield", "Grike", "Sonic"])
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
