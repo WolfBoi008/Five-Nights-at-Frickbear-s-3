@@ -74,9 +74,12 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-# If you set your Starting Nightguard to someone who isn't in your set of selected Nightguards, force generation to fail with a custom message.
+    # If you set your Starting Nightguard to someone who isn't in your set of selected Nightguards, force generation to fail with a custom message explaining the problem.
     if Starting_Nightguards[world.options.starting_nightguard.value] not in world.options.nightguard_select.value:
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
+    # If you have Multi-Round 10 as your Goal and you have less Nightguards activated than Nightguards that need to beat Round 10 for your Goal (via the Multi-Round 10 Goal Count Option), force generation to fail with a custom message explaining the problem.
+    if world.options.goal.value == 2 and world.options.multi_round_10_goal_count.value > len(set(world.options.nightguard_select.value)):
+        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has less activated Nightguards in Nightguard Select than they need for them to complete their Multi-Round 10 Goal. Please either lower the number of Nightguards required for Goal or add more Nightguards to the Multiworld.")
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.

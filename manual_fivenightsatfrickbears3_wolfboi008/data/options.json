@@ -97,6 +97,16 @@
             "allow_custom_value": false
         },
 
+        "upgrades": {
+            "type": "Toggle",
+            "description": [
+                "Should the Upgrades be Items in the Multiworld?",
+                "False: You get all Upgrades as part of Starting Inventory (excluding the Talbert's Files).",
+                "True: All Upgrades are Items in the Multiworld."
+            ],
+            "default": true
+        },
+
         "custom_night_challenges": {
             "type": "Choice",
             "description": [

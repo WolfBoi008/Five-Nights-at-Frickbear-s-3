@@ -105,6 +105,19 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+    starting_items = []
+    # Check what was selected in the Upgrades Option and, if needed, update Starting Inventory accordingly.
+    Upgrades = ["Progressive Overcharge", "Progressive Overcharge", "Power Hour", "Progressive Mini Multiplier", "Progressive Mini Multiplier", "Progressive Mini Multiplier", "Progressive Employee Discount", "Progressive Employee Discount", "Progressive Backdoor Trading", "Progressive Backdoor Trading", "Progressive Backdoor Trading", "Progressive Cam Radar", "Progressive Cam Radar", "Progressive Superfan", "Progressive Superfan", "Progressive Head Start", "Progressive Head Start", "Late Start", "Progressive Overstock", "Progressive Overstock", "Progressive Early Investment", "Progressive Early Investment", "Progressive Early Investment", "Tasty Investment", "Progressive Felix's Loan", "Progressive Felix's Loan", "Progressive Felix's Loan", "Fuzzy Dice", "Upgrade Commander", "Progressive Power AC", "Progressive Power AC", "Progressive Bear Change", "Progressive Bear Change", "Progressive All Ears", "Progressive All Ears", "Progressive Retina Burner", "Progressive Retina Burner", "Spawnkiller", "Progressive Crud-2-Cash", "Progressive Crud-2-Cash", "New Bulbs", "Progressive Elongator", "Progressive Elongator", "Midas Touch", "Progressive Supply Closet", "Progressive Supply Closet", "Block1", "Progressive FredTV", "Progressive FredTV", "Progressive Improved Insulation", "Progressive Improved Insulation", "Flashcart", "Progressive Lockdown Protocol", "Progressive Lockdown Protocol", "Progressive Lockdown Protocol", "Progressive Surround Sound", "Progressive Surround Sound", "R.A.S.C.", "Progressive Mini-Reaper", "Progressive Mini-Reaper"]
+    if world.options.upgrades.value == False:
+        starting_items.extend(Upgrades)
+
+    for itemName in starting_items:
+        item = next(i for i in item_pool if i.name == itemName)
+        multiworld.push_precollected(item)
+        item_pool.remove(item)
+    return item_pool
+    
+    
     # Use this hook to remove items from the item pool
     itemNamesToRemove: list[str] = [] # List of item names
 

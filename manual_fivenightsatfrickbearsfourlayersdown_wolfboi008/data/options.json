@@ -7,7 +7,7 @@
                 "Using 'goal' as the name of an option let you override some of the generated goal parameters"
             ],
             "display_name": "The End Objective",
-            "description": "Choose your victory condition.\nRound 10: Beat Round 10 as any Nightguard.\nPhony Boss. Beat Round 10 as any Nightguard while having purchased the Dead Ringer Upgrade, which spawns Phony Boss on Round 10.",
+            "description": "Choose your victory condition.\nRound 10: Beat Round 10 as any Nightguard.\nPhony Boss. Beat Round 10 as any Nightguard while having purchased the Dead Ringer Upgrade, which spawns Phony Boss on Round 10.\nMulti-Round 10: Beat Round 10 with multiple Nightguards. You can choose how many Nightguards you need to beat Round 10 with via the Multi-Round 10 Goal Count Option.",
             "aliases": {"easiest": 0},
             "hidden": false
         },
@@ -72,6 +72,17 @@
                 "template"
             ],
             "default": true
+        },
+
+        "multi_round_10_goal_count": {
+            "type": "Range",
+            "description": [
+                "If your Goal is Multi-Round 10, determine how many Nightguards must be able to beat Round 10 to Goal the game.",
+                "WARNING: Be careful not to set this higher than the amount of Nightguards you have in Nightguard Select or generation will fail!"
+            ],
+            "range_start": 2,
+            "default": 2,
+            "range_end": 31
         },
 
         "starting_nightguard": {
@@ -148,8 +159,8 @@
             "type": "Toggle",
             "description": [
                 "Should the Ultra Items be part of the Multiworld?",
-                "True: All Ultra Items are found in the Multiworld.",
-                "False: You get all Ultra Items as part of Starting Inventory."
+                "False: You get all Ultra Items as part of Starting Inventory.",
+                "True: All Ultra Items are found in the Multiworld."
             ],
             "default": true
         },
@@ -158,8 +169,8 @@
             "type": "Toggle",
             "description": [
                 "Should the Upgrades be Items in the Multiworld?",
-                "True: All Upgrades are Items in the Multiworld.",
-                "False: You get all Upgrades as part of Starting Inventory (excluding the Dead Ringer)."
+                "False: You get all Upgrades as part of Starting Inventory (excluding the Dead Ringer).",
+                "True: All Upgrades are Items in the Multiworld."
             ],
             "default": true
         },

@@ -2810,6 +2810,15 @@
       "victory": true
     },
     {
+      "name": "Multi-Round 10",
+      "region": "The Tower",
+      "category": [
+        "Goal"
+      ],
+      "requires": "{OptionCount(@Round 10 Nightguards, multi_round_10_goal_count)}",
+      "victory": true
+    },
+    {
       "name": "Survive a Night with Freddy Active",
       "region": "Custom Night",
       "category": [
