@@ -38,68 +38,45 @@ import logging
 def hook_get_filler_item_name(world: World, multiworld: MultiWorld, player: int) -> str | bool:
     return False
 
+Starting_Nightguards = [
+    "Jeremy",
+    "Mike",
+    "Vanessa",
+    "Fritz",
+    "Vannabelle",
+    "Michael",
+    "The Boss",
+    "Billy",
+    "Clark Fixy",
+    "Fredsweeper Frank",
+    "Henry",
+    "William",
+    "Edwin",
+    "Fiona",
+    "Hudson",
+    "Elizabeth",
+    "Cassie",
+    "Mary",
+    "Strings",
+    "Sally",
+    "Old Man Consequences",
+    "Andrew",
+    "Charles Calvin",
+    "Dog Man",
+    "Eevee",
+    "Garfield",
+    "Grike",
+    "Sonic"
+]
+
 def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> None:
     """
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-# If you set your Starting Nightguard to someone who isn't in your set of selected Nightguards, force generation to fail with a custom message. This is copy-pasted for every possible Nightguard to make sure every possibility is accounted for.
-    if world.options.starting_nightguard.value == 0 and "Jeremy" not in world.options.nightguard_select.value:
+# If you set your Starting Nightguard to someone who isn't in your set of selected Nightguards, force generation to fail with a custom message.
+    if Starting_Nightguards[world.options.starting_nightguard.value] not in world.options.nightguard_select.value:
         raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 1 and "Mike" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 2 and "Vanessa" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 3 and "Fritz" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 4 and "Vannabelle" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 5 and "Michael" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 6 and "The Boss" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 7 and "Billy" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 8 and "Clark Fixy" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 9 and "Fredsweeper Frank" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 10 and "Henry" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 11 and "William" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 12 and "Edwin" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 13 and "Fiona" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 14 and "Hudson" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 15 and "Elizabeth" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 16 and "Cassie" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 17 and "Mary" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 18 and "Strings" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 19 and "Sally" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 20 and "Old Man Consequences" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 21 and "Andrew" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 22 and "Charles Calvin" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 23 and "Dog Man" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 24 and "Eevee" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 25 and "Garfield" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")    
-    if world.options.starting_nightguard.value == 26 and "Grike" not in world.options.nightguard_select.value:
-        raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
-    if world.options.starting_nightguard.value == 27 and "Sonic" not in world.options.nightguard_select.value:
-            raise OptionError(f"ALERT! Generation has been stopped because {world.player_name} has set their Starting Nightguard to a Nightguard that is NOT currently in their selection of Nightguards that are part of their Multiworld. Please either add them to the selection of Nightguards or choose a different Starting Nightguard.")
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
@@ -154,62 +131,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     starting_items = []
     # Check what Nightguard was selected in the Starting Nightguard Option and add them to the Starting Inventory.
-    if world.options.starting_nightguard.value == 0:
-        starting_items.append("Jeremy")
-    elif world.options.starting_nightguard.value == 1:
-        starting_items.append("Mike")
-    elif world.options.starting_nightguard.value == 2:
-        starting_items.append("Vanessa")
-    elif world.options.starting_nightguard.value == 3:
-        starting_items.append("Fritz")
-    elif world.options.starting_nightguard.value == 4:
-        starting_items.append("Vannabelle")
-    elif world.options.starting_nightguard.value == 5:
-        starting_items.append("Michael")
-    elif world.options.starting_nightguard.value == 6:
-        starting_items.append("The Boss")
-    elif world.options.starting_nightguard.value == 7:
-        starting_items.append("Billy")
-    elif world.options.starting_nightguard.value == 8:
-        starting_items.append("Clark Fixy")
-    elif world.options.starting_nightguard.value == 9:
-        starting_items.append("Fredsweeper Frank")
-    elif world.options.starting_nightguard.value == 10:
-        starting_items.append("Henry")
-    elif world.options.starting_nightguard.value == 11:
-        starting_items.append("William")
-    elif world.options.starting_nightguard.value == 12:
-        starting_items.append("Edwin")
-    elif world.options.starting_nightguard.value == 13:
-        starting_items.append("Fiona")
-    elif world.options.starting_nightguard.value == 14:
-        starting_items.append("Hudson")
-    elif world.options.starting_nightguard.value == 15:
-        starting_items.append("Elizabeth")
-    elif world.options.starting_nightguard.value == 16:
-        starting_items.append("Cassie")
-    elif world.options.starting_nightguard.value == 17:
-        starting_items.append("Mary")
-    elif world.options.starting_nightguard.value == 18:
-        starting_items.append("Strings")
-    elif world.options.starting_nightguard.value == 19:
-        starting_items.append("Sally")
-    elif world.options.starting_nightguard.value == 20:
-        starting_items.append("Old Man Consequences")
-    elif world.options.starting_nightguard.value == 21:
-        starting_items.append("Andrew")
-    elif world.options.starting_nightguard.value == 22:
-        starting_items.append("Charles Calvin")
-    elif world.options.starting_nightguard.value == 23:
-        starting_items.append("Dog Man")
-    elif world.options.starting_nightguard.value == 24:
-        starting_items.append("Eevee")
-    elif world.options.starting_nightguard.value == 25:
-        starting_items.append("Garfield")
-    elif world.options.starting_nightguard.value == 26:
-        starting_items.append("Grike")
-    elif world.options.starting_nightguard.value == 27:
-        starting_items.append("Sonic")
+    starting_items.append(Starting_Nightguards[world.options.starting_nightguard.value])
 
     # Check what was selected in the Shops Option and, if needed, update Starting Inventory accordingly.
     Starting_Shops = ["Rockstar Freddy", "Rockstar Bonnie", "Rockstar Chica"]
