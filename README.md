@@ -36,6 +36,7 @@
 ## Notes
 - This randomizer expects you to finish the game before you play it.
   - This is both because it means you have access to basically everyone in the Custom Night and also so you can experience the game for yourself before you go in blindly during a randomizer.
+- I have been asked about this many times, so I'll reiterate it here. **You do not have to pick exclusively from the Animatronics you have been given on your runs.** The Animatronics are logically intended to do their Checks in Custom Night/Character Gallery.
 ## Goals
 - Beat Round 10 as any Nightguard
 - Beat Phony Boss as any Nightguard
