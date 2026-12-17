@@ -37,8 +37,8 @@ class NightguardSelect(OptionList):
     Choose which Nightguards you would like to add to your run.
     Simply delete the ones you don't want and they'll be removed from the Multiworld accordingly.
     """
-    valid_keys = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Garfield", "Grike", "Muffin", "Ori", "Phantom", "Sonic"])
-    default = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Garfield", "Grike", "Sonic"])
+    valid_keys = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Grike", "Muffin", "Niko", "Ori", "Phantom", "Sonic"])
+    default = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Grike", "Niko", "Sonic"])
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:

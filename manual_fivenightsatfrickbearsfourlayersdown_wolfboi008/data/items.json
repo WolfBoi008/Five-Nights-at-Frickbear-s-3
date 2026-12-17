@@ -228,6 +228,15 @@
     },
     {
       "count": 1,
+      "name": "Fox McCloud",
+      "category": [
+        "Nightguards",
+        "Fox McCloud"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Garfield",
       "category": [
         "Nightguards",
@@ -249,6 +258,15 @@
       "name": "Muffin",
       "category": [
         "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Niko",
+      "category": [
+        "Nightguards",
+        "Niko"
       ],
       "progression": true
     },
@@ -538,6 +556,16 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round - Fox McCloud",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Fox McCloud"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Garfield",
       "category": [
         "Rounds",
@@ -563,6 +591,16 @@
         "Rounds",
         "Nightguard-Specific Rounds",
         "Muffin"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Niko",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Niko"
       ],
       "progression": true
     },
@@ -2043,6 +2081,22 @@
         "Traps"
       ],
       "trap": true
+    },
+    {
+    "count": 0,
+    "name": "20-Second Mute Trap",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
+    },
+    {
+    "count": 0,
+    "name": "Television Trap",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
     }
   ]
 }

@@ -64,8 +64,10 @@ Starting_Nightguards = [
     "Charles Calvin",
     "Dog Man",
     "Eevee",
+    "Fox McCloud",
     "Garfield",
     "Grike",
+    "Niko",
     "Sonic"
 ]
 
@@ -200,6 +202,16 @@ def after_create_items(item_pool: list, world: World, multiworld: MultiWorld, pl
                 item.classification = ItemClassification.useful
             if item.name == "King's Prize":
                 item.classification = ItemClassification.useful
+        # If any of the hidden Nightguards are not present in Nightguard Select, change them into Filler Items.
+        if "Muffin" not in world.options.nightguard_select.value:
+            if item.name == "Muffin":
+                item.classification = ItemClassification.filler
+        if "Ori" not in world.options.nightguard_select.value:
+            if item.name == "Ori":
+                item.classification = ItemClassification.filler
+        if "Phantom" not in world.options.nightguard_select.value:
+            if item.name == "Phantom":
+                item.classification = ItemClassification.filler
     return item_pool
 
 # Called before rules for accessing regions and locations are created. Not clear why you'd want this, but it's here.

@@ -1291,5 +1291,29 @@
       "Shop"
     ],
     "progression": true
+  },
+  {
+    "count": 0,
+    "name": "Gambling Trap",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
+  },
+  {
+    "count": 0,
+    "name": "20-Second Mute Trap",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
+  },
+  {
+    "count": 0,
+    "name": "Television Trap",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
   }
 ]

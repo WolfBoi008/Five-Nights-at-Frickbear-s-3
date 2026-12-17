@@ -82,7 +82,7 @@
             ],
             "range_start": 2,
             "default": 2,
-            "range_end": 31
+            "range_end": 33
         },
 
         "starting_nightguard": {
@@ -117,9 +117,11 @@
                 "charles calvin": 22,
                 "dog man": 23,
                 "eevee": 24,
-                "garfield": 25,
-                "grike": 26,
-                "sonic": 27
+                "fox mccloud": 25,
+                "garfield": 26,
+                "grike": 27,
+                "niko": 28,
+                "sonic": 29
             },
             "default": 1,
             "allow_custom_value": false

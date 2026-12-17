@@ -55,12 +55,16 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return ("Dog Man" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Eevee":
         return ("Eevee" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Fox McCloud":
+        return ("Fox McCloud" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Garfield":
         return ("Garfield" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Grike":
         return ("Grike" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Muffin":
-        return ("Muffin" in multiworld.worlds[player].options.nightguard_select.value)    
+        return ("Muffin" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Niko":
+        return ("Niko" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Ori":
         return ("Ori" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Phantom":
