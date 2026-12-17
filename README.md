@@ -16,6 +16,10 @@
 - Animatronics (Progression)
 - Key Items (Progression)
 - Tokens (Filler)
+- Traps
+  - Gambling Trap: Buy a King's Prize. Ignores if you don't have them unlocked from the item pool.
+  - 20-Second Mute Trap: Mute the game's audio for 20 seconds.
+  - Television Trap: Watch a full episode of The Immortal and The Restless.
 ## Checks
 - Completing Nights
 - Inspecting Animatronics (aka talking to them and considering salvaging them)
@@ -51,6 +55,10 @@
 - Minigames (Useful)
 - Ultra Consumables (Useful)
 - Tokens (Filler)
+- Traps
+  - Gambling Trap: Buy a King's Prize. Ignores if you don't have them unlocked from the item pool.
+  - 20-Second Mute Trap: Mute the game's audio for 20 seconds.
+  - Television Trap: Watch a full episode of The Immortal and The Restless.
 ## Checks
 - Beating Rounds
 - Viewing Animatronics' Character Gallery Entries
