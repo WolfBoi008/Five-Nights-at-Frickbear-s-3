@@ -27,6 +27,7 @@
 ## Options
 - Difficulty: Choose the difficulty of your run. Impacts how hard the game is, primarily by requiring you to salvage an extra animatronic per difficulty above Easy.
   - Difficulty options include Easy, Normal, Hard, and Lunatic.
+- Upgrades: Should the Upgrades (excluding Talbert's Files) be shuffled into the Multiworld?
 - Custom Night: Toggle Checks related to the Custom Night.
   - Can only be disabled if you don’t have a Custom Night Goal, though Custom Night-related Goals haven't been implemented yet.
 - Jumpscaresanity: Toggle Checks for being jumpscared by each animatronic that can jumpscare you.
@@ -40,6 +41,7 @@
 ## Goals
 - Beat Round 10 as any Nightguard
 - Beat Phony Boss as any Nightguard
+- Beat Round 10 as Multiple Nightguards (+ Option to determine how many)
 ## Items
 - Nightguards (Progression)
 - Progressive Rounds (Progression)
