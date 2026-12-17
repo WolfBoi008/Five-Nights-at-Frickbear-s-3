@@ -5,6 +5,8 @@
 - [Garfield](https://gamebanana.com/mods/706385)
 - Grike (do I really have to give a link for this one? It's on the Frickbear's 3 Game Page)
 - [Eevee](https://gamebanana.com/mods/666322)
+- [Fox McCloud](https://gamebanana.com/mods/683315)
+- [Niko](https://gamebanana.com/mods/660955)
 - [Sonic](https://gamebanana.com/mods/733827)
 # SPOILERS!!! DO NOT LOOK BELOW IF YOU WANT TO FIND THE HIDDEN NIGHTGUARDS YOURSELF!
 
