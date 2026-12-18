@@ -1,6 +1,6 @@
 # Shown Custom Nightguards
 - [Andrew](https://gamebanana.com/mods/747835)
-- [Charles](https://gamebanana.com/mods/754736)
+- [Charles Calvin](https://gamebanana.com/mods/754736)
 - [Dog Man](https://gamebanana.com/mods/687652)
 - [Garfield](https://gamebanana.com/mods/706385)
 - Grike (do I really have to give a link for this one? It's on the Frickbear's 3 Game Page)
