@@ -20,6 +20,12 @@
 <br>
 
 # Hidden Custom Nightguards
+- [Girlfriend](https://gamebanana.com/mods/660396)
+- [Hornet](https://gamebanana.com/mods/665082)
+- [Kasane Teto](https://gamebanana.com/mods/661077)
 - [Ori](https://gamebanana.com/mods/667018)
 - [Muffin](https://gamebanana.com/wips/106190)
+- [Nebula Seiun](https://gamebanana.com/wips/106394)
 - [Phantom](https://gamebanana.com/wips/106163)
+- [Uzi Doorman](https://gamebanana.com/mods/665551)
+- [Wario](https://gamebanana.com/mods/664842)
