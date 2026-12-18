@@ -2432,6 +2432,96 @@
       "requires": "|Garfield| AND (|Progressive Round:9| OR |Progressive Round - Garfield:9|)"
     },
     {
+      "name": "Girlfriend - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend|"
+    },
+    {
+      "name": "Girlfriend - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:1| OR |Progressive Round - Girlfriend:1|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:2| OR |Progressive Round - Girlfriend:2|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:3| OR |Progressive Round - Girlfriend:3|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:4| OR |Progressive Round - Girlfriend:4|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:5| OR |Progressive Round - Girlfriend:5|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:6| OR |Progressive Round - Girlfriend:6|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:7| OR |Progressive Round - Girlfriend:7|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:8| OR |Progressive Round - Girlfriend:8|)"
+    },
+    {
+      "name": "Girlfriend - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Girlfriend",
+        "Girlfriend"
+      ],
+      "requires": "|Girlfriend| AND (|Progressive Round:9| OR |Progressive Round - Girlfriend:9|)"
+    },
+    {
       "name": "Grike - Survive Round 1",
       "region": "The Tower",
       "category": [
@@ -2522,6 +2612,186 @@
       "requires": "|Grike| AND (|Progressive Round:9| OR |Progressive Round - Grike:9|)"
     },
     {
+      "name": "Hornet - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet|"
+    },
+    {
+      "name": "Hornet - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:1| OR |Progressive Round - Hornet:1|)"
+    },
+    {
+      "name": "Hornet - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:2| OR |Progressive Round - Hornet:2|)"
+    },
+    {
+      "name": "Hornet - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:3| OR |Progressive Round - Hornet:3|)"
+    },
+    {
+      "name": "Hornet - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:4| OR |Progressive Round - Hornet:4|)"
+    },
+    {
+      "name": "Hornet - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:5| OR |Progressive Round - Hornet:5|)"
+    },
+    {
+      "name": "Hornet - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:6| OR |Progressive Round - Hornet:6|)"
+    },
+    {
+      "name": "Hornet - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:7| OR |Progressive Round - Hornet:7|)"
+    },
+    {
+      "name": "Hornet - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:8| OR |Progressive Round - Hornet:8|)"
+    },
+    {
+      "name": "Hornet - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Hornet",
+        "Hornet"
+      ],
+      "requires": "|Hornet| AND (|Progressive Round:9| OR |Progressive Round - Hornet:9|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto|"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:1| OR |Progressive Round - Kasane Teto:1|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:2| OR |Progressive Round - Kasane Teto:2|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:3| OR |Progressive Round - Kasane Teto:3|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:4| OR |Progressive Round - Kasane Teto:4|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:5| OR |Progressive Round - Kasane Teto:5|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:6| OR |Progressive Round - Kasane Teto:6|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:7| OR |Progressive Round - Kasane Teto:7|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:8| OR |Progressive Round - Kasane Teto:8|)"
+    },
+    {
+      "name": "Kasane Teto - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Kasane Teto",
+        "Kasane Teto"
+      ],
+      "requires": "|Kasane Teto| AND (|Progressive Round:9| OR |Progressive Round - Kasane Teto:9|)"
+    },
+    {
       "name": "Muffin - Survive Round 1",
       "region": "The Tower",
       "category": [
@@ -2610,6 +2880,96 @@
         "Muffin"
       ],
       "requires": "|Muffin| AND (|Progressive Round:9| OR |Progressive Round - Muffin:9|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun|"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:1| OR |Progressive Round - Nebula Seiun:1|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:2| OR |Progressive Round - Nebula Seiun:2|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:3| OR |Progressive Round - Nebula Seiun:3|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:4| OR |Progressive Round - Nebula Seiun:4|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:5| OR |Progressive Round - Nebula Seiun:5|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:6| OR |Progressive Round - Nebula Seiun:6|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:7| OR |Progressive Round - Nebula Seiun:7|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:8| OR |Progressive Round - Nebula Seiun:8|)"
+    },
+    {
+      "name": "Nebula Seiun - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Nebula Seiun",
+        "Nebula Seiun"
+      ],
+      "requires": "|Nebula Seiun| AND (|Progressive Round:9| OR |Progressive Round - Nebula Seiun:9|)"
     },
     {
       "name": "Niko - Survive Round 1",
@@ -2972,12 +3332,192 @@
       "requires": "|Sonic| AND (|Progressive Round:9| OR |Progressive Round - Sonic:9|)"
     },
     {
+      "name": "Uzi Doorman - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman|"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:1| OR |Progressive Round - Uzi Doorman:1|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:2| OR |Progressive Round - Uzi Doorman:2|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:3| OR |Progressive Round - Uzi Doorman:3|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:4| OR |Progressive Round - Uzi Doorman:4|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:5| OR |Progressive Round - Uzi Doorman:5|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:6| OR |Progressive Round - Uzi Doorman:6|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:7| OR |Progressive Round - Uzi Doorman:7|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:8| OR |Progressive Round - Uzi Doorman:8|)"
+    },
+    {
+      "name": "Uzi Doorman - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Uzi Doorman",
+        "Uzi Doorman"
+      ],
+      "requires": "|Uzi Doorman| AND (|Progressive Round:9| OR |Progressive Round - Uzi Doorman:9|)"
+    },
+    {
+      "name": "Wario - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario|"
+    },
+    {
+      "name": "Wario - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:1| OR |Progressive Round - Wario:1|)"
+    },
+    {
+      "name": "Wario - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:2| OR |Progressive Round - Wario:2|)"
+    },
+    {
+      "name": "Wario - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:3| OR |Progressive Round - Wario:3|)"
+    },
+    {
+      "name": "Wario - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:4| OR |Progressive Round - Wario:4|)"
+    },
+    {
+      "name": "Wario - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:5| OR |Progressive Round - Wario:5|)"
+    },
+    {
+      "name": "Wario - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:6| OR |Progressive Round - Wario:6|)"
+    },
+    {
+      "name": "Wario - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:7| OR |Progressive Round - Wario:7|)"
+    },
+    {
+      "name": "Wario - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:8| OR |Progressive Round - Wario:8|)"
+    },
+    {
+      "name": "Wario - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Wario",
+        "Wario"
+      ],
+      "requires": "|Wario| AND (|Progressive Round:9| OR |Progressive Round - Wario:9|)"
+    },
+    {
       "name": "Round 10",
       "region": "The Tower",
       "category": [
         "Goal"
       ],
-      "requires": "|Round 10 Access|",
+      "requires": "|@Round 10 Nightguards:1|",
       "victory": true
     },
     {
@@ -2986,7 +3526,7 @@
       "category": [
         "Goal"
       ],
-      "requires": "|Round 10 Access| AND |Rockstar Freddy| AND |Dead Ringer|",
+      "requires": "|@Round 10 Nightguards:1| AND |Rockstar Freddy| AND |Dead Ringer|",
       "victory": true
     },
     {

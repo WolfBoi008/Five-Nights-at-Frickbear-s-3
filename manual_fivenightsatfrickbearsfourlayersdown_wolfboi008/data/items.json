@@ -246,6 +246,14 @@
     },
     {
       "count": 1,
+      "name": "Girlfriend",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Grike",
       "category": [
         "Nightguards",
@@ -255,7 +263,31 @@
     },
     {
       "count": 1,
+      "name": "Hornet",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Kasane Teto",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Muffin",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Nebula Seiun",
       "category": [
         "Nightguards"
       ],
@@ -292,6 +324,22 @@
       "category": [
         "Nightguards",
         "Sonic"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Uzi Doorman",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Wario",
+      "category": [
+        "Nightguards"
       ],
       "progression": true
     },
@@ -576,6 +624,16 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round - Girlfriend",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Girlfriend"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Grike",
       "category": [
         "Rounds",
@@ -586,11 +644,41 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round - Hornet",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Hornet"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Kasane Teto",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Kasane Teto"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Muffin",
       "category": [
         "Rounds",
         "Nightguard-Specific Rounds",
         "Muffin"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Nebula Seiun",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Nebula Seiun"
       ],
       "progression": true
     },
@@ -631,6 +719,26 @@
         "Rounds",
         "Nightguard-Specific Rounds",
         "Sonic"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Uzi Doorman",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Uzi Doorman"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Wario",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Wario"
       ],
       "progression": true
     },
@@ -2065,6 +2173,14 @@
         "Mendo's Shop"
       ],
       "progression": true
+    },
+    {
+      "count": 4,
+      "name": "Progressive Lower Difficulty",
+      "category": [
+        "Difficulty"
+      ],
+      "useful": true
     },
     {
       "count": 1,

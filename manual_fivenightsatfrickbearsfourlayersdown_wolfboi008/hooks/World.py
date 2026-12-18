@@ -138,6 +138,20 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     # Check what Nightguard was selected in the Starting Nightguard Option and add them to the Starting Inventory.
     starting_items.append(Starting_Nightguards[world.options.starting_nightguard.value])
 
+    # Add a number of Progressive Lower Difficulty Items to Starting Inventory based on what was selected in the Starting Difficulty Option.
+    Easy = ["Progressive Lower Difficulty", "Progressive Lower Difficulty", "Progressive Lower Difficulty", "Progressive Lower Difficulty",]
+    Normal = ["Progressive Lower Difficulty", "Progressive Lower Difficulty", "Progressive Lower Difficulty"]
+    Hard = ["Progressive Lower Difficulty", "Progressive Lower Difficulty"]
+    Lunatic = ["Progressive Lower Difficulty"]
+    if world.options.starting_difficulty.value == 0:
+        starting_items.extend(Easy)
+    elif world.options.starting_difficulty.value == 1:
+        starting_items.extend(Normal)
+    elif world.options.starting_difficulty.value == 2:
+        starting_items.extend(Hard)
+    elif world.options.starting_difficulty.value == 3:
+        starting_items.extend(Lunatic)
+
     # Check what was selected in the Shops Option and, if needed, update Starting Inventory accordingly.
     Starting_Shops = ["Rockstar Freddy", "Rockstar Bonnie", "Rockstar Chica"]
     Shops = ["Rockstar Freddy", "Rockstar Bonnie", "Rockstar Chica", "Rockstar Foxy", "El Chip", "Nurse Dollie", "Tipsy Bird", 
@@ -203,15 +217,33 @@ def after_create_items(item_pool: list, world: World, multiworld: MultiWorld, pl
             if item.name == "King's Prize":
                 item.classification = ItemClassification.useful
         # If any of the hidden Nightguards are not present in Nightguard Select, change them into Filler Items.
+        if "Girlfriend" not in world.options.nightguard_select.value:
+            if item.name == "Girlfriend":
+                item.classification = ItemClassification.filler
+        if "Hornet" not in world.options.nightguard_select.value:
+            if item.name == "Hornet":
+                item.classification = ItemClassification.filler
+        if "Kasane Teto" not in world.options.nightguard_select.value:
+            if item.name == "Kasane Teto":
+                item.classification = ItemClassification.filler
         if "Muffin" not in world.options.nightguard_select.value:
             if item.name == "Muffin":
                 item.classification = ItemClassification.filler
+        if "Nebula Seiun" not in world.options.nightguard_select.value:
+            if item.name == "Nebula Seiun":
+                item.classification = ItemClassification.filler                
         if "Ori" not in world.options.nightguard_select.value:
             if item.name == "Ori":
                 item.classification = ItemClassification.filler
         if "Phantom" not in world.options.nightguard_select.value:
             if item.name == "Phantom":
                 item.classification = ItemClassification.filler
+        if "Uzi Doorman" not in world.options.nightguard_select.value:
+            if item.name == "Uzi Doorman":
+                item.classification = ItemClassification.filler                
+        if "Wario" not in world.options.nightguard_select.value:
+            if item.name == "Wario":
+                item.classification = ItemClassification.filler                
     return item_pool
 
 # Called before rules for accessing regions and locations are created. Not clear why you'd want this, but it's here.

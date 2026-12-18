@@ -82,7 +82,7 @@
             ],
             "range_start": 2,
             "default": 2,
-            "range_end": 33
+            "range_end": 39
         },
 
         "starting_nightguard": {
@@ -135,6 +135,25 @@
             "values": {
                 "global": 0,
                 "nightguard_specific": 1
+            },
+            "default": 1,
+            "allow_custom_value": false
+        },
+
+        "starting_difficulty": {
+            "type": "Choice",
+            "description": [
+                "Choose what Difficulty you start with.",
+                "For every Difficulty under your Starting Difficulty, there will be a copy of a Progressive Lower Difficulty Item placed in the Multiworld.",
+                "This will allow you to lower your Difficulty further, as the name suggests.",
+                "CAUTION: Difficulty does NOT affect logic in any way. Choose whatever your personal preference is or face the consequences."
+            ],
+            "values": {
+                "easy": 0,
+                "normal": 1,
+                "hard": 2,
+                "lunatic": 3,
+                "nightmare": 4
             },
             "default": 1,
             "allow_custom_value": false

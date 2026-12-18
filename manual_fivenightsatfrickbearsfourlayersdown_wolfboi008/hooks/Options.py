@@ -36,8 +36,11 @@ class NightguardSelect(OptionList):
     """
     Choose which Nightguards you would like to add to your run.
     Simply delete the ones you don't want and they'll be removed from the Multiworld accordingly.
+    Hint: While some Custom Nightguards are shown, there's also a handful that are hidden and can only be found in the Multiworld.
+    (or cheating and looking at the Markdown file on the GitHub page)
+    If you find them, then that means they're supported and you can make them part of your next Multiworld if you wish. Keep your eyes open!
     """
-    valid_keys = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Grike", "Muffin", "Niko", "Ori", "Phantom", "Sonic"])
+    valid_keys = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Girlfriend", "Grike", "Hornet", "Kasane Teto", "Muffin", "Nebula Seiun", "Niko", "Ori", "Phantom", "Sonic", "Uzi Doorman", "Wario"])
     default = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Grike", "Niko", "Sonic"])
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them

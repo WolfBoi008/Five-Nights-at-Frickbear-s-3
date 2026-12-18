@@ -5,6 +5,7 @@ from BaseClasses import MultiWorld
 # Use this if you want to override the default behavior of is_option_enabled
 # Return True to enable the category, False to disable it, or None to use the default behavior
 def before_is_category_enabled(multiworld: MultiWorld, player: int, category_name: str) -> Optional[bool]:
+    # Assign the Nightguards in Nightguard Select to their respective Items and Checks, which also allows them to be disabled if they are absent from the Nightguard Select list.
     if category_name == "Jeremy":
         return ("Jeremy" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Mike":
@@ -59,10 +60,18 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return ("Fox McCloud" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Garfield":
         return ("Garfield" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Girlfriend":
+        return ("Girlfriend" in multiworld.worlds[player].options.nightguard_select.value)    
     if category_name == "Grike":
         return ("Grike" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Hornet":
+        return ("Hornet" in multiworld.worlds[player].options.nightguard_select.value)    
+    if category_name == "Kasane Teto":
+        return ("Kasane Teto" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Muffin":
         return ("Muffin" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Nebula Seiun":
+        return ("Nebula Seiun" in multiworld.worlds[player].options.nightguard_select.value)    
     if category_name == "Niko":
         return ("Niko" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Ori":
@@ -71,6 +80,10 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return ("Phantom" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Sonic":
         return ("Sonic" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Uzi Doorman":
+        return ("Uzi Doorman" in multiworld.worlds[player].options.nightguard_select.value)    
+    if category_name == "Wario":
+        return ("Wario" in multiworld.worlds[player].options.nightguard_select.value)
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled
