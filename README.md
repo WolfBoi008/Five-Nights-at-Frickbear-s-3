@@ -66,6 +66,7 @@
 ## Options
 - Starting Nightguard: Choose which Nightguard to start your run with.
 - Nightguard Select: Choose which Nightguard(s) you want to be part of your run.
+- Starting Difficulty: Choose the Difficulty that you start your game on. Will add some Progressive Lower Difficulty Items to the item pool to get you down to Easy Difficulty if you picked a Difficulty above it.
 - Round Type: Choose whether your Progressive Rounds should be global across all Nightguards or be split per Nightguard.
 - Shops: Should the Four Layers Down Shops be shuffled into the Multiworld?
 - Ultra Items: Should the Ultra Items be shuffled into the Multiworld?
