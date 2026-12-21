@@ -7,7 +7,7 @@
                 "Using 'goal' as the name of an option let you override some of the generated goal parameters"
             ],
             "display_name": "The End Objective",
-            "description": "Choose your victory condition.\nRound 10: Beat Round 10 as any Nightguard.\nPhony Boss. Beat Round 10 as any Nightguard while having purchased the Dead Ringer Upgrade, which spawns Phony Boss on Round 10.\nMulti-Round 10: Beat Round 10 with multiple Nightguards. You can choose how many Nightguards you need to beat Round 10 with via the Multi-Round 10 Goal Count Option.",
+            "description": "Choose your victory condition.\nRound 10: Beat Round 10 as any Nightguard.\nPhony Boss. Beat Round 10 as any Nightguard while having purchased the Dead Ringer Upgrade, which spawns Phony Boss on Round 10.\nMulti-Round 10: Beat Round 10 with multiple Nightguards. You can choose how many Nightguards you need to beat Round 10 with via the Multi-Round 10 Goal Count Option.\nMulti-Phony Boss: Same as Multi-Round 10, but you must beat Phony Boss on Round 10.",
             "aliases": {"easiest": 0},
             "hidden": false
         },
@@ -77,7 +77,7 @@
         "multi_round_10_goal_count": {
             "type": "Range",
             "description": [
-                "If your Goal is Multi-Round 10, determine how many Nightguards must be able to beat Round 10 to Goal the game.",
+                "If your Goal is Multi-Round 10 or Multi-Phony Boss, determine how many Nightguards must be able to complete a run to Goal the game.",
                 "WARNING: Be careful not to set this higher than the amount of Nightguards you have in Nightguard Select or generation will fail!"
             ],
             "range_start": 2,
@@ -130,7 +130,10 @@
         "round_type": {
             "type": "Choice",
             "description": [
-                "Would you rather have a general Progressive Round Item that affects all Nightguards or each Nightguard have their own set of Progressive Rounds?"
+                "Would you rather have a general Progressive Round Item that affects all Nightguards or each Nightguard have their own set of Progressive Rounds?",
+                "If you're joining a Sync, Global is recommended (for somewhat faster pace).",
+                "If you're joining an Async, Nightguard-Specific is recommended (because speed mostly doesn't matter).",
+                "Of course, that's just developer opinion, so pick your personal preference."
             ],
             "values": {
                 "global": 0,
