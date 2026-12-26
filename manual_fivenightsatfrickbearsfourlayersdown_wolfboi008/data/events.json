@@ -55,7 +55,7 @@
                 "Round 10 Nightguards",
                 "The Boss' Content"
             ],
-            "requires": "|The Boss| AND (|Progressive Round:9| OR |Progressive Round - The Boss:9|)"
+            "requires": "|The Boss| AND (|Air Adventure Cartridge| OR |Chomping With Chica Cartridge| OR |Mangle Tangle Mania Cartridge|) AND (|Progressive Round:9| OR |Progressive Round - The Boss:9|)"
         },
         {
             "name": "Round 10 Access - Billy",
@@ -63,7 +63,7 @@
                 "Round 10 Nightguards",
                 "Billy's Content"
             ],
-            "requires": "|Billy| AND (|Progressive Round:9| OR |Progressive Round - Billy:9|)"
+            "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:9| OR |Progressive Round - Billy:9|)"
         },
         {
             "name": "Round 10 Access - Clark Fixy",
@@ -95,7 +95,7 @@
                 "Round 10 Nightguards",
                 "William's Content"
             ],
-            "requires": "|William| AND (|Progressive Round:9| OR |Progressive Round - William:9|)"
+            "requires": "|William| AND |Beartrap| AND (|Progressive Round:9| OR |Progressive Round - William:9|)"
         },
         {
             "name": "Round 10 Access - Edwin",
@@ -170,6 +170,14 @@
             "requires": "|Old Man Consequences| AND (|Progressive Round:9| OR |Progressive Round - Old Man Consequences:9|)"
         },
         {
+            "name": "Round 10 Access - Amy",
+            "category": [
+                "Round 10 Nightguards",
+                "Amy's Content"
+            ],
+            "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:9| OR |Progressive Round - Amy:9|)"
+        },
+        {
             "name": "Round 10 Access - Andrew",
             "category": [
                 "Round 10 Nightguards",
@@ -178,12 +186,20 @@
             "requires": "|Andrew| AND (|Progressive Round:9| OR |Progressive Round - Andrew:9|)"
         },
         {
+            "name": "Round 10 Access - Batman",
+            "category": [
+                "Round 10 Nightguards",
+                "Batman's Content"
+            ],
+            "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:9| OR |Progressive Round - Batman:9|)"
+        },
+        {
             "name": "Round 10 Access - Charles Calvin",
             "category": [
                 "Round 10 Nightguards",
                 "Charles Calvin's Content"
             ],
-            "requires": "|Charles Calvin| AND (|Progressive Round:9| OR |Progressive Round - Charles Calvin:9|)"
+            "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:9| OR |Progressive Round - Charles Calvin:9|)"
         },
         {
             "name": "Round 10 Access - Dog Man",
@@ -191,7 +207,7 @@
                 "Round 10 Nightguards",
                 "Dog Man's Content"
             ],
-            "requires": "|Dog Man| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
+            "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
         },
         {
             "name": "Round 10 Access - Eevee",
@@ -207,7 +223,7 @@
                 "Round 10 Nightguards",
                 "Fox McCloud's Content"
             ],
-            "requires": "|Fox McCloud| AND (|Progressive Round:9| OR |Progressive Round - Fox McCloud:9|)"
+            "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:9| OR |Progressive Round - Fox McCloud:9|)"
         },
         {
             "name": "Round 10 Access - Garfield",
@@ -215,7 +231,7 @@
                 "Round 10 Nightguards",
                 "Garfield's Content"
             ],
-            "requires": "|Garfield| AND (|Progressive Round:9| OR |Progressive Round - Garfield:9|)"
+            "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:9| OR |Progressive Round - Garfield:9|)"
         },
         {
             "name": "Round 10 Access - Girlfriend",
@@ -223,7 +239,7 @@
                 "Round 10 Nightguards",
                 "Girlfriend's Content"
             ],
-            "requires": "|Girlfriend| AND (|Progressive Round:9| OR |Progressive Round - Girlfriend:9|)"
+            "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:9| OR |Progressive Round - Girlfriend:9|)"
         },
         {
             "name": "Round 10 Access - Grike",
@@ -247,7 +263,7 @@
                 "Round 10 Nightguards",
                 "Kasane Teto's Content"
             ],
-            "requires": "|Kasane Teto| AND (|Progressive Round:9| OR |Progressive Round - Kasane Teto:9|)"
+            "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:9| OR |Progressive Round - Kasane Teto:9|)"
         },
         {
             "name": "Round 10 Access - Muffin",
@@ -255,7 +271,7 @@
                 "Round 10 Nightguards",
                 "Muffin's Content"
             ],
-            "requires": "|Muffin| AND (|Progressive Round:9| OR |Progressive Round - Muffin:9|)"
+            "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:9| OR |Progressive Round - Muffin:9|)"
         },
         {
             "name": "Round 10 Access - Nebula Seiun",
@@ -263,7 +279,7 @@
                 "Round 10 Nightguards",
                 "Nebula Seiun's Content"
             ],
-            "requires": "|Nebula Seiun| AND (|Progressive Round:9| OR |Progressive Round - Nebula Seiun:9|)"
+            "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:9| OR |Progressive Round - Nebula Seiun:9|)"
         },
         {
             "name": "Round 10 Access - Niko",
@@ -271,7 +287,7 @@
                 "Round 10 Nightguards",
                 "Niko's Content"
             ],
-            "requires": "|Niko| AND (|Progressive Round:9| OR |Progressive Round - Niko:9|)"
+            "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:9| OR |Progressive Round - Niko:9|)"
         },
         {
             "name": "Round 10 Access - Ori",
@@ -279,7 +295,7 @@
                 "Round 10 Nightguards",
                 "Ori's Content"
             ],
-            "requires": "|Ori| AND (|Progressive Round:9| OR |Progressive Round - Ori:9|)"
+            "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:9| OR |Progressive Round - Ori:9|)"
         },
         {
             "name": "Round 10 Access - Phantom",
@@ -287,7 +303,7 @@
                 "Round 10 Nightguards",
                 "Phantom's Content"
             ],
-            "requires": "|Phantom| AND (|Progressive Round:9| OR |Progressive Round - Phantom:9|)"
+            "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:9| OR |Progressive Round - Phantom:9|)"
         },
         {
             "name": "Round 10 Access - Sonic",
@@ -303,7 +319,7 @@
                 "Round 10 Nightguards",
                 "Uzi Doorman's Content"
             ],
-            "requires": "|Uzi Doorman| AND (|Progressive Round:9| OR |Progressive Round - Uzi Doorman:9|)"
+            "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:9| OR |Progressive Round - Uzi Doorman:9|)"
         },
         {
             "name": "Round 10 Access - Wario",
@@ -311,7 +327,7 @@
                 "Round 10 Nightguards",
                 "Wario's Content"
             ],
-            "requires": "|Wario| AND (|Progressive Round:9| OR |Progressive Round - Wario:9|)"
+            "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:9| OR |Progressive Round - Wario:9|)"
         }
     ]
 }

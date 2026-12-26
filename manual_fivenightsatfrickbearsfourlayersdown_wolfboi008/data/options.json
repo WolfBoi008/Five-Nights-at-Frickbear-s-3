@@ -82,7 +82,7 @@
             ],
             "range_start": 2,
             "default": 2,
-            "range_end": 39
+            "range_end": 41
         },
 
         "starting_nightguard": {

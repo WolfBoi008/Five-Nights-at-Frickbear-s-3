@@ -48,8 +48,12 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return ("Sally" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Old Man Consequences' Content":
         return ("Old Man Consequences" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Amy's Content":
+        return ("Amy" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Andrew's Content":
         return ("Andrew" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Batman's Content":
+        return ("Batman" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Charles Calvin's Content":
         return ("Charles Calvin" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Dog Man's Content":

@@ -210,40 +210,79 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
 # The complete item pool prior to being set for generation is provided here, in case you want to make changes to it
 def after_create_items(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     for item in item_pool:
-        # Make the Felix's Loan Upgrade and King's Prize Shop Item Useful instead of Progression if Jumpscaresanity is disabled.
-        if world.options.jumpscaresanity.value == False:
-            if item.name == "Progressive Felix's Loan":
-                item.classification = ItemClassification.useful
-            if item.name == "King's Prize":
-                item.classification = ItemClassification.useful
+        # Make Progressive Felix's Loan Useful instead of Progression if Jumpscaresanity is disabled. Would also change King's Prize, but Amy uses it so that gets checked further down.
+        if world.options.jumpscaresanity.value == False and item.name == "Progressive Felix's Loan":
+            item.classification = ItemClassification.useful
+
         # If any of the hidden Nightguards are not present in Nightguard Select, change them into Filler Items.
-        if "Girlfriend" not in world.options.nightguard_select.value:
-            if item.name == "Girlfriend":
-                item.classification = ItemClassification.filler
-        if "Hornet" not in world.options.nightguard_select.value:
-            if item.name == "Hornet":
-                item.classification = ItemClassification.filler
-        if "Kasane Teto" not in world.options.nightguard_select.value:
-            if item.name == "Kasane Teto":
-                item.classification = ItemClassification.filler
-        if "Muffin" not in world.options.nightguard_select.value:
-            if item.name == "Muffin":
-                item.classification = ItemClassification.filler
-        if "Nebula Seiun" not in world.options.nightguard_select.value:
-            if item.name == "Nebula Seiun":
-                item.classification = ItemClassification.filler                
-        if "Ori" not in world.options.nightguard_select.value:
-            if item.name == "Ori":
-                item.classification = ItemClassification.filler
-        if "Phantom" not in world.options.nightguard_select.value:
-            if item.name == "Phantom":
-                item.classification = ItemClassification.filler
-        if "Uzi Doorman" not in world.options.nightguard_select.value:
-            if item.name == "Uzi Doorman":
-                item.classification = ItemClassification.filler                
-        if "Wario" not in world.options.nightguard_select.value:
-            if item.name == "Wario":
-                item.classification = ItemClassification.filler                
+        if "Amy" not in world.options.nightguard_select.value and item.name == "Amy":
+            item.classification = ItemClassification.filler
+        if "Batman" not in world.options.nightguard_select.value and item.name == "Batman":
+            item.classification = ItemClassification.filler
+        if "Girlfriend" not in world.options.nightguard_select.value and item.name == "Girlfriend":
+            item.classification = ItemClassification.filler
+        if "Hornet" not in world.options.nightguard_select.value and item.name == "Hornet":
+            item.classification = ItemClassification.filler
+        if "Kasane Teto" not in world.options.nightguard_select.value and item.name == "Kasane Teto":
+            item.classification = ItemClassification.filler
+        if "Muffin" not in world.options.nightguard_select.value and item.name == "Muffin":
+            item.classification = ItemClassification.filler
+        if "Nebula Seiun" not in world.options.nightguard_select.value and item.name == "Nebula Seiun":
+            item.classification = ItemClassification.filler
+        if "Ori" not in world.options.nightguard_select.value and item.name == "Ori":
+            item.classification = ItemClassification.filler
+        if "Phantom" not in world.options.nightguard_select.value and item.name == "Phantom":
+            item.classification = ItemClassification.filler
+        if "Uzi Doorman" not in world.options.nightguard_select.value and item.name == "Uzi Doorman":
+            item.classification = ItemClassification.filler
+        if "Wario" not in world.options.nightguard_select.value and item.name == "Wario":
+            item.classification = ItemClassification.filler
+
+        # If Billy and Dog Man are not present in Nightguard Select, change Progressive FredTV into a Useful Item.
+        if "Billy" not in world.options.nightguard_select.value and "Dog Man" not in world.options.nightguard_select.value and item.name == "Progressive FredTV":
+            item.classification = ItemClassification.useful
+        # If William and Batman are not present in Nightguard Select, change Beartrap into a Useful Item.
+        if "William" not in world.options.nightguard_select.value and "Batman" not in world.options.nightguard_select.value and item.name == "Beartrap":
+            item.classification = ItemClassification.useful
+        # If Amy is not present in Nightguard Select, change Midas Touch into a Useful Item.
+        if "Amy" not in world.options.nightguard_select.value and item.name == "Midas Touch":
+            item.classification = ItemClassification.useful
+        # If Jumpscaresanity is disabled and Amy is not present in Nightguard Select, change King's Prize into a Useful Item.
+        if world.options.jumpscaresanity.value == False and "Amy" not in world.options.nightguard_select.value and item.name == "King's Prize":
+            item.classification = ItemClassification.useful
+        # If Batman is not present in Nightguard Select, change Block1 and Progressive Early Investment into Useful Items.
+        if "Batman" not in world.options.nightguard_select.value and item.name in ("Block1", "Progressive Early Investment"):
+            item.classification = ItemClassification.useful
+        # If Batman, Girlfriend, and Muffin are not present in Nightguard Select, change Progressive All Ears into a Useful Item.
+        if "Batman" not in world.options.nightguard_select.value and "Girlfriend" not in world.options.nightguard_select.value and "Muffin" not in world.options.nightguard_select.value and item.name == "Progressive All Ears":
+            item.classification = ItemClassification.useful
+        # If Charles Calvin is not present in Nightguard Select, change Progressive Cam Radar and R.A.S.C. into Useful Items.
+        if "Charles Calvin" not in world.options.nightguard_select.value and item.name in ("Progressive Cam Radar", "R.A.S.C."):
+            item.classification = ItemClassification.useful
+        # If Garfield is not present in Nightguard Select, change Ultra Cupcake into a Useful Item.
+        if "Garfield" not in world.options.nightguard_select.value and item.name == "Ultra Cupcake":
+            item.classification = ItemClassification.useful
+        # If Kasane Teto is not present in Nightguard Select, change Progressive Surround Sound into a Useful Item.
+        if "Kasane Teto" not in world.options.nightguard_select.value and item.name == "Progressive Surround Sound":
+            item.classification = ItemClassification.useful
+        # If Nebula Seiun is not present in Nightguard Select, change Progressive Backdoor Trading, Flashcart, Ultra Doorway, Ultra Dice, Ultra Picker, and Ultra Deathcoin into Useful Items.
+        if "Nebula Seiun" not in world.options.nightguard_select.value and item.name in ("Progressive Backdoor Trading", "Flashcart", "Ultra Doorway", "Ultra Dice", "Ultra Picker", "Ultra Deathcoin"):
+            item.classification = ItemClassification.useful
+        # If Niko is not present in Nightguard Select, change Ultra Bomb into a Useful Item.
+        if "Niko" not in world.options.nightguard_select.value and item.name == "Ultra Bomb":
+            item.classification = ItemClassification.useful
+        # If Ori is not present in Nightguard Select, change New Bulbs into a Useful Item.
+        if "Ori" not in world.options.nightguard_select.value and item.name == "New Bulbs":
+            item.classification = ItemClassification.useful
+        # If Niko and Ori are not present in Nightguard Select, change Progressive Retina Burner into a Useful Item.
+        if "Niko" not in world.options.nightguard_select.value and "Ori" not in world.options.nightguard_select.value and item.name == "Progressive Retina Burner":
+            item.classification = ItemClassification.useful
+        # If Phantom is not present in Nightguard Select, change Spawnkiller, Deathcoin, and Ultra Giftbox into Useful Items.
+        if "Phantom" not in world.options.nightguard_select.value and item.name in ("Spawnkiller", "Deathcoin", "Ultra Giftbox"):
+            item.classification = ItemClassification.useful
+        # If Uzi Doorman is not present in Nightguard Select, change Progressive Lockdown Protocol into a Useful Item.
+        if "Uzi Doorman" not in world.options.nightguard_select.value and item.name == "Progressive Lockdown Protocol":
+            item.classification = ItemClassification.useful
     return item_pool
 
 # Called before rules for accessing regions and locations are created. Not clear why you'd want this, but it's here.

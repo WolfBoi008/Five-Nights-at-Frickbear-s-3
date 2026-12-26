@@ -1,5 +1,5 @@
 # Object classes from AP that represent different types of options that you can create
-from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility, OptionSet, OptionList
+from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Visibility, OptionList
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value
 from typing import Type, Any
@@ -40,7 +40,7 @@ class NightguardSelect(OptionList):
     (or cheating and looking at the Markdown file on the GitHub page)
     If you find them, then that means they're supported and you can make them part of your next Multiworld if you wish. Keep your eyes open!
     """
-    valid_keys = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Girlfriend", "Grike", "Hornet", "Kasane Teto", "Muffin", "Nebula Seiun", "Niko", "Ori", "Phantom", "Sonic", "Uzi Doorman", "Wario"])
+    valid_keys = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Amy", "Andrew", "Batman", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Girlfriend", "Grike", "Hornet", "Kasane Teto", "Muffin", "Nebula Seiun", "Niko", "Ori", "Phantom", "Sonic", "Uzi Doorman", "Wario"])
     default = (["Jeremy", "Mike", "Vanessa", "Fritz", "Vannabelle", "Michael", "The Boss", "Billy", "Clark Fixy", "Fredsweeper Frank", "Henry", "William", "Edwin", "Fiona", "Hudson", "Elizabeth", "Cassie", "Mary", "Strings", "Sally", "Old Man Consequences", "Andrew", "Charles Calvin", "Dog Man", "Eevee", "Fox McCloud", "Garfield", "Grike", "Niko", "Sonic"])
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them

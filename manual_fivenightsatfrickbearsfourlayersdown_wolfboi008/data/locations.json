@@ -638,7 +638,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy|"
+      "requires": "|Billy| AND |Progressive FredTV:2|"
     },
     {
       "name": "Billy - Survive Round 2",
@@ -647,7 +647,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:1| OR |Progressive Round - Billy:1|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:1| OR |Progressive Round - Billy:1|)"
     },
     {
       "name": "Billy - Survive Round 3",
@@ -656,7 +656,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:2| OR |Progressive Round - Billy:2|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:2| OR |Progressive Round - Billy:2|)"
     },
     {
       "name": "Billy - Survive Round 4",
@@ -665,7 +665,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:3| OR |Progressive Round - Billy:3|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:3| OR |Progressive Round - Billy:3|)"
     },
     {
       "name": "Billy - Survive Round 5",
@@ -674,7 +674,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:4| OR |Progressive Round - Billy:4|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:4| OR |Progressive Round - Billy:4|)"
     },
     {
       "name": "Billy - Survive Round 6",
@@ -683,7 +683,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:5| OR |Progressive Round - Billy:5|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:5| OR |Progressive Round - Billy:5|)"
     },
     {
       "name": "Billy - Survive Round 7",
@@ -692,7 +692,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:6| OR |Progressive Round - Billy:6|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:6| OR |Progressive Round - Billy:6|)"
     },
     {
       "name": "Billy - Survive Round 8",
@@ -701,7 +701,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:7| OR |Progressive Round - Billy:7|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:7| OR |Progressive Round - Billy:7|)"
     },
     {
       "name": "Billy - Survive Round 9",
@@ -710,7 +710,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:8| OR |Progressive Round - Billy:8|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:8| OR |Progressive Round - Billy:8|)"
     },
     {
       "name": "Billy - Survive Round 10",
@@ -719,7 +719,7 @@
         "Rounds - Billy",
         "Billy's Content"
       ],
-      "requires": "|Billy| AND (|Progressive Round:9| OR |Progressive Round - Billy:9|)"
+      "requires": "|Billy| AND |Progressive FredTV:2| AND (|Progressive Round:9| OR |Progressive Round - Billy:9|)"
     },
     {
       "name": "Clark Fixy - Survive Round 1",
@@ -998,7 +998,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William|"
+      "requires": "|William| AND |Beartrap|"
     },
     {
       "name": "William - Survive Round 2",
@@ -1007,7 +1007,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:1| OR |Progressive Round - William:1|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:1| OR |Progressive Round - William:1|)"
     },
     {
       "name": "William - Survive Round 3",
@@ -1016,7 +1016,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:2| OR |Progressive Round - William:2|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:2| OR |Progressive Round - William:2|)"
     },
     {
       "name": "William - Survive Round 4",
@@ -1025,7 +1025,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:3| OR |Progressive Round - William:3|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:3| OR |Progressive Round - William:3|)"
     },
     {
       "name": "William - Survive Round 5",
@@ -1034,7 +1034,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:4| OR |Progressive Round - William:4|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:4| OR |Progressive Round - William:4|)"
     },
     {
       "name": "William - Survive Round 6",
@@ -1043,7 +1043,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:5| OR |Progressive Round - William:5|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:5| OR |Progressive Round - William:5|)"
     },
     {
       "name": "William - Survive Round 7",
@@ -1052,7 +1052,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:6| OR |Progressive Round - William:6|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:6| OR |Progressive Round - William:6|)"
     },
     {
       "name": "William - Survive Round 8",
@@ -1061,7 +1061,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:7| OR |Progressive Round - William:7|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:7| OR |Progressive Round - William:7|)"
     },
     {
       "name": "William - Survive Round 9",
@@ -1070,7 +1070,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:8| OR |Progressive Round - William:8|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:8| OR |Progressive Round - William:8|)"
     },
     {
       "name": "William - Survive Round 10",
@@ -1079,7 +1079,7 @@
         "Rounds - William",
         "William's Content"
       ],
-      "requires": "|William| AND (|Progressive Round:9| OR |Progressive Round - William:9|)"
+      "requires": "|William| AND |Beartrap| AND (|Progressive Round:9| OR |Progressive Round - William:9|)"
     },
     {
       "name": "Edwin - Survive Round 1",
@@ -1892,6 +1892,96 @@
       "requires": "|Old Man Consequences| AND (|Progressive Round:9| OR |Progressive Round - Old Man Consequences:9|)"
     },
     {
+      "name": "Amy - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize|"
+    },
+    {
+      "name": "Amy - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:1| OR |Progressive Round - Amy:1|)"
+    },
+    {
+      "name": "Amy - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:2| OR |Progressive Round - Amy:2|)"
+    },
+    {
+      "name": "Amy - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:3| OR |Progressive Round - Amy:3|)"
+    },
+    {
+      "name": "Amy - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:4| OR |Progressive Round - Amy:4|)"
+    },
+    {
+      "name": "Amy - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:5| OR |Progressive Round - Amy:5|)"
+    },
+    {
+      "name": "Amy - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:6| OR |Progressive Round - Amy:6|)"
+    },
+    {
+      "name": "Amy - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:7| OR |Progressive Round - Amy:7|)"
+    },
+    {
+      "name": "Amy - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:8| OR |Progressive Round - Amy:8|)"
+    },
+    {
+      "name": "Amy - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Amy",
+        "Amy's Content"
+      ],
+      "requires": "|Amy| AND |Midas Touch| AND |King's Prize| AND (|Progressive Round:9| OR |Progressive Round - Amy:9|)"
+    },
+    {
       "name": "Andrew - Survive Round 1",
       "region": "The Tower",
       "category": [
@@ -1982,13 +2072,103 @@
       "requires": "|Andrew| AND (|Progressive Round:9| OR |Progressive Round - Andrew:9|)"
     },
     {
+      "name": "Batman - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2|"
+    },
+    {
+      "name": "Batman - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:1| OR |Progressive Round - Batman:1|)"
+    },
+    {
+      "name": "Batman - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:2| OR |Progressive Round - Batman:2|)"
+    },
+    {
+      "name": "Batman - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:3| OR |Progressive Round - Batman:3|)"
+    },
+    {
+      "name": "Batman - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:4| OR |Progressive Round - Batman:4|)"
+    },
+    {
+      "name": "Batman - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:5| OR |Progressive Round - Batman:5|)"
+    },
+    {
+      "name": "Batman - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:6| OR |Progressive Round - Batman:6|)"
+    },
+    {
+      "name": "Batman - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:7| OR |Progressive Round - Batman:7|)"
+    },
+    {
+      "name": "Batman - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:8| OR |Progressive Round - Batman:8|)"
+    },
+    {
+      "name": "Batman - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Batman",
+        "Batman's Content"
+      ],
+      "requires": "|Batman| AND |Progressive All Ears:1| AND |Block1| AND |Beartrap| AND |Progressive Early Investment:2| AND (|Progressive Round:9| OR |Progressive Round - Batman:9|)"
+    },
+    {
       "name": "Charles Calvin - Survive Round 1",
       "region": "The Tower",
       "category": [
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin|"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.|"
     },
     {
       "name": "Charles Calvin - Survive Round 2",
@@ -1997,7 +2177,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:1| OR |Progressive Round - Charles Calvin:1|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:1| OR |Progressive Round - Charles Calvin:1|)"
     },
     {
       "name": "Charles Calvin - Survive Round 3",
@@ -2006,7 +2186,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:2| OR |Progressive Round - Charles Calvin:2|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:2| OR |Progressive Round - Charles Calvin:2|)"
     },
     {
       "name": "Charles Calvin - Survive Round 4",
@@ -2015,7 +2195,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:3| OR |Progressive Round - Charles Calvin:3|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:3| OR |Progressive Round - Charles Calvin:3|)"
     },
     {
       "name": "Charles Calvin - Survive Round 5",
@@ -2024,7 +2204,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:4| OR |Progressive Round - Charles Calvin:4|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:4| OR |Progressive Round - Charles Calvin:4|)"
     },
     {
       "name": "Charles Calvin - Survive Round 6",
@@ -2033,7 +2213,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:5| OR |Progressive Round - Charles Calvin:5|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:5| OR |Progressive Round - Charles Calvin:5|)"
     },
     {
       "name": "Charles Calvin - Survive Round 7",
@@ -2042,7 +2222,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:6| OR |Progressive Round - Charles Calvin:6|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:6| OR |Progressive Round - Charles Calvin:6|)"
     },
     {
       "name": "Charles Calvin - Survive Round 8",
@@ -2051,7 +2231,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:7| OR |Progressive Round - Charles Calvin:7|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:7| OR |Progressive Round - Charles Calvin:7|)"
     },
     {
       "name": "Charles Calvin - Survive Round 9",
@@ -2060,7 +2240,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:8| OR |Progressive Round - Charles Calvin:8|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:8| OR |Progressive Round - Charles Calvin:8|)"
     },
     {
       "name": "Charles Calvin - Survive Round 10",
@@ -2069,7 +2249,7 @@
         "Rounds - Charles Calvin",
         "Charles Calvin's Content"
       ],
-      "requires": "|Charles Calvin| AND (|Progressive Round:9| OR |Progressive Round - Charles Calvin:9|)"
+      "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:9| OR |Progressive Round - Charles Calvin:9|)"
     },
     {
       "name": "Dog Man - Survive Round 1",
@@ -2078,7 +2258,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man|"
+      "requires": "|Dog Man| AND |Progressive FredTV:2|"
     },
     {
       "name": "Dog Man - Survive Round 2",
@@ -2087,7 +2267,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:1| OR |Progressive Round - Dog Man:1|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:1| OR |Progressive Round - Dog Man:1|)"
     },
     {
       "name": "Dog Man - Survive Round 3",
@@ -2096,7 +2276,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:2| OR |Progressive Round - Dog Man:2|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:2| OR |Progressive Round - Dog Man:2|)"
     },
     {
       "name": "Dog Man - Survive Round 4",
@@ -2105,7 +2285,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:3| OR |Progressive Round - Dog Man:3|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:3| OR |Progressive Round - Dog Man:3|)"
     },
     {
       "name": "Dog Man - Survive Round 5",
@@ -2114,7 +2294,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:4| OR |Progressive Round - Dog Man:4|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:4| OR |Progressive Round - Dog Man:4|)"
     },
     {
       "name": "Dog Man - Survive Round 6",
@@ -2123,7 +2303,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:5| OR |Progressive Round - Dog Man:5|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:5| OR |Progressive Round - Dog Man:5|)"
     },
     {
       "name": "Dog Man - Survive Round 7",
@@ -2132,7 +2312,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:6| OR |Progressive Round - Dog Man:6|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:6| OR |Progressive Round - Dog Man:6|)"
     },
     {
       "name": "Dog Man - Survive Round 8",
@@ -2141,7 +2321,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:7| OR |Progressive Round - Dog Man:7|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:7| OR |Progressive Round - Dog Man:7|)"
     },
     {
       "name": "Dog Man - Survive Round 9",
@@ -2150,7 +2330,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:8| OR |Progressive Round - Dog Man:8|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:8| OR |Progressive Round - Dog Man:8|)"
     },
     {
       "name": "Dog Man - Survive Round 10",
@@ -2159,7 +2339,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
+      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
     },
     {
       "name": "Eevee - Survive Round 1",
@@ -2258,7 +2438,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud|"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge|"
     },
     {
       "name": "Fox McCloud - Survive Round 2",
@@ -2267,7 +2447,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:1| OR |Progressive Round - Fox McCloud:1|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:1| OR |Progressive Round - Fox McCloud:1|)"
     },
     {
       "name": "Fox McCloud - Survive Round 3",
@@ -2276,7 +2456,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:2| OR |Progressive Round - Fox McCloud:2|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:2| OR |Progressive Round - Fox McCloud:2|)"
     },
     {
       "name": "Fox McCloud - Survive Round 4",
@@ -2285,7 +2465,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:3| OR |Progressive Round - Fox McCloud:3|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:3| OR |Progressive Round - Fox McCloud:3|)"
     },
     {
       "name": "Fox McCloud - Survive Round 5",
@@ -2294,7 +2474,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:4| OR |Progressive Round - Fox McCloud:4|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:4| OR |Progressive Round - Fox McCloud:4|)"
     },
     {
       "name": "Fox McCloud - Survive Round 6",
@@ -2303,7 +2483,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:5| OR |Progressive Round - Fox McCloud:5|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:5| OR |Progressive Round - Fox McCloud:5|)"
     },
     {
       "name": "Fox McCloud - Survive Round 7",
@@ -2312,7 +2492,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:6| OR |Progressive Round - Fox McCloud:6|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:6| OR |Progressive Round - Fox McCloud:6|)"
     },
     {
       "name": "Fox McCloud - Survive Round 8",
@@ -2321,7 +2501,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:7| OR |Progressive Round - Fox McCloud:7|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:7| OR |Progressive Round - Fox McCloud:7|)"
     },
     {
       "name": "Fox McCloud - Survive Round 9",
@@ -2330,7 +2510,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:8| OR |Progressive Round - Fox McCloud:8|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:8| OR |Progressive Round - Fox McCloud:8|)"
     },
     {
       "name": "Fox McCloud - Survive Round 10",
@@ -2339,7 +2519,7 @@
         "Rounds - Fox McCloud",
         "Fox McCloud's Content"
       ],
-      "requires": "|Fox McCloud| AND (|Progressive Round:9| OR |Progressive Round - Fox McCloud:9|)"
+      "requires": "|Fox McCloud| AND |Scott's Slots Cartridge| AND (|Progressive Round:9| OR |Progressive Round - Fox McCloud:9|)"
     },
     {
       "name": "Garfield - Survive Round 1",
@@ -2348,7 +2528,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield|"
+      "requires": "|Garfield| AND |Ultra Cupcake|"
     },
     {
       "name": "Garfield - Survive Round 2",
@@ -2357,7 +2537,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:1| OR |Progressive Round - Garfield:1|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:1| OR |Progressive Round - Garfield:1|)"
     },
     {
       "name": "Garfield - Survive Round 3",
@@ -2366,7 +2546,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:2| OR |Progressive Round - Garfield:2|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:2| OR |Progressive Round - Garfield:2|)"
     },
     {
       "name": "Garfield - Survive Round 4",
@@ -2375,7 +2555,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:3| OR |Progressive Round - Garfield:3|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:3| OR |Progressive Round - Garfield:3|)"
     },
     {
       "name": "Garfield - Survive Round 5",
@@ -2384,7 +2564,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:4| OR |Progressive Round - Garfield:4|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:4| OR |Progressive Round - Garfield:4|)"
     },
     {
       "name": "Garfield - Survive Round 6",
@@ -2393,7 +2573,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:5| OR |Progressive Round - Garfield:5|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:5| OR |Progressive Round - Garfield:5|)"
     },
     {
       "name": "Garfield - Survive Round 7",
@@ -2402,7 +2582,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:6| OR |Progressive Round - Garfield:6|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:6| OR |Progressive Round - Garfield:6|)"
     },
     {
       "name": "Garfield - Survive Round 8",
@@ -2411,7 +2591,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:7| OR |Progressive Round - Garfield:7|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:7| OR |Progressive Round - Garfield:7|)"
     },
     {
       "name": "Garfield - Survive Round 9",
@@ -2420,7 +2600,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:8| OR |Progressive Round - Garfield:8|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:8| OR |Progressive Round - Garfield:8|)"
     },
     {
       "name": "Garfield - Survive Round 10",
@@ -2429,7 +2609,7 @@
         "Rounds - Garfield",
         "Garfield's Content"
       ],
-      "requires": "|Garfield| AND (|Progressive Round:9| OR |Progressive Round - Garfield:9|)"
+      "requires": "|Garfield| AND |Ultra Cupcake| AND (|Progressive Round:9| OR |Progressive Round - Garfield:9|)"
     },
     {
       "name": "Girlfriend - Survive Round 1",
@@ -2438,7 +2618,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend|"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1|"
     },
     {
       "name": "Girlfriend - Survive Round 2",
@@ -2447,7 +2627,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:1| OR |Progressive Round - Girlfriend:1|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:1| OR |Progressive Round - Girlfriend:1|)"
     },
     {
       "name": "Girlfriend - Survive Round 3",
@@ -2456,7 +2636,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:2| OR |Progressive Round - Girlfriend:2|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:2| OR |Progressive Round - Girlfriend:2|)"
     },
     {
       "name": "Girlfriend - Survive Round 4",
@@ -2465,7 +2645,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:3| OR |Progressive Round - Girlfriend:3|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:3| OR |Progressive Round - Girlfriend:3|)"
     },
     {
       "name": "Girlfriend - Survive Round 5",
@@ -2474,7 +2654,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:4| OR |Progressive Round - Girlfriend:4|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:4| OR |Progressive Round - Girlfriend:4|)"
     },
     {
       "name": "Girlfriend - Survive Round 6",
@@ -2483,7 +2663,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:5| OR |Progressive Round - Girlfriend:5|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:5| OR |Progressive Round - Girlfriend:5|)"
     },
     {
       "name": "Girlfriend - Survive Round 7",
@@ -2492,7 +2672,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:6| OR |Progressive Round - Girlfriend:6|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:6| OR |Progressive Round - Girlfriend:6|)"
     },
     {
       "name": "Girlfriend - Survive Round 8",
@@ -2501,7 +2681,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:7| OR |Progressive Round - Girlfriend:7|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:7| OR |Progressive Round - Girlfriend:7|)"
     },
     {
       "name": "Girlfriend - Survive Round 9",
@@ -2510,7 +2690,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:8| OR |Progressive Round - Girlfriend:8|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:8| OR |Progressive Round - Girlfriend:8|)"
     },
     {
       "name": "Girlfriend - Survive Round 10",
@@ -2519,7 +2699,7 @@
         "Rounds - Girlfriend",
         "Girlfriend's Content"
       ],
-      "requires": "|Girlfriend| AND (|Progressive Round:9| OR |Progressive Round - Girlfriend:9|)"
+      "requires": "|Girlfriend| AND |Progressive All Ears:1| AND (|Progressive Round:9| OR |Progressive Round - Girlfriend:9|)"
     },
     {
       "name": "Grike - Survive Round 1",
@@ -2708,7 +2888,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto|"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1|"
     },
     {
       "name": "Kasane Teto - Survive Round 2",
@@ -2717,7 +2897,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:1| OR |Progressive Round - Kasane Teto:1|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:1| OR |Progressive Round - Kasane Teto:1|)"
     },
     {
       "name": "Kasane Teto - Survive Round 3",
@@ -2726,7 +2906,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:2| OR |Progressive Round - Kasane Teto:2|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:2| OR |Progressive Round - Kasane Teto:2|)"
     },
     {
       "name": "Kasane Teto - Survive Round 4",
@@ -2735,7 +2915,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:3| OR |Progressive Round - Kasane Teto:3|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:3| OR |Progressive Round - Kasane Teto:3|)"
     },
     {
       "name": "Kasane Teto - Survive Round 5",
@@ -2744,7 +2924,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:4| OR |Progressive Round - Kasane Teto:4|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:4| OR |Progressive Round - Kasane Teto:4|)"
     },
     {
       "name": "Kasane Teto - Survive Round 6",
@@ -2753,7 +2933,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:5| OR |Progressive Round - Kasane Teto:5|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:5| OR |Progressive Round - Kasane Teto:5|)"
     },
     {
       "name": "Kasane Teto - Survive Round 7",
@@ -2762,7 +2942,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:6| OR |Progressive Round - Kasane Teto:6|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:6| OR |Progressive Round - Kasane Teto:6|)"
     },
     {
       "name": "Kasane Teto - Survive Round 8",
@@ -2771,7 +2951,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:7| OR |Progressive Round - Kasane Teto:7|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:7| OR |Progressive Round - Kasane Teto:7|)"
     },
     {
       "name": "Kasane Teto - Survive Round 9",
@@ -2780,7 +2960,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:8| OR |Progressive Round - Kasane Teto:8|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:8| OR |Progressive Round - Kasane Teto:8|)"
     },
     {
       "name": "Kasane Teto - Survive Round 10",
@@ -2789,7 +2969,7 @@
         "Rounds - Kasane Teto",
         "Kasane Teto's Content"
       ],
-      "requires": "|Kasane Teto| AND (|Progressive Round:9| OR |Progressive Round - Kasane Teto:9|)"
+      "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:9| OR |Progressive Round - Kasane Teto:9|)"
     },
     {
       "name": "Muffin - Survive Round 1",
@@ -2798,7 +2978,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin|"
+      "requires": "|Muffin| AND |Progressive All Ears:2|"
     },
     {
       "name": "Muffin - Survive Round 2",
@@ -2807,7 +2987,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:1| OR |Progressive Round - Muffin:1|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:1| OR |Progressive Round - Muffin:1|)"
     },
     {
       "name": "Muffin - Survive Round 3",
@@ -2816,7 +2996,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:2| OR |Progressive Round - Muffin:2|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:2| OR |Progressive Round - Muffin:2|)"
     },
     {
       "name": "Muffin - Survive Round 4",
@@ -2825,7 +3005,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:3| OR |Progressive Round - Muffin:3|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:3| OR |Progressive Round - Muffin:3|)"
     },
     {
       "name": "Muffin - Survive Round 5",
@@ -2834,7 +3014,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:4| OR |Progressive Round - Muffin:4|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:4| OR |Progressive Round - Muffin:4|)"
     },
     {
       "name": "Muffin - Survive Round 6",
@@ -2843,7 +3023,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:5| OR |Progressive Round - Muffin:5|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:5| OR |Progressive Round - Muffin:5|)"
     },
     {
       "name": "Muffin - Survive Round 7",
@@ -2852,7 +3032,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:6| OR |Progressive Round - Muffin:6|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:6| OR |Progressive Round - Muffin:6|)"
     },
     {
       "name": "Muffin - Survive Round 8",
@@ -2861,7 +3041,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:7| OR |Progressive Round - Muffin:7|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:7| OR |Progressive Round - Muffin:7|)"
     },
     {
       "name": "Muffin - Survive Round 9",
@@ -2870,7 +3050,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:8| OR |Progressive Round - Muffin:8|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:8| OR |Progressive Round - Muffin:8|)"
     },
     {
       "name": "Muffin - Survive Round 10",
@@ -2879,7 +3059,7 @@
         "Rounds - Muffin",
         "Muffin's Content"
       ],
-      "requires": "|Muffin| AND (|Progressive Round:9| OR |Progressive Round - Muffin:9|)"
+      "requires": "|Muffin| AND |Progressive All Ears:2| AND (|Progressive Round:9| OR |Progressive Round - Muffin:9|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 1",
@@ -2888,7 +3068,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun|"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin|"
     },
     {
       "name": "Nebula Seiun - Survive Round 2",
@@ -2897,7 +3077,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:1| OR |Progressive Round - Nebula Seiun:1|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:1| OR |Progressive Round - Nebula Seiun:1|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 3",
@@ -2906,7 +3086,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:2| OR |Progressive Round - Nebula Seiun:2|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:2| OR |Progressive Round - Nebula Seiun:2|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 4",
@@ -2915,7 +3095,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:3| OR |Progressive Round - Nebula Seiun:3|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:3| OR |Progressive Round - Nebula Seiun:3|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 5",
@@ -2924,7 +3104,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:4| OR |Progressive Round - Nebula Seiun:4|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:4| OR |Progressive Round - Nebula Seiun:4|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 6",
@@ -2933,7 +3113,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:5| OR |Progressive Round - Nebula Seiun:5|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:5| OR |Progressive Round - Nebula Seiun:5|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 7",
@@ -2942,7 +3122,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:6| OR |Progressive Round - Nebula Seiun:6|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:6| OR |Progressive Round - Nebula Seiun:6|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 8",
@@ -2951,7 +3131,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:7| OR |Progressive Round - Nebula Seiun:7|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:7| OR |Progressive Round - Nebula Seiun:7|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 9",
@@ -2960,7 +3140,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:8| OR |Progressive Round - Nebula Seiun:8|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:8| OR |Progressive Round - Nebula Seiun:8|)"
     },
     {
       "name": "Nebula Seiun - Survive Round 10",
@@ -2969,7 +3149,7 @@
         "Rounds - Nebula Seiun",
         "Nebula Seiun's Content"
       ],
-      "requires": "|Nebula Seiun| AND (|Progressive Round:9| OR |Progressive Round - Nebula Seiun:9|)"
+      "requires": "|Nebula Seiun| AND |Progressive Backdoor Trading:3| AND |Flashcart| AND |Ultra Doorway| AND |Ultra Dice| AND |Ultra Picker| AND |Ultra Deathcoin| AND (|Progressive Round:9| OR |Progressive Round - Nebula Seiun:9|)"
     },
     {
       "name": "Niko - Survive Round 1",
@@ -2978,7 +3158,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko|"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb|"
     },
     {
       "name": "Niko - Survive Round 2",
@@ -2987,7 +3167,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:1| OR |Progressive Round - Niko:1|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:1| OR |Progressive Round - Niko:1|)"
     },
     {
       "name": "Niko - Survive Round 3",
@@ -2996,7 +3176,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:2| OR |Progressive Round - Niko:2|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:2| OR |Progressive Round - Niko:2|)"
     },
     {
       "name": "Niko - Survive Round 4",
@@ -3005,7 +3185,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:3| OR |Progressive Round - Niko:3|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:3| OR |Progressive Round - Niko:3|)"
     },
     {
       "name": "Niko - Survive Round 5",
@@ -3014,7 +3194,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:4| OR |Progressive Round - Niko:4|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:4| OR |Progressive Round - Niko:4|)"
     },
     {
       "name": "Niko - Survive Round 6",
@@ -3023,7 +3203,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:5| OR |Progressive Round - Niko:5|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:5| OR |Progressive Round - Niko:5|)"
     },
     {
       "name": "Niko - Survive Round 7",
@@ -3032,7 +3212,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:6| OR |Progressive Round - Niko:6|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:6| OR |Progressive Round - Niko:6|)"
     },
     {
       "name": "Niko - Survive Round 8",
@@ -3041,7 +3221,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:7| OR |Progressive Round - Niko:7|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:7| OR |Progressive Round - Niko:7|)"
     },
     {
       "name": "Niko - Survive Round 9",
@@ -3050,7 +3230,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:8| OR |Progressive Round - Niko:8|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:8| OR |Progressive Round - Niko:8|)"
     },
     {
       "name": "Niko - Survive Round 10",
@@ -3059,7 +3239,7 @@
         "Rounds - Niko",
         "Niko's Content"
       ],
-      "requires": "|Niko| AND (|Progressive Round:9| OR |Progressive Round - Niko:9|)"
+      "requires": "|Niko| AND |Progressive Retina Burner:2| AND |Ultra Bomb| AND (|Progressive Round:9| OR |Progressive Round - Niko:9|)"
     },
     {
       "name": "Ori - Survive Round 1",
@@ -3068,7 +3248,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori|"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs|"
     },
     {
       "name": "Ori - Survive Round 2",
@@ -3077,7 +3257,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:1| OR |Progressive Round - Ori:1|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:1| OR |Progressive Round - Ori:1|)"
     },
     {
       "name": "Ori - Survive Round 3",
@@ -3086,7 +3266,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:2| OR |Progressive Round - Ori:2|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:2| OR |Progressive Round - Ori:2|)"
     },
     {
       "name": "Ori - Survive Round 4",
@@ -3095,7 +3275,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:3| OR |Progressive Round - Ori:3|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:3| OR |Progressive Round - Ori:3|)"
     },
     {
       "name": "Ori - Survive Round 5",
@@ -3104,7 +3284,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:4| OR |Progressive Round - Ori:4|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:4| OR |Progressive Round - Ori:4|)"
     },
     {
       "name": "Ori - Survive Round 6",
@@ -3113,7 +3293,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:5| OR |Progressive Round - Ori:5|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:5| OR |Progressive Round - Ori:5|)"
     },
     {
       "name": "Ori - Survive Round 7",
@@ -3122,7 +3302,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:6| OR |Progressive Round - Ori:6|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:6| OR |Progressive Round - Ori:6|)"
     },
     {
       "name": "Ori - Survive Round 8",
@@ -3131,7 +3311,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:7| OR |Progressive Round - Ori:7|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:7| OR |Progressive Round - Ori:7|)"
     },
     {
       "name": "Ori - Survive Round 9",
@@ -3140,7 +3320,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:8| OR |Progressive Round - Ori:8|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:8| OR |Progressive Round - Ori:8|)"
     },
     {
       "name": "Ori - Survive Round 10",
@@ -3149,7 +3329,7 @@
         "Rounds - Ori",
         "Ori's Content"
       ],
-      "requires": "|Ori| AND (|Progressive Round:9| OR |Progressive Round - Ori:9|)"
+      "requires": "|Ori| AND |Progressive Retina Burner:2| AND |New Bulbs| AND (|Progressive Round:9| OR |Progressive Round - Ori:9|)"
     },
     {
       "name": "Phantom - Survive Round 1",
@@ -3158,7 +3338,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom|"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox|"
     },
     {
       "name": "Phantom - Survive Round 2",
@@ -3167,7 +3347,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:1| OR |Progressive Round - Phantom:1|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:1| OR |Progressive Round - Phantom:1|)"
     },
     {
       "name": "Phantom - Survive Round 3",
@@ -3176,7 +3356,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:2| OR |Progressive Round - Phantom:2|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:2| OR |Progressive Round - Phantom:2|)"
     },
     {
       "name": "Phantom - Survive Round 4",
@@ -3185,7 +3365,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:3| OR |Progressive Round - Phantom:3|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:3| OR |Progressive Round - Phantom:3|)"
     },
     {
       "name": "Phantom - Survive Round 5",
@@ -3194,7 +3374,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:4| OR |Progressive Round - Phantom:4|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:4| OR |Progressive Round - Phantom:4|)"
     },
     {
       "name": "Phantom - Survive Round 6",
@@ -3203,7 +3383,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:5| OR |Progressive Round - Phantom:5|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:5| OR |Progressive Round - Phantom:5|)"
     },
     {
       "name": "Phantom - Survive Round 7",
@@ -3212,7 +3392,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:6| OR |Progressive Round - Phantom:6|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:6| OR |Progressive Round - Phantom:6|)"
     },
     {
       "name": "Phantom - Survive Round 8",
@@ -3221,7 +3401,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:7| OR |Progressive Round - Phantom:7|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:7| OR |Progressive Round - Phantom:7|)"
     },
     {
       "name": "Phantom - Survive Round 9",
@@ -3230,7 +3410,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:8| OR |Progressive Round - Phantom:8|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:8| OR |Progressive Round - Phantom:8|)"
     },
     {
       "name": "Phantom - Survive Round 10",
@@ -3239,7 +3419,7 @@
         "Rounds - Phantom",
         "Phantom's Content"
       ],
-      "requires": "|Phantom| AND (|Progressive Round:9| OR |Progressive Round - Phantom:9|)"
+      "requires": "|Phantom| AND |Spawnkiller| AND |Deathcoin| AND |Ultra Giftbox| AND (|Progressive Round:9| OR |Progressive Round - Phantom:9|)"
     },
     {
       "name": "Sonic - Survive Round 1",
@@ -3338,7 +3518,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman|"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1|"
     },
     {
       "name": "Uzi Doorman - Survive Round 2",
@@ -3347,7 +3527,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:1| OR |Progressive Round - Uzi Doorman:1|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:1| OR |Progressive Round - Uzi Doorman:1|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 3",
@@ -3356,7 +3536,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:2| OR |Progressive Round - Uzi Doorman:2|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:2| OR |Progressive Round - Uzi Doorman:2|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 4",
@@ -3365,7 +3545,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:3| OR |Progressive Round - Uzi Doorman:3|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:3| OR |Progressive Round - Uzi Doorman:3|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 5",
@@ -3374,7 +3554,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:4| OR |Progressive Round - Uzi Doorman:4|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:4| OR |Progressive Round - Uzi Doorman:4|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 6",
@@ -3383,7 +3563,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:5| OR |Progressive Round - Uzi Doorman:5|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:5| OR |Progressive Round - Uzi Doorman:5|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 7",
@@ -3392,7 +3572,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:6| OR |Progressive Round - Uzi Doorman:6|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:6| OR |Progressive Round - Uzi Doorman:6|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 8",
@@ -3401,7 +3581,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:7| OR |Progressive Round - Uzi Doorman:7|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:7| OR |Progressive Round - Uzi Doorman:7|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 9",
@@ -3410,7 +3590,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:8| OR |Progressive Round - Uzi Doorman:8|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:8| OR |Progressive Round - Uzi Doorman:8|)"
     },
     {
       "name": "Uzi Doorman - Survive Round 10",
@@ -3419,7 +3599,7 @@
         "Rounds - Uzi Doorman",
         "Uzi Doorman's Content"
       ],
-      "requires": "|Uzi Doorman| AND (|Progressive Round:9| OR |Progressive Round - Uzi Doorman:9|)"
+      "requires": "|Uzi Doorman| AND |Progressive Lockdown Protocol:1| AND (|Progressive Round:9| OR |Progressive Round - Uzi Doorman:9|)"
     },
     {
       "name": "Wario - Survive Round 1",
@@ -3428,7 +3608,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario|"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|)"
     },
     {
       "name": "Wario - Survive Round 2",
@@ -3437,7 +3617,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:1| OR |Progressive Round - Wario:1|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:1| OR |Progressive Round - Wario:1|)"
     },
     {
       "name": "Wario - Survive Round 3",
@@ -3446,7 +3626,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:2| OR |Progressive Round - Wario:2|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:2| OR |Progressive Round - Wario:2|)"
     },
     {
       "name": "Wario - Survive Round 4",
@@ -3455,7 +3635,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:3| OR |Progressive Round - Wario:3|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:3| OR |Progressive Round - Wario:3|)"
     },
     {
       "name": "Wario - Survive Round 5",
@@ -3464,7 +3644,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:4| OR |Progressive Round - Wario:4|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:4| OR |Progressive Round - Wario:4|)"
     },
     {
       "name": "Wario - Survive Round 6",
@@ -3473,7 +3653,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:5| OR |Progressive Round - Wario:5|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:5| OR |Progressive Round - Wario:5|)"
     },
     {
       "name": "Wario - Survive Round 7",
@@ -3482,7 +3662,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:6| OR |Progressive Round - Wario:6|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:6| OR |Progressive Round - Wario:6|)"
     },
     {
       "name": "Wario - Survive Round 8",
@@ -3491,7 +3671,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:7| OR |Progressive Round - Wario:7|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:7| OR |Progressive Round - Wario:7|)"
     },
     {
       "name": "Wario - Survive Round 9",
@@ -3500,7 +3680,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:8| OR |Progressive Round - Wario:8|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:8| OR |Progressive Round - Wario:8|)"
     },
     {
       "name": "Wario - Survive Round 10",
@@ -3509,7 +3689,7 @@
         "Rounds - Wario",
         "Wario's Content"
       ],
-      "requires": "|Wario| AND (|Progressive Round:9| OR |Progressive Round - Wario:9|)"
+      "requires": "|Wario| AND (|Scott's Slots Cartridge| OR |Circus Sorter Cartridge| OR |Cupcake Clicker Cartridge|) AND (|Progressive Round:9| OR |Progressive Round - Wario:9|)"
     },
     {
       "name": "Round 10",

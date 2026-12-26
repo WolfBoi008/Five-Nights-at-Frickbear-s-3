@@ -192,10 +192,26 @@
     },
     {
       "count": 1,
+      "name": "Amy",
+      "category": [
+        "Nightguards"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "Andrew",
       "category": [
         "Nightguards",
         "Andrew's Content"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Batman",
+      "category": [
+        "Nightguards"
       ],
       "progression": true
     },
@@ -418,7 +434,7 @@
       "category": [
         "Rounds",
         "Nightguard-Specific Rounds",
-        "The Boss's Content"
+        "The Boss' Content"
       ],
       "progression": true
     },
@@ -564,11 +580,31 @@
     },
     {
       "count": 9,
+      "name": "Progressive Round - Amy",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Amy's Content"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
       "name": "Progressive Round - Andrew",
       "category": [
         "Rounds",
         "Nightguard-Specific Rounds",
         "Andrew's Content"
+      ],
+      "progression": true
+    },
+    {
+      "count": 9,
+      "name": "Progressive Round - Batman",
+      "category": [
+        "Rounds",
+        "Nightguard-Specific Rounds",
+        "Batman's Content"
       ],
       "progression": true
     },
@@ -1604,7 +1640,7 @@
       "category": [
         "Ultra Items"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1620,7 +1656,7 @@
       "category": [
         "Ultra Items"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1628,7 +1664,7 @@
       "category": [
         "Ultra Items"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1636,7 +1672,7 @@
       "category": [
         "Ultra Items"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1644,7 +1680,7 @@
       "category": [
         "Ultra Items"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1652,7 +1688,7 @@
       "category": [
         "Ultra Items"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1668,7 +1704,7 @@
       "category": [
         "Ultra Items"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1716,7 +1752,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -1724,7 +1760,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -1764,7 +1800,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1948,7 +1984,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -1956,7 +1992,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -1964,7 +2000,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -1980,7 +2016,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -1996,7 +2032,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -2012,7 +2048,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -2020,7 +2056,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -2036,7 +2072,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 3,
@@ -2044,7 +2080,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -2052,7 +2088,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
@@ -2060,7 +2096,7 @@
       "category": [
         "Upgrades"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
@@ -2140,15 +2176,15 @@
       "category": [
         "Mendo's Shop"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 1,
-      "name": "Death Coin",
+      "name": "Deathcoin",
       "category": [
         "Mendo's Shop"
       ],
-      "useful": true
+      "progression": true
     },
     {
       "count": 2,
