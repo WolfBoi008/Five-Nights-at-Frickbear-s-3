@@ -8,6 +8,7 @@
 - [Fox McCloud](https://gamebanana.com/mods/683315)
 - [Niko](https://gamebanana.com/mods/660955)
 - [Sonic](https://gamebanana.com/mods/733827)
+
 # SPOILERS!!! DO NOT LOOK BELOW IF YOU WANT TO FIND THE HIDDEN NIGHTGUARDS YOURSELF!
 
 <br>
@@ -20,6 +21,8 @@
 <br>
 
 # Hidden Custom Nightguards
+- [Amy](https://gamebanana.com/mods/661992)
+- [Batman](https://gamebanana.com/mods/663292)
 - [Girlfriend](https://gamebanana.com/mods/660396)
 - [Hornet](https://gamebanana.com/mods/665082)
 - [Kasane Teto](https://gamebanana.com/mods/661077)
