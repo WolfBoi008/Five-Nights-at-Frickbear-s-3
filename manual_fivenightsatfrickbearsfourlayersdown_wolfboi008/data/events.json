@@ -202,12 +202,28 @@
             "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:9| OR |Progressive Round - Charles Calvin:9|)"
         },
         {
+            "name": "Round 10 Access - Davdavmas",
+            "category": [
+                "Round 10 Nightguards",
+                "Davdavmas' Content"
+            ],
+            "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:9| OR |Progressive Round - Davdavmas:9|)"
+        },
+        {
             "name": "Round 10 Access - Dog Man",
             "category": [
                 "Round 10 Nightguards",
                 "Dog Man's Content"
             ],
-            "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
+            "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
+        },
+        {
+            "name": "Round 10 Access - Dowser",
+            "category": [
+                "Round 10 Nightguards",
+                "Dowser's Content"
+            ],
+            "requires": "|Dowser| AND (|Progressive Round:9| OR |Progressive Round - Dowser:9|)"
         },
         {
             "name": "Round 10 Access - Eevee",
@@ -258,12 +274,28 @@
             "requires": "|Hornet| AND (|Progressive Round:9| OR |Progressive Round - Hornet:9|)"
         },
         {
+            "name": "Round 10 Access - Karen",
+            "category": [
+                "Round 10 Nightguards",
+                "Karen's Content"
+            ],
+            "requires": "|Karen| AND (|Progressive Round:9| OR |Progressive Round - Karen:9|)"
+        },
+        {
             "name": "Round 10 Access - Kasane Teto",
             "category": [
                 "Round 10 Nightguards",
                 "Kasane Teto's Content"
             ],
             "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:9| OR |Progressive Round - Kasane Teto:9|)"
+        },
+        {
+            "name": "Round 10 Access - Magolor",
+            "category": [
+                "Round 10 Nightguards",
+                "Magolor's Content"
+            ],
+            "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:9| OR |Progressive Round - Magolor:9|)"
         },
         {
             "name": "Round 10 Access - Muffin",

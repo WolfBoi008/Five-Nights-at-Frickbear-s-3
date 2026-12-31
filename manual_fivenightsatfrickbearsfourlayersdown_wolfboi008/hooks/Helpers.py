@@ -56,8 +56,12 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
         return ("Batman" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Charles Calvin's Content":
         return ("Charles Calvin" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Davdavmas' Content":
+        return ("Davdavmas" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Dog Man's Content":
         return ("Dog Man" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Dowser's Content":
+        return ("Dowser" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Eevee's Content":
         return ("Eevee" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Fox McCloud's Content":
@@ -65,13 +69,17 @@ def before_is_category_enabled(multiworld: MultiWorld, player: int, category_nam
     if category_name == "Garfield's Content":
         return ("Garfield" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Girlfriend's Content":
-        return ("Girlfriend" in multiworld.worlds[player].options.nightguard_select.value)    
+        return ("Girlfriend" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Grike's Content":
         return ("Grike" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Hornet's Content":
-        return ("Hornet" in multiworld.worlds[player].options.nightguard_select.value)    
+        return ("Hornet" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Karen's Content":
+        return ("Karen" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Kasane Teto's Content":
         return ("Kasane Teto" in multiworld.worlds[player].options.nightguard_select.value)
+    if category_name == "Magolor's Content":
+        return ("Magolor" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Muffin's Content":
         return ("Muffin" in multiworld.worlds[player].options.nightguard_select.value)
     if category_name == "Nebula Seiun's Content":

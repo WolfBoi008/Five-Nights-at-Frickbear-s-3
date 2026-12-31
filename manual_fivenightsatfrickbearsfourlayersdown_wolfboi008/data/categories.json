@@ -1,4 +1,5 @@
 {
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
   "Jeremy's Content": {
     "hidden": true
   },
@@ -74,7 +75,13 @@
   "Charles Calvin's Content": {
     "hidden": true
   },
+  "Davdavmas' Content": {
+    "hidden": true
+  },
   "Dog Man's Content": {
+    "hidden": true
+  },
+  "Dowser's Content": {
     "hidden": true
   },
   "Eevee's Content": {
@@ -95,7 +102,13 @@
   "Hornet's Content": {
     "hidden": true
   },
+  "Karen's Content": {
+    "hidden": true
+  },
   "Kasane Teto's Content": {
+    "hidden": true
+  },
+  "Magolor's Content": {
     "hidden": true
   },
   "Muffin's Content": {

@@ -2252,13 +2252,103 @@
       "requires": "|Charles Calvin| AND |Progressive Cam Radar:1| AND |R.A.S.C.| AND (|Progressive Round:9| OR |Progressive Round - Charles Calvin:9|)"
     },
     {
+      "name": "Davdavmas - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart|"
+    },
+    {
+      "name": "Davdavmas - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:1| OR |Progressive Round - Davdavmas:1|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:2| OR |Progressive Round - Davdavmas:2|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:3| OR |Progressive Round - Davdavmas:3|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:4| OR |Progressive Round - Davdavmas:4|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:5| OR |Progressive Round - Davdavmas:5|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:6| OR |Progressive Round - Davdavmas:6|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:7| OR |Progressive Round - Davdavmas:7|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:8| OR |Progressive Round - Davdavmas:8|)"
+    },
+    {
+      "name": "Davdavmas - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Davdavmas",
+        "Davdavmas' Content"
+      ],
+      "requires": "|Davdavmas| AND |Progressive Backdoor Trading:2| AND |Progressive Superfan:1| AND |Progressive Power AC:1| AND |Spawnkiller| AND |Deathcoin| AND |Progressive All Ears:1| AND |Flashcart| AND (|Progressive Round:9| OR |Progressive Round - Davdavmas:9|)"
+    },
+    {
       "name": "Dog Man - Survive Round 1",
       "region": "The Tower",
       "category": [
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2|"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3|"
     },
     {
       "name": "Dog Man - Survive Round 2",
@@ -2267,7 +2357,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:1| OR |Progressive Round - Dog Man:1|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:1| OR |Progressive Round - Dog Man:1|)"
     },
     {
       "name": "Dog Man - Survive Round 3",
@@ -2276,7 +2366,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:2| OR |Progressive Round - Dog Man:2|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:2| OR |Progressive Round - Dog Man:2|)"
     },
     {
       "name": "Dog Man - Survive Round 4",
@@ -2285,7 +2375,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:3| OR |Progressive Round - Dog Man:3|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:3| OR |Progressive Round - Dog Man:3|)"
     },
     {
       "name": "Dog Man - Survive Round 5",
@@ -2294,7 +2384,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:4| OR |Progressive Round - Dog Man:4|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:4| OR |Progressive Round - Dog Man:4|)"
     },
     {
       "name": "Dog Man - Survive Round 6",
@@ -2303,7 +2393,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:5| OR |Progressive Round - Dog Man:5|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:5| OR |Progressive Round - Dog Man:5|)"
     },
     {
       "name": "Dog Man - Survive Round 7",
@@ -2312,7 +2402,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:6| OR |Progressive Round - Dog Man:6|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:6| OR |Progressive Round - Dog Man:6|)"
     },
     {
       "name": "Dog Man - Survive Round 8",
@@ -2321,7 +2411,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:7| OR |Progressive Round - Dog Man:7|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:7| OR |Progressive Round - Dog Man:7|)"
     },
     {
       "name": "Dog Man - Survive Round 9",
@@ -2330,7 +2420,7 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:8| OR |Progressive Round - Dog Man:8|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:8| OR |Progressive Round - Dog Man:8|)"
     },
     {
       "name": "Dog Man - Survive Round 10",
@@ -2339,7 +2429,97 @@
         "Rounds - Dog Man",
         "Dog Man's Content"
       ],
-      "requires": "|Dog Man| AND |Progressive FredTV:2| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
+      "requires": "|Dog Man| AND |Progressive Backdoor Trading:3| AND (|Progressive Round:9| OR |Progressive Round - Dog Man:9|)"
+    },
+    {
+      "name": "Dowser - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser|"
+    },
+    {
+      "name": "Dowser - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:1| OR |Progressive Round - Dowser:1|)"
+    },
+    {
+      "name": "Dowser - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:2| OR |Progressive Round - Dowser:2|)"
+    },
+    {
+      "name": "Dowser - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:3| OR |Progressive Round - Dowser:3|)"
+    },
+    {
+      "name": "Dowser - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:4| OR |Progressive Round - Dowser:4|)"
+    },
+    {
+      "name": "Dowser - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:5| OR |Progressive Round - Dowser:5|)"
+    },
+    {
+      "name": "Dowser - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:6| OR |Progressive Round - Dowser:6|)"
+    },
+    {
+      "name": "Dowser - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:7| OR |Progressive Round - Dowser:7|)"
+    },
+    {
+      "name": "Dowser - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:8| OR |Progressive Round - Dowser:8|)"
+    },
+    {
+      "name": "Dowser - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Dowser",
+        "Dowser's Content"
+      ],
+      "requires": "|Dowser| AND (|Progressive Round:9| OR |Progressive Round - Dowser:9|)"
     },
     {
       "name": "Eevee - Survive Round 1",
@@ -2882,6 +3062,96 @@
       "requires": "|Hornet| AND (|Progressive Round:9| OR |Progressive Round - Hornet:9|)"
     },
     {
+      "name": "Karen - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen|"
+    },
+    {
+      "name": "Karen - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:1| OR |Progressive Round - Karen:1|)"
+    },
+    {
+      "name": "Karen - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:2| OR |Progressive Round - Karen:2|)"
+    },
+    {
+      "name": "Karen - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:3| OR |Progressive Round - Karen:3|)"
+    },
+    {
+      "name": "Karen - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:4| OR |Progressive Round - Karen:4|)"
+    },
+    {
+      "name": "Karen - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:5| OR |Progressive Round - Karen:5|)"
+    },
+    {
+      "name": "Karen - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:6| OR |Progressive Round - Karen:6|)"
+    },
+    {
+      "name": "Karen - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:7| OR |Progressive Round - Karen:7|)"
+    },
+    {
+      "name": "Karen - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:8| OR |Progressive Round - Karen:8|)"
+    },
+    {
+      "name": "Karen - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Karen",
+        "Karen's Content"
+      ],
+      "requires": "|Karen| AND (|Progressive Round:9| OR |Progressive Round - Karen:9|)"
+    },
+    {
       "name": "Kasane Teto - Survive Round 1",
       "region": "The Tower",
       "category": [
@@ -2970,6 +3240,96 @@
         "Kasane Teto's Content"
       ],
       "requires": "|Kasane Teto| AND |Progressive Surround Sound:1| AND (|Progressive Round:9| OR |Progressive Round - Kasane Teto:9|)"
+    },
+    {
+      "name": "Magolor - Survive Round 1",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart|"
+    },
+    {
+      "name": "Magolor - Survive Round 2",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:1| OR |Progressive Round - Magolor:1|)"
+    },
+    {
+      "name": "Magolor - Survive Round 3",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:2| OR |Progressive Round - Magolor:2|)"
+    },
+    {
+      "name": "Magolor - Survive Round 4",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:3| OR |Progressive Round - Magolor:3|)"
+    },
+    {
+      "name": "Magolor - Survive Round 5",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:4| OR |Progressive Round - Magolor:4|)"
+    },
+    {
+      "name": "Magolor - Survive Round 6",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:5| OR |Progressive Round - Magolor:5|)"
+    },
+    {
+      "name": "Magolor - Survive Round 7",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:6| OR |Progressive Round - Magolor:6|)"
+    },
+    {
+      "name": "Magolor - Survive Round 8",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:7| OR |Progressive Round - Magolor:7|)"
+    },
+    {
+      "name": "Magolor - Survive Round 9",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND |Flashcart| AND (|Progressive Round:8| OR |Progressive Round - Magolor:8|)"
+    },
+    {
+      "name": "Magolor - Survive Round 10",
+      "region": "The Tower",
+      "category": [
+        "Rounds - Magolor",
+        "Magolor's Content"
+      ],
+      "requires": "|Magolor| AND (|Progressive Round:9| OR |Progressive Round - Magolor:9|)"
     },
     {
       "name": "Muffin - Survive Round 1",
